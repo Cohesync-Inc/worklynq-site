@@ -332,8 +332,8 @@ header.nav{
 }
 .what-lead{margin:0; font-size:17px; line-height:1.65; color:rgba(245,243,236,0.82); max-width:62ch;}
 /* Tools diagram: your POS, books and CRM feed into Worklynq */
-.wq-flow{max-width:880px; margin:0 auto 56px;}
-.wq-tools{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px;}
+.wq-flow{max-width:960px; margin:0 auto 56px;}
+.wq-tools{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:14px;}
 .wq-tool{
   background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14);
   border-radius:14px; padding:14px 16px; text-align:center;
@@ -2000,3 +2000,11 @@ footer{
 .brand{flex-shrink:0;}
 @media (max-width:1100px){ .nav-links{gap:18px; font-size:14px;} }
 @media (max-width:900px){ .nav-links{gap:12px; font-size:13px;} .nav-cta{padding:8px 12px;} .brand .wordmark{height:44px;} }
+
+/* What Worklynq does: four tool tiles on phones */
+@media (max-width:640px){
+  .wq-tools{gap:6px;}
+  .wq-tool{padding:10px 4px;}
+  .wq-tool-name{font-size:9px; letter-spacing:.03em;}
+  .wq-tool-q{font-size:12.5px;}
+}
