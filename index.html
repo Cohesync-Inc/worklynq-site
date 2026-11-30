@@ -79,6 +79,7 @@
       <a href="/assist/">Assist</a>
       <a href="/integrations/">Integrations</a>
       <a href="/how-it-works/">How it works</a>
+      <a href="#plans">Plans</a>
       <a href="/docs/">Docs</a>
       <a class="nav-cta" href="#demo">Request a demo</a>
     </nav>
@@ -98,6 +99,7 @@
         <p class="lede">Worklynq is built to bring your teams, operations, documents, enterprise tools, and AI into one connected intelligent platform, helping you run your business with shared context, connected intelligence, and AI-powered execution.</p>
         <p class="lede lede-accent">So your teams spend less time searching, coordinating, and managing information—and more time moving the business forward.</p>
         <a class="hero-watch" href="#tour"><span class="hero-watch-fill" aria-hidden="true"></span><span class="hero-watch-play" aria-hidden="true"></span><span class="hero-watch-label">Watch a day on Worklynq</span><span class="hero-watch-time">2 min</span></a>
+        <p class="hero-plans">Two plans, every module included: <strong>Pro</strong> $25 and <strong>Max</strong> $49 per person a month, less for bigger teams. <a href="#plans">See plans <span aria-hidden="true">&rarr;</span></a></p>
       </div>
 
       <div class="hero-visual">
@@ -352,7 +354,7 @@
       </div>
       <div class="inside-grid">
         <figure class="shot">
-          <img src="assets/screens/signup-5-plan.webp" alt="Choosing a plan during sign-up: Basic, Advance and Premium, priced per person, with secure checkout" loading="lazy" width="1600" height="1000">
+          <img src="assets/screens/signup-3-address.webp" alt="Choosing your own Worklynq address during sign-up" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Sign up</strong>Your own address, your company, your plan. Pay on Stripe's secure checkout.</figcaption>
         </figure>
         <figure class="shot">
@@ -395,6 +397,58 @@
         </figure>
       </div>
       <p class="inside-foot">Step-by-step with every screen: <a href="/docs/getting-started/">Getting started</a> · See more in the <a href="/docs/">docs</a></p>
+    </div>
+  </section>
+
+  <section class="plans" id="plans" aria-labelledby="plans-title">
+    <div class="wrap">
+      <div class="plans-head">
+        <p class="plans-kicker">Plans</p>
+        <h2 id="plans-title">Two plans. Every module in both.</h2>
+        <p>Priced per person, monthly or yearly. The more people you have, the less each extra person costs.</p>
+      </div>
+      <div class="plans-grid">
+        <article class="plan-card">
+          <h3>Pro</h3>
+          <p class="plan-price"><span class="plan-amt">$25</span><span class="plan-per">per person / month</span></p>
+          <p class="plan-sub">Down to $19 from user 101 &middot; or $250 per person / year</p>
+          <ul class="plan-list">
+            <li>Projects, operations and tickets</li>
+            <li>1,000 AI credits per person a month</li>
+            <li>Up to 3 integrations</li>
+            <li>Standard support</li>
+          </ul>
+          <a class="plan-btn" href="#demo" data-interest="Joining the December beta">Request beta access</a>
+        </article>
+        <article class="plan-card plan-card--max">
+          <span class="plan-badge">Most AI</span>
+          <h3>Max</h3>
+          <p class="plan-price"><span class="plan-amt">$49</span><span class="plan-per">per person / month</span></p>
+          <p class="plan-sub">Down to $39 from user 101 &middot; or $490 per person / year</p>
+          <ul class="plan-list">
+            <li>Everything in Pro</li>
+            <li>5,000 AI credits per person a month</li>
+            <li>Unlimited integrations, including Custom apps</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="plan-btn plan-btn--solid" href="#demo" data-interest="Joining the December beta">Request beta access</a>
+        </article>
+      </div>
+      <div class="plans-bands">
+        <div>
+        <p class="plans-bands-title">Lower prices for bigger teams, per person a month</p>
+        <table>
+          <thead><tr><th scope="col">People</th><th scope="col">Pro</th><th scope="col">Max</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1&ndash;25</th><td>$25</td><td>$49</td></tr>
+            <tr><th scope="row">26&ndash;50</th><td>$23</td><td>$45</td></tr>
+            <tr><th scope="row">51&ndash;100</th><td>$21</td><td>$42</td></tr>
+            <tr><th scope="row">101 and up</th><td>$19</td><td>$39</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="plans-note">Yearly is ten times monthly, so two months are free. Prices are in US dollars and exclude tax. Beta customers can start with a free trial code. <a href="/docs/plans-and-billing/">Full plan details</a></p>
+      </div>
     </div>
   </section>
 
@@ -794,7 +848,7 @@
     }
     wrap(h1);
     var copy = hero.querySelectorAll('.hero-copy > .tag, .hero-copy > .lede, .hero-copy > .hero-watch');
-    var delays = [0, 0.75, 0.9, 1.05];
+    var delays = [0, 0.75, 0.9, 1.05, 1.2];
     [].forEach.call(copy, function (el, i) { el.style.setProperty('--d', (delays[i] || 0) + 's'); });
     hero.classList.add('hero-fx');
     requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('is-in'); }); });
