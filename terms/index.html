@@ -56,7 +56,7 @@
   .intro{margin:28px 0 8px; font-size:17.5px; color:var(--ink-soft);}
   .toc{margin:32px 0 8px; padding:20px 24px; background:var(--sage); border:1px solid var(--line); border-radius:10px;}
   .toc strong{display:block; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px;}
-  .toc ol{margin:0; padding-left:20px; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(7, auto); grid-auto-flow:column; column-gap:44px; font-size:15px;}
+  .toc ol{margin:0; padding-left:20px; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(10, auto); grid-auto-flow:column; column-gap:44px; font-size:15px;}
   .toc li{margin:3px 0;}
   .toc a{text-decoration:none;}
   .toc a:hover{text-decoration:underline;}
@@ -112,8 +112,8 @@
   <div class="wrap">
     <article class="doc">
       <h1>Terms of Use</h1>
-      <p class="updated">Last updated: October 14, 2026</p>
-      <p class="intro">These terms cover your use of Worklynq, the work platform operated by Cohesync Inc. (“Cohesync”, “we”, “us”). By creating an account, signing in, or using Worklynq, you agree to them. If you use Worklynq for an organization, you agree on its behalf and confirm you’re allowed to.</p>
+      <p class="updated">Last updated: December 1, 2026</p>
+      <p class="intro">These terms cover your use of Worklynq, the work platform operated by Cohesync Inc. (“Cohesync”, “we”, “us”), including the web app, the Worklynq phone apps and worklynq.com. By creating an account, signing in, or using Worklynq, you agree to them. If you use Worklynq for an organization, you agree on its behalf and confirm you’re allowed to.</p>
 
       <nav class="toc" aria-label="On this page">
         <strong>On this page</strong>
@@ -121,12 +121,18 @@
           <li><a href="#service">The service</a></li>
           <li><a href="#accounts">Accounts and workspaces</a></li>
           <li><a href="#content">Your content</a></li>
-          <li><a href="#ai">AI features and agents</a></li>
+          <li><a href="#ai">AI features</a></li>
+          <li><a href="#agents">AI agents and your own AI apps</a></li>
           <li><a href="#connections">Connected tools</a></li>
+          <li><a href="#marketing">Posts, replies and promo emails</a></li>
+          <li><a href="#operations">Records you keep in Worklynq</a></li>
+          <li><a href="#apps">Phone apps</a></li>
           <li><a href="#use">Acceptable use</a></li>
-          <li><a href="#billing">Plans and billing</a></li>
-          <li><a href="#changes-service">Changes and availability</a></li>
+          <li><a href="#billing">Plans, trials and billing</a></li>
+          <li><a href="#credits">AI credits and plan limits</a></li>
+          <li><a href="#changes-service">Changes, beta features and availability</a></li>
           <li><a href="#ending">Ending your use</a></li>
+          <li><a href="#feedback">Feedback</a></li>
           <li><a href="#disclaimers">Disclaimers</a></li>
           <li><a href="#liability">Limitation of liability</a></li>
           <li><a href="#law">Governing law and disputes</a></li>
@@ -136,65 +142,118 @@
       </nav>
 
       <h2 id="service">1. The service</h2>
-      <p>Worklynq helps teams manage projects, products, releases and business operations: tickets, sprints and backlogs, roadmaps, documents, dashboards, an AI assistant, and AI coding agents that can work on tickets. Each customer gets its own workspace.</p>
+      <p>Worklynq is an operations platform for businesses. It brings together the day-to-day work of a company, such as tickets, projects and releases, store operations, orders, shifts, inventory, food safety checks, training, approvals, chat, documents, dashboards and scheduled reports, with marketing and social posting, connections to the other tools a company uses, and built-in AI. Each customer gets its own workspace at its own address, and chooses which modules to turn on.</p>
 
       <h2 id="accounts">2. Accounts and workspaces</h2>
       <ul>
-        <li>Give accurate information when you sign up, and keep it up to date.</li>
-        <li>Keep your password safe and don’t share your account. Tell us promptly if you think someone else has access to it.</li>
-        <li>A workspace’s administrators decide who can join it, what each person can see and do, and which tools are connected. They can also remove members.</li>
+        <li>When you sign up, you create a workspace for your company and become its first System Admin. Give accurate information, and keep it up to date.</li>
+        <li>Keep your password and any personal API tokens safe, and don’t share your account. Tell us promptly if you think someone else has access to it.</li>
+        <li>A workspace’s administrators decide who can join it, what each person can see and do, which modules are on, and which tools are connected. They can also remove members. The customer is responsible for the people it invites and for what they do in its workspace.</li>
         <li>You must be at least 18, or the age of majority where you live, to use Worklynq.</li>
       </ul>
 
       <h2 id="content">3. Your content</h2>
-      <p>Your content is everything you or your team put into Worklynq: tickets, comments, documents, files, images and the like. <strong>You own your content.</strong> You give us permission to store, process, copy and display it only as needed to run Worklynq for you, keep it secure, and support you. We don’t sell your content.</p>
+      <p>Your content is everything you or your team put into Worklynq, or bring into it from tools you connect: tickets, comments, chat messages, documents, files, images, orders, customer records, readings, posts and the like. <strong>You own your content.</strong> You give us permission to store, process, copy and display it, and to send it to the AI features you use and the services you connect, only as needed to run Worklynq for you, keep it secure, and support you. We don’t sell your content, and we don’t use it to train AI models.</p>
       <p>For business customers, our <a href="/dpa/">Data Processing Agreement</a> forms part of these terms and sets out how we process personal data in your workspace on your behalf.</p>
-      <p>You’re responsible for your content and for having the right to upload it.</p>
+      <p>You’re responsible for your content and for having the right to put it in Worklynq, including any personal information about your staff, your customers and other people, and for giving them any notices the law requires.</p>
 
-      <h2 id="ai">4. AI features and agents</h2>
+      <h2 id="ai">4. AI features</h2>
       <ul>
-        <li>AI output can be wrong or incomplete. Review it before you rely on it, especially for important decisions.</li>
-        <li>If your workspace connects an AI coding agent (such as Claude or Cursor), the agent can read the tickets you send it and make changes in the code repositories you connect, including opening pull requests. Your team decides what to review, merge and deploy, and is responsible for those changes.</li>
+        <li>Worklynq’s built-in AI includes Assist, AI Search, AI agents, AI in dashboards and scheduled reports, and AI writing for marketing and social posts. It works with the permissions of the person using it and only sees what they’re allowed to see.</li>
+        <li><strong>AI output can be wrong or incomplete.</strong> Review it before you rely on it, publish it or send it, especially for important decisions. Assist asks before it changes anything, and you’re responsible for the changes you approve.</li>
+        <li><strong>Voice.</strong> You can ask Assist out loud and hear its answer. Speech is turned into text on Worklynq’s own servers and the recording isn’t kept. “Hey Worklynq”, which listens for a wake phrase on your device, is a beta feature: it can sometimes open Assist when you didn’t ask, and you can turn it off at any time.</li>
         <li>AI providers process your content to give you results; see our <a href="/privacy/">Privacy Policy</a> for who they are. We don’t use your content to train AI models.</li>
-        <li>Agent sessions have time and cost limits. AI usage on a connected provider account (for example your own Anthropic or Cursor account) is billed to that account by that provider.</li>
+        <li>Built-in AI uses Worklynq AI credits (see <a href="#credits">section 12</a>). If your company uses its own AI provider key for a feature, that use is billed to your account by that provider under its terms.</li>
       </ul>
 
-      <h2 id="connections">5. Connected tools</h2>
-      <p>You can connect other services, such as GitHub, Jira, Confluence, Gmail, Claude or Cursor. When you do, you let Worklynq access that service on your workspace’s behalf, within the permissions you approve. Those services are run by other companies under their own terms. We’re not responsible for them, and you can disconnect them at any time.</p>
+      <h2 id="agents">5. AI agents and your own AI apps</h2>
+      <ul>
+        <li><strong>AI coding agents.</strong> If your workspace connects an AI coding agent, such as Claude or Cursor, the agent can read the tickets you send it and make changes in the code repositories you connect, including opening pull requests. Agents never merge their own work. Your team decides what to review, merge and deploy, and is responsible for those changes. Agent sessions have the time and cost limits you set, and usage is billed to your own account with that provider.</li>
+        <li><strong>Your own AI apps.</strong> You can connect an AI app you already use, such as Claude, ChatGPT, Claude Code or Cursor, to your workspace. It acts as you, with your permissions, and can make changes if you allow it. You’re responsible for what you ask it to do. That app is provided by another company under its own terms, and your administrators can limit or turn off these connections.</li>
+      </ul>
 
-      <h2 id="use">6. Acceptable use</h2>
+      <h2 id="connections">6. Connected tools</h2>
+      <p>You can connect other services, such as Square, QuickBooks, Google (Search Console, Analytics and Business Profile), Facebook and Instagram, LinkedIn, Mailchimp, Gmail, Outlook, Google and Microsoft calendars, GitHub, Claude, Cursor, and your own software through a custom app feed. When you do, you let Worklynq access that service on your workspace’s behalf, within the permissions you approve, and you confirm you’re allowed to grant that access.</p>
+      <p>Most connections are read-only. Some let Worklynq act in the other service when you or your team ask it to, for example clocking people in and out on Square, publishing posts and replies, or opening pull requests. Those services are run by other companies under their own terms and policies, which you must follow. We’re not responsible for them, their availability, or changes they make to what they allow. Your administrators can disconnect them at any time.</p>
+
+      <h2 id="marketing">7. Posts, replies and promo emails</h2>
+      <ul>
+        <li>You’re responsible for everything published or sent from your workspace, including posts, review and comment replies, and promo emails, whether written by your team or by AI. Check them before they go out; approvals can require someone’s OK first.</li>
+        <li>Follow the rules of each channel you post to, and the laws that apply to marketing, such as advertising, consumer protection and anti-spam laws.</li>
+        <li>Only send promo emails to people who agreed to receive them, and honor unsubscribes. Promo emails are delivered through your own Mailchimp account.</li>
+        <li>Scheduled posts can be delayed or refused by a channel. Worklynq tries again and tells you, but we can’t promise a post goes out at a particular time.</li>
+      </ul>
+
+      <h2 id="operations">8. Records you keep in Worklynq</h2>
+      <ul>
+        <li>Worklynq helps you plan and keep records, such as food safety checks, shifts and clock-in times, training cards, inventory, orders and inspection reports. <strong>You remain responsible for complying with the laws and rules that apply to your business</strong>, including food safety and health codes, labor, payroll and wage-and-hour laws, and for the accuracy of the records you keep.</li>
+        <li>Suggested values, such as standard food safety ranges, are a starting point and aren’t legal or professional advice. Check them against the rules where you operate.</li>
+        <li>Times sent to connected tools, such as timecards on Square, should be reviewed before you use them for payroll.</li>
+        <li><strong>TV screens</strong> show a store’s orders, tasks or who’s on duty without anyone signing in. Anyone who can see the screen, or who has its link, can see what it shows. Choose where screens go and what they show, and keep screen links private.</li>
+      </ul>
+
+      <h2 id="apps">9. Phone apps</h2>
+      <p>The Worklynq apps for iPhone and Android are for people whose company already has a workspace. They’re free, and nothing is sold in them. We give you a personal, non-transferable license to use them on devices you own or control, as part of Worklynq and under these terms and the rules of the store you got them from. If you allow it, the apps use your phone’s notifications and camera.</p>
+      <p>If you got an app from Apple’s App Store: these terms are between you and Cohesync, not Apple. Apple has no obligation to provide maintenance or support for the app, and, to the extent the law allows, no other warranty obligation for it. Cohesync, not Apple, is responsible for addressing any claims about the app, including product liability claims, claims that it fails to meet a legal or regulatory requirement, consumer protection claims, and claims that it infringes someone else’s intellectual property. You confirm you’re not in a country subject to a US government embargo, and not on a US government list of prohibited or restricted parties. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you as they relate to the app.</p>
+
+      <h2 id="use">10. Acceptable use</h2>
       <p>Don’t use Worklynq to:</p>
       <ul>
         <li>break the law or anyone else’s rights, including privacy and intellectual property;</li>
         <li>upload malware, or try to break into, overload or disrupt Worklynq or other people’s workspaces;</li>
-        <li>get around access controls, usage limits or security measures;</li>
-        <li>send spam or harass people;</li>
+        <li>get around access controls, usage limits, AI credit limits, plan limits or security measures;</li>
+        <li>send spam, post misleading or unlawful content, or harass people;</li>
+        <li>use AI features to generate content that’s unlawful or harmful, or to mislead people about who wrote it where that matters;</li>
         <li>copy or resell Worklynq, or use it to build a competing product.</li>
       </ul>
       <p>We may suspend access that puts Worklynq, our customers or others at risk. Where we reasonably can, we’ll tell you first.</p>
 
-      <h2 id="billing">7. Plans and billing</h2>
-      <p>Some plans are paid. The price, number of seats and billing period are shown when you choose a plan. Paid plans renew automatically until cancelled. Fees are charged in advance and don’t include taxes, which you’re responsible for. If a payment fails, we may limit your workspace until it’s resolved. We’ll give notice before changing prices for your plan.</p>
+      <h2 id="billing">11. Plans, trials and billing</h2>
+      <ul>
+        <li><strong>Plans.</strong> Worklynq is priced per person, monthly or yearly. The plan, the number of people, the price and what’s included are shown when you choose a plan and on our <a href="/docs/plans-and-billing/">Plans &amp; billing</a> page. Prices are in US dollars and don’t include taxes, which you’re responsible for.</li>
+        <li><strong>Paying.</strong> Payments are handled by Stripe, our payment provider. Your card details go to Stripe and never reach Worklynq. Your workspace is set up once Stripe confirms the payment.</li>
+        <li><strong>Renewal.</strong> Plans renew automatically at the end of each month or year, and the card on file is charged in advance, until the subscription is cancelled.</li>
+        <li><strong>Free trials.</strong> With a trial code from us, you can start a free trial. You may be asked for a card to start it, but nothing is charged until the trial ends. Unless you cancel before then, the subscription starts and your card is charged on the date shown in Billing. Trial and promotion codes are subject to the conditions we set for them.</li>
+        <li><strong>Changing your plan.</strong> Moving to a more expensive plan or adding people takes effect once the payment goes through, and you’re charged the difference for the rest of the current period. Moving to a cheaper plan takes effect at your next renewal.</li>
+        <li><strong>Cancelling.</strong> Your System Admin can cancel in Worklynq at any time. Your workspace keeps working until the end of the period you’ve paid for, and nothing more is charged.</li>
+        <li><strong>Refunds.</strong> Fees already paid, including for unused time, people or credits, aren’t refunded, except where the law requires it or these terms or our <a href="/dpa/">Data Processing Agreement</a> say otherwise.</li>
+        <li><strong>Late or failed payments.</strong> If a payment fails, we may limit, pause or suspend your workspace until it’s resolved.</li>
+        <li><strong>Price changes.</strong> We’ll give notice before changing the price of your plan. The new price applies from your next renewal after that notice.</li>
+        <li>Plans can’t be bought or changed in the phone apps. Billing is managed on the web.</li>
+      </ul>
 
-      <h2 id="changes-service">8. Changes and availability</h2>
-      <p>We keep improving Worklynq, so features may change, and some may be labelled as early or beta. We work to keep Worklynq available and your data safe, but we can’t promise it will always be uninterrupted or error-free. If we ever remove something significant you rely on, we’ll tell you in advance where we can.</p>
+      <h2 id="credits">12. AI credits and plan limits</h2>
+      <ul>
+        <li>Each plan includes a monthly allowance of Worklynq AI credits for each person. Allowances start again each calendar month, and unused credits don’t carry over.</li>
+        <li>Your System Admin can buy extra credit packs, which are shared by your company. Each pack lasts 30 days from purchase, after which unused credits expire.</li>
+        <li>Credits have no cash value, can’t be transferred or exchanged, and are only for use in Worklynq. When credits run out, AI features that use them stop until more are available.</li>
+        <li>Plans also have other limits, such as how many integrations your company can connect and whether custom apps are included. At a limit, you can’t add more until you’re under it or change plan. Reaching a limit doesn’t disconnect anything you already have.</li>
+        <li>We may set or adjust AI limits to keep Worklynq running well and to prevent abuse.</li>
+      </ul>
 
-      <h2 id="ending">9. Ending your use</h2>
-      <p>You can stop using Worklynq at any time. Workspace administrators can ask us to close the workspace. We may close accounts that seriously or repeatedly break these terms. When a workspace closes, administrators can ask for an export of its content before it’s deleted. After closing, we delete workspace content within a reasonable time, except where we must keep something by law.</p>
+      <h2 id="changes-service">13. Changes, beta features and availability</h2>
+      <p>We keep improving Worklynq, so features may change. Some are labelled as early access, beta or “coming soon”. Beta features may not work as expected and may change or be removed. We work to keep Worklynq available and your data safe, but we can’t promise it will always be uninterrupted or error-free, or that connected services will always be reachable. If we ever remove something significant you rely on, we’ll tell you in advance where we can.</p>
 
-      <h2 id="disclaimers">10. Disclaimers</h2>
-      <p>Apart from what these terms say, Worklynq is provided “as is” and “as available”, without warranties of any kind, including fitness for a particular purpose, to the extent the law allows.</p>
+      <h2 id="ending">14. Ending your use</h2>
+      <p>You can stop using Worklynq at any time, and your System Admin can cancel your company’s subscription (see <a href="#billing">section 11</a>). We may close accounts or workspaces that seriously or repeatedly break these terms, or whose subscription has ended.</p>
+      <p>When a subscription ends, including when a trial ends without payment or payments keep failing, the workspace is deactivated: nobody can sign in, but its content is kept for 30 days so it can be reactivated or exported. After that, we delete workspace content within 30 days, and from backups within a further 90 days, except where we must keep something by law, such as billing records.</p>
 
-      <h2 id="liability">11. Limitation of liability</h2>
+      <h2 id="feedback">15. Feedback</h2>
+      <p>If you send us ideas or suggestions about Worklynq, we may use them without any obligation to you.</p>
+
+      <h2 id="disclaimers">16. Disclaimers</h2>
+      <p>Apart from what these terms say, Worklynq is provided “as is” and “as available”, without warranties of any kind, including fitness for a particular purpose, to the extent the law allows. We don’t warrant that AI output, connected data or suggested values are accurate or complete.</p>
+
+      <h2 id="liability">17. Limitation of liability</h2>
       <p>To the extent the law allows, Cohesync isn’t liable for indirect, incidental, special or consequential damages, or for lost profits, revenue or data. Our total liability for any claim relating to Worklynq is limited to the amount you paid us for Worklynq in the 12 months before the claim, or US $100 if you haven’t paid us anything. Some places don’t allow these limits, so they may not apply to you.</p>
 
-      <h2 id="law">12. Governing law and disputes</h2>
+      <h2 id="law">18. Governing law and disputes</h2>
       <p>These terms are governed by the laws of the State of Delaware, USA, without regard to its conflict-of-law rules. Any dispute relating to these terms or to Worklynq will be decided exclusively in the state or federal courts located in Santa Clara County, California, and you and we agree to those courts’ jurisdiction. Before going to court, we’d both try to resolve the issue informally first: contact us and we’ll work with you in good faith for at least 30 days. Nothing here stops either side from asking a court for urgent relief to protect its rights or data.</p>
 
-      <h2 id="changes-terms">13. Changes to these terms</h2>
+      <h2 id="changes-terms">19. Changes to these terms</h2>
       <p>We may update these terms. If a change is significant, we’ll tell you through Worklynq or by email before it takes effect. Continuing to use Worklynq after that means you accept the updated terms.</p>
 
-      <h2 id="contact">14. Contact</h2>
+      <h2 id="contact">20. Contact</h2>
       <p>Questions about these terms: <a href="mailto:support@cohesync.com">support@cohesync.com</a>.</p>
       <p>Cohesync Inc.<br>349 Cobalt Way, Suite 304<br>Sunnyvale, CA 94085, USA<br><a href="https://cohesync.com">cohesync.com</a></p>
     </article>

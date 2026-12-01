@@ -56,7 +56,7 @@
   .intro{margin:28px 0 8px; font-size:17.5px; color:var(--ink-soft);}
   .toc{margin:32px 0 8px; padding:20px 24px; background:var(--sage); border:1px solid var(--line); border-radius:10px;}
   .toc strong{display:block; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px;}
-  .toc ol{margin:0; padding-left:20px; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(7, auto); grid-auto-flow:column; column-gap:44px; font-size:15px;}
+  .toc ol{margin:0; padding-left:20px; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(8, auto); grid-auto-flow:column; column-gap:44px; font-size:15px;}
   .toc li{margin:3px 0;}
   .toc a{text-decoration:none;}
   .toc a:hover{text-decoration:underline;}
@@ -112,17 +112,20 @@
   <div class="wrap">
     <article class="doc">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: October 14, 2026</p>
-      <p class="intro">This policy explains what information Cohesync Inc. (“Cohesync”, “we”, “us”) collects when you use Worklynq or visit worklynq.com, how we use it, who helps us process it, and the choices you have.</p>
+      <p class="updated">Last updated: December 1, 2026</p>
+      <p class="intro">This policy explains what information Cohesync Inc. (“Cohesync”, “we”, “us”) collects when you use Worklynq, including the web app and the Worklynq phone apps, or visit worklynq.com, how we use it, who helps us process it, and the choices you have.</p>
 
       <nav class="toc" aria-label="On this page">
         <strong>On this page</strong>
         <ol>
           <li><a href="#collect">What we collect</a></li>
+          <li><a href="#others">People who don’t use Worklynq</a></li>
           <li><a href="#use">How we use it</a></li>
           <li><a href="#ai">AI processing</a></li>
+          <li><a href="#voice">Voice</a></li>
+          <li><a href="#connections">Connected tools</a></li>
           <li><a href="#providers">Who helps us</a></li>
-          <li><a href="#cookies">Cookies and browser storage</a></li>
+          <li><a href="#cookies">Cookies, browser storage and notifications</a></li>
           <li><a href="#where">Where data is stored</a></li>
           <li><a href="#security">Security</a></li>
           <li><a href="#retention">How long we keep it</a></li>
@@ -136,72 +139,113 @@
 
       <h2 id="collect">1. What we collect</h2>
       <ul>
-        <li><strong>Account details:</strong> your name, email address, password (stored only in hashed form), profile photo if you add one, and your role in a workspace.</li>
-        <li><strong>Your content:</strong> what you and your team add to Worklynq, such as tickets, comments, documents, files and images.</li>
-        <li><strong>Connected tools:</strong> if your workspace connects a service such as GitHub, Jira, Confluence, Gmail, Claude or Cursor, we store the access it grants (kept encrypted) and the information we fetch from it to show in Worklynq.</li>
-        <li><strong>Billing details:</strong> for paid plans, the billing contact and payment method. For cards we keep only the last four digits.</li>
-        <li><strong>Technical information:</strong> logs created when you use Worklynq, such as IP address, browser, the pages and features used, and errors. We use these to keep the service running and secure.</li>
-        <li><strong>Website forms:</strong> when you request a demo or contact us on worklynq.com, the name, email address and message you send.</li>
+        <li><strong>Account details:</strong> your name, email address, password (stored only in hashed form), profile photo if you add one, your role in a workspace, and the stores or locations you belong to.</li>
+        <li><strong>Sign-up details:</strong> when you create a workspace, your company’s name, its workspace address, the plan and number of people you choose, and the code we email you to confirm your address.</li>
+        <li><strong>Your content:</strong> what you and your team add to Worklynq, such as tickets, comments, chat messages, documents, files and images, and files you give Assist to read.</li>
+        <li><strong>Operations records:</strong> if your company uses these modules, shifts and clock-in and clock-out times, food safety readings with the initials of who took them, training cards and their expiry dates, inventory counts, approvals, and orders.</li>
+        <li><strong>Customer records:</strong> if your company keeps them in Worklynq, its customers’ names, phone numbers, email addresses, orders and purchases, and whether they agreed to receive promo emails.</li>
+        <li><strong>Connected tools:</strong> if your workspace connects another service, the access it grants (kept encrypted) and the information we fetch from it to show in Worklynq. See <a href="#connections">section 6</a>.</li>
+        <li><strong>AI apps and tokens:</strong> if you connect your own AI app, such as Claude or ChatGPT, or create a personal API token, the connection, what you allowed it to do, and a log of what it did.</li>
+        <li><strong>AI usage:</strong> the AI credits each person uses, by feature and day, and the questions asked in Assist and AI Search, so they show in your history and usage pages.</li>
+        <li><strong>Voice:</strong> if you ask Assist out loud, the recording, only for as long as it takes to turn it into text. See <a href="#voice">section 5</a>.</li>
+        <li><strong>Phone app and notifications:</strong> if you turn on notifications, a token from your phone’s or browser’s push service so we can deliver them, and the workspace your phone app should open. Photos you take with the app are only uploaded when you choose to add them.</li>
+        <li><strong>Billing details:</strong> for paid plans, the billing contact, plan, invoices and payments. Card details are collected by Stripe and never reach Worklynq; we receive only details such as the card brand and last four digits.</li>
+        <li><strong>Technical information:</strong> logs created when you use Worklynq, such as IP address, browser or device, the pages and features used, and errors. We use these to keep the service running and secure.</li>
+        <li><strong>Website forms and support:</strong> when you request a demo, contact us on worklynq.com, or email support, the name, email address and message you send.</li>
       </ul>
 
-      <h2 id="use">2. How we use it</h2>
+      <h2 id="others">2. People who don’t use Worklynq</h2>
+      <p>Companies that use Worklynq may keep information about people who don’t have a Worklynq account, such as their customers, the people who comment on or review their social pages and Google Business Profile, the senders of emails to a connected company mailbox, people in calendar events, and contacts in QuickBooks, Square or their own software. We process this information on behalf of that company, which decides what it holds and why. If you’re one of these people, please contact the company first. You can also email us and we’ll pass your request on and help the company respond. For Facebook and Instagram, see <a href="/data-deletion/">Data Deletion</a>.</p>
+
+      <h2 id="use">3. How we use it</h2>
       <ul>
-        <li>To run Worklynq for you: sign you in, show your workspace, store your files, and send the emails the product needs, such as invitations, password resets and notifications.</li>
-        <li>To provide AI features your workspace uses (see below).</li>
+        <li>To run Worklynq for you: sign you in, show your workspace, store your files, show data from the tools you connect, publish the posts and replies you schedule, and send the emails and notifications the product needs, such as invitations, sign-in codes, password resets, ticket updates, daily briefs and scheduled reports.</li>
+        <li>To provide AI features your workspace uses (see below), and to count AI credits against your plan.</li>
+        <li>To set up workspaces, take payments, manage subscriptions and trials, and send receipts and invoices.</li>
         <li>To keep Worklynq secure, prevent abuse and fix problems.</li>
-        <li>To answer you when you contact us, and to handle billing.</li>
+        <li>To answer you when you contact us.</li>
       </ul>
-      <p>We don’t sell your personal information, we don’t use your content for advertising, and we don’t use your content to train AI models.</p>
+      <p>We don’t sell your personal information or share it for cross-context behavioral advertising, we don’t use your content for advertising, and we don’t use your content to train AI models.</p>
 
-      <h2 id="ai">3. AI processing</h2>
-      <p>When you use the AI assistant, Worklynq sends the relevant content to AI models hosted on Amazon Bedrock (Amazon Web Services) to produce the answer. If your workspace connects an AI coding agent, the tickets you hand to it, and the code repositories you connect, are processed by that provider (Anthropic for Claude, Anysphere for Cursor) under your workspace’s own account with them.</p>
+      <h2 id="ai">4. AI processing</h2>
+      <ul>
+        <li>When you use Worklynq’s built-in AI, such as Assist, AI Search, AI agents, dashboards, scheduled report summaries or AI writing for posts, Worklynq sends only the content needed for the result to AI models hosted on Amazon Bedrock (Amazon Web Services), and gets the result back.</li>
+        <li>If your company sets up its own Anthropic or OpenAI API key for a feature, that feature uses your company’s account with that provider instead.</li>
+        <li>If your workspace connects an AI coding agent, the tickets you hand to it, and the code repositories you connect, are processed by that provider (Anthropic for Claude, Anysphere for Cursor) under your workspace’s own account with them.</li>
+        <li>If you connect your own AI app to Worklynq, such as Claude or ChatGPT, it can read and change what you can, as you allowed, and what it reads is processed by that app’s provider under your account with them.</li>
+        <li>AI acts with the permissions of the person it works for, and the providers we use process content only to give you results. None of them, and not us, use your content to train AI models.</li>
+      </ul>
 
-      <h2 id="providers">4. Who helps us</h2>
+      <h2 id="voice">5. Voice</h2>
+      <ul>
+        <li>Nothing is recorded until you tap the microphone in Assist, and a dot shows while it’s listening.</li>
+        <li>Your recording is turned into text on Worklynq’s own servers and then thrown away. It isn’t stored or logged. Only the text is kept, in the chat, like a typed question.</li>
+        <li>Spoken answers are made on Worklynq’s own servers from the answer’s text, and aren’t kept.</li>
+        <li>If you turn on “Hey Worklynq”, your device listens for the phrase itself, only while Worklynq is open and on screen. Nothing is sent anywhere until the phrase is heard.</li>
+        <li>A System Admin can turn voice off for the whole company. Then the microphone uses your browser’s own speech recognition, where there is one, under your browser maker’s privacy terms.</li>
+      </ul>
+
+      <h2 id="connections">6. Connected tools</h2>
+      <p>A workspace’s administrators choose which services to connect, such as Square, QuickBooks, Google (Search Console, Analytics and Business Profile), Facebook and Instagram, LinkedIn, Mailchimp, Gmail, Outlook, Google and Microsoft calendars, GitHub, Claude, Cursor, or their own software. Each connection asks you to sign in and approve, and Worklynq only reaches what you allow. Depending on the service, we fetch information such as sales and orders, financial reports and invoices, search and website statistics, posts with their results and comments, reviews, the number and senders of emails to a company mailbox, calendar bookings, and code activity. We use it only to show it in your workspace, answer your questions about it, and act in that service when your team asks, for example publishing a post.</p>
+      <p>Connected services are run by other companies under their own privacy policies. Disconnecting a service deletes the access tokens we hold for it straight away. Information already copied into the workspace stays there until it’s deleted.</p>
+      <p><strong>Google user data.</strong> Worklynq’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. We use Google user data only to provide the features you connected it for, we don’t use it for advertising, we don’t sell it, we don’t use it to train AI models, and people at Cohesync don’t read it except with your permission, for security, or where the law requires.</p>
+
+      <h2 id="providers">7. Who helps us</h2>
       <p>We use a small number of service providers to run Worklynq. They may process your information only to provide their service to us.</p>
       <table>
         <thead><tr><th>Provider</th><th>What for</th></tr></thead>
         <tbody>
-          <tr><td>Google Cloud</td><td>Hosting the application, its databases and stored files</td></tr>
-          <tr><td>Amazon Web Services</td><td>Sending email (Amazon SES) and AI models (Amazon Bedrock)</td></tr>
-          <tr><td>Anthropic, Anysphere (Cursor)</td><td>AI coding agents, only if your workspace connects them</td></tr>
-          <tr><td>GitHub</td><td>Hosting the worklynq.com website; code work, if your workspace connects it</td></tr>
+          <tr><td>Google Cloud</td><td>Hosting the application, its databases and stored files, and Worklynq’s voice service; phone notifications (Firebase Cloud Messaging)</td></tr>
+          <tr><td>Amazon Web Services</td><td>AI models for Worklynq’s built-in AI (Amazon Bedrock)</td></tr>
+          <tr><td>Stripe</td><td>Payments, subscriptions, invoices and receipts</td></tr>
+          <tr><td>Resend</td><td>Sending Worklynq’s emails, such as invitations, sign-in codes, notifications and reports</td></tr>
+          <tr><td>Google Workspace</td><td>Our support mailbox and company email</td></tr>
+          <tr><td>Apple, Google, Microsoft, Mozilla</td><td>Delivering notifications you turn on, through your phone’s or browser’s push service</td></tr>
+          <tr><td>GitHub</td><td>Hosting the worklynq.com website</td></tr>
           <tr><td>FormSubmit</td><td>Delivering messages sent through the worklynq.com forms</td></tr>
           <tr><td>Google Fonts</td><td>Fonts on worklynq.com, loaded from Google’s servers</td></tr>
         </tbody>
       </table>
+      <p>Services your workspace chooses to connect (<a href="#connections">section 6</a>) work under your own account with them and aren’t our providers.</p>
       <p>We may also share information if the law requires it, to protect people’s safety or our rights, or as part of a merger or sale of our business, in which case this policy continues to apply.</p>
 
-      <h2 id="cookies">5. Cookies and browser storage</h2>
-      <p>Worklynq keeps your sign-in and a few preferences in your browser’s local storage so you stay signed in. We don’t use advertising or analytics cookies, and we don’t track you across other websites.</p>
+      <h2 id="cookies">8. Cookies, browser storage and notifications</h2>
+      <p>Worklynq keeps your sign-in and a few preferences, such as your appearance and voice settings, in your browser’s local storage so you stay signed in. If you turn on “Hey Worklynq”, the files it needs to recognize the phrase are stored in your browser too. The phone app remembers which workspace to open. Stripe’s checkout page uses its own cookies to process payments and prevent fraud. We don’t use advertising or analytics cookies, and we don’t track you across other websites.</p>
+      <p>Notifications are off until you allow them on your phone or in your browser. You can turn them off at any time in your phone’s or browser’s settings, and signing out of the phone app removes it from notifications.</p>
 
-      <h2 id="where">6. Where data is stored</h2>
+      <h2 id="where">9. Where data is stored</h2>
       <p>Worklynq data is stored with Google Cloud and Amazon Web Services in the United States. If you use Worklynq from another country, your information is transferred to and processed in the United States.</p>
 
-      <h2 id="security">7. Security</h2>
-      <p>Connections to Worklynq are encrypted (HTTPS). Data is encrypted at rest by our cloud providers, access to connected tools is stored encrypted, uploaded files are kept in private storage, and each workspace’s data is kept separate. No system is perfectly secure, but we work to protect your information and will notify affected customers of a breach as the law requires.</p>
+      <h2 id="security">10. Security</h2>
+      <p>Connections to Worklynq are encrypted (HTTPS). Data is encrypted at rest by our cloud providers, access to connected tools is stored encrypted with a key that belongs to your workspace alone, uploaded files are kept in private storage, and each company has its own workspace with its own database. TV screens show only what a manager chose, from a secret link or a code. No system is perfectly secure, but we work to protect your information and will notify affected customers of a breach as the law requires. More detail is on <a href="/docs/security/">Security &amp; data</a>.</p>
 
-      <h2 id="retention">8. How long we keep it</h2>
-      <p>We keep workspace content for as long as the workspace is active. When a workspace is closed, we delete its content within a reasonable time, except where we must keep something by law, for example billing records. Technical logs are kept for a limited period for security and troubleshooting.</p>
-
-      <h2 id="choices">9. Your choices and rights</h2>
+      <h2 id="retention">11. How long we keep it</h2>
       <ul>
-        <li>You can update your name and profile photo in your profile settings at any time.</li>
-        <li><strong>Information in your company’s workspace</strong> (tickets, documents, files, your profile and activity there) belongs to your company, not to Cohesync. We only process it to run Worklynq for your company, so we can’t act on requests to access, correct, export or delete it ourselves. Please ask your workspace administrator, who can do this in Worklynq. If you contact us, we’ll pass your request to them, and we help them respond as our <a href="/dpa/">Data Processing Agreement</a> requires.</li>
-        <li><strong>Information we hold ourselves</strong>, such as a workspace’s billing contact or what you send through the worklynq.com forms: you can ask us to access, correct or delete it using the details below. We may need to confirm your identity first.</li>
-        <li>Depending on where you live, you may have further rights under laws such as the GDPR or the California Consumer Privacy Act, which you can exercise in the same way.</li>
-        <li>Workspace administrators can disconnect connected tools at any time. For Facebook and Instagram, see <a href="/data-deletion/">Data Deletion</a>.</li>
+        <li>We keep workspace content for as long as the workspace is active.</li>
+        <li>When a subscription ends, the workspace is deactivated and its content is kept for 30 days so it can be reactivated or exported. After that, we delete it within 30 days, and from backups within a further 90 days, except where we must keep something by law, for example billing records.</li>
+        <li>Voice recordings aren’t kept at all. Access tokens for a connected tool are deleted when it’s disconnected, and notification tokens when you sign out of the phone app or they stop working.</li>
+        <li>Technical logs are kept for a limited period for security and troubleshooting.</li>
       </ul>
 
-      <h2 id="workspace">10. Workspace administrators</h2>
-      <p>If you use Worklynq through your employer or another organization, that organization controls its workspace and decides how its content is used. We process that content on its behalf, under our <a href="/dpa/">Data Processing Agreement</a>, so requests about that content go to your workspace administrator.</p>
+      <h2 id="choices">12. Your choices and rights</h2>
+      <ul>
+        <li>You can update your name, profile photo, notifications and voice settings in Worklynq at any time.</li>
+        <li>Information in your company’s workspace (tickets, documents, files, your profile and activity there) belongs to your company, not to Cohesync. We only process it to run Worklynq for your company, so we can’t act on requests to access, correct, export or delete it ourselves. Please ask your workspace administrator, who can do this in Worklynq, including removing your account. If you contact us, we’ll pass your request to them, and we help them respond as our <a href="/dpa/">Data Processing Agreement</a> requires.</li>
+        <li>Information we hold ourselves, such as sign-up details, a workspace’s billing contact, support emails, or what you send through the worklynq.com forms: you can ask us to access, correct or delete it using the details below. We may need to confirm your identity first.</li>
+        <li>Depending on where you live, you may have further rights under laws such as the GDPR or the California Consumer Privacy Act, which you can exercise in the same way. We won’t treat you differently for using them.</li>
+        <li>Workspace administrators can disconnect connected tools and AI apps at any time. For Facebook and Instagram, see <a href="/data-deletion/">Data Deletion</a>.</li>
+      </ul>
 
-      <h2 id="children">11. Children</h2>
+      <h2 id="workspace">13. Workspace administrators</h2>
+      <p>If you use Worklynq through your employer or another organization, that organization controls its workspace and decides how its content is used, including which modules are on, which tools are connected, and whether AI and voice features are available. We process that content on its behalf, under our <a href="/dpa/">Data Processing Agreement</a>, so requests about that content go to your workspace administrator.</p>
+
+      <h2 id="children">14. Children</h2>
       <p>Worklynq is for businesses and isn’t meant for children. We don’t knowingly collect information from anyone under 16.</p>
 
-      <h2 id="changes">12. Changes to this policy</h2>
+      <h2 id="changes">15. Changes to this policy</h2>
       <p>We may update this policy as Worklynq changes. If a change is significant, we’ll tell you through Worklynq or by email. The date at the top shows when it was last updated.</p>
 
-      <h2 id="contact">13. Contact</h2>
+      <h2 id="contact">16. Contact</h2>
       <p>Questions or requests about your information: <a href="mailto:support@cohesync.com">support@cohesync.com</a>.</p>
       <p>Cohesync Inc.<br>349 Cobalt Way, Suite 304<br>Sunnyvale, CA 94085, USA<br><a href="https://cohesync.com">cohesync.com</a></p>
     </article>
