@@ -763,12 +763,14 @@
       // Tapping the W says what Worklynq does (on phones the core is just the logo).
       orbit.querySelector('.wq-hub-logo').addEventListener('click', function () {
         if (moved) return;
-        say('Worklynq', 'runs the day and recommends what’s next.'); idleUntil = performance.now() + 7000;
+        say('Worklynq', 'runs the day and recommends what’s next.'); idleUntil = performance.now() + PAUSE;
       });
       var NS = 'http://www.w3.org/2000/svg', TAU = Math.PI * 2, STEP = TAU / sats.length, FRONT = Math.PI / 2;
       var lines = sats.map(function () { var l = document.createElementNS(NS, 'line'); svg.appendChild(l); return l; });
       orbit.classList.add('is-live');
       var a = FRONT - STEP / 2, vel = 0, target = null, dragging = false, idleUntil = 0, onScreen = false, raf = 0, front = -1, last = 0;
+      // After a drag or a tap it rests for PAUSE ms, then eases back up to SPIN (radians a second).
+      var PAUSE = 2500, SPIN = 0.22, spin = SPIN;
       function frontIndex() { var best = 0, bd = 9; sats.forEach(function (s, i) { var d = Math.abs(Math.atan2(Math.sin(a + i * STEP - FRONT), Math.cos(a + i * STEP - FRONT))); if (d < bd) { bd = d; best = i; } }); return best; }
       function setFront(i) {
         if (i === front) return; front = i;
@@ -797,7 +799,7 @@
         } else if (!dragging) {
           if (Math.abs(vel) > 0.02) { a += vel * dt; vel *= Math.pow(0.04, dt); }
           else if (vel !== 0) { vel = 0; snapTo(frontIndex()); }
-          else if (!reduce && now > idleUntil) a += 0.22 * dt;
+          else if (!reduce && now > idleUntil) { spin = Math.min(SPIN, spin + SPIN * dt * 0.8); a += spin * dt; }
         }
         draw(); setFront(frontIndex());
         raf = onScreen && !document.hidden ? requestAnimationFrame(tick) : 0;
@@ -805,13 +807,13 @@
       function wake() { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }
       function snapTo(i) {
         var t = FRONT - i * STEP; t += Math.round((a - t) / TAU) * TAU;
-        target = t; vel = 0; idleUntil = performance.now() + 7000; wake();
+        target = t; vel = 0; spin = 0; idleUntil = performance.now() + PAUSE; wake();
       }
       sats.forEach(function (s, i) { s.querySelector('button').addEventListener('click', function (e) { if (moved) { e.preventDefault(); return; } snapTo(i); }); });
       var px = 0, pt = 0, moved = false, startX = 0;
       orbit.addEventListener('pointerdown', function (e) {
         if (e.button !== 0) return;
-        dragging = true; moved = false; startX = px = e.clientX; pt = performance.now(); target = null; vel = 0;
+        dragging = true; moved = false; startX = px = e.clientX; pt = performance.now(); target = null; vel = 0; spin = 0;
         orbit.classList.add('is-dragging'); wake();
       });
       window.addEventListener('pointermove', function (e) {
@@ -822,13 +824,19 @@
         a -= dx * k; vel = -dx * k / Math.max(0.008, (now - pt) / 1000);
         px = e.clientX; pt = now;
       });
-      window.addEventListener('pointerup', function () {
+      // A touch that turns into a page scroll ends with pointercancel, not pointerup: end the drag either way,
+      // so the orbit never stays stuck "dragging" and always resumes.
+      function endDrag(e) {
         if (!dragging) return;
-        dragging = false; orbit.classList.remove('is-dragging'); idleUntil = performance.now() + 7000;
-        if (performance.now() - pt > 80) vel = 0;
+        dragging = false; orbit.classList.remove('is-dragging'); idleUntil = performance.now() + PAUSE; spin = 0;
+        if (!e || e.type !== 'pointerup' || performance.now() - pt > 80) vel = 0;
         if (reduce || Math.abs(vel) < 0.02) { vel = 0; snapTo(frontIndex()); }
         setTimeout(function () { moved = false; }, 0);
-      });
+        wake();
+      }
+      window.addEventListener('pointerup', endDrag);
+      window.addEventListener('pointercancel', endDrag);
+      window.addEventListener('blur', function () { endDrag() });
       window.addEventListener('resize', function () { draw(); });
       draw(); setFront(frontIndex());
       if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; if (onScreen) wake(); }, { threshold: 0.15 }).observe(orbit);
