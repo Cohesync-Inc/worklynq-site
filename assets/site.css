@@ -563,8 +563,8 @@ header.nav{
   border-radius:18px;
   padding:48px 56px;
   display:grid;
-  grid-template-columns:auto 1fr;
-  gap:56px;
+  grid-template-columns:1fr;
+  gap:0;
   align-items:center;
   position:relative;
   overflow:hidden;
@@ -639,11 +639,12 @@ header.nav{
   font-size:18px;
   color:var(--ink-soft);
 }
+.beta-body .beta-eyebrow{margin-bottom:14px;}
 .beta-body h2{
   font-size:clamp(24px, 2.8vw, 34px);
   line-height:1.15;
   color:var(--teal-deep);
-  max-width:22ch;
+  max-width:30ch;
 }
 .beta-lede{
   margin:16px 0 0;
