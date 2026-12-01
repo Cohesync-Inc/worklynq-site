@@ -1,28 +1,46 @@
 WEBVTT
 
-00:00:00.633 --> 00:00:09.252
-Everything you pay for is in one place. In this video, you’ll see your plan, add users, find your invoices, and buy extra AI credits.
+1
+00:00:00.633 --> 00:00:11.087
+Everything you pay for is in one place. In this video, you’ll see your plan, add users, find your invoices, buy extra AI credits, and cancel if you ever need to.
 
-00:00:10.333 --> 00:00:18.632
+2
+00:00:12.167 --> 00:00:20.465
 In the Admin console, open Subscription, under Billing. It shows your plan and what it includes, your next payment, and the card it’s paid with.
 
-00:00:19.067 --> 00:00:26.448
+3
+00:00:20.900 --> 00:00:28.281
 You pay per user. Here, eight users are paid for, and seven are active. To make room for more people, click Add users.
 
-00:00:26.900 --> 00:00:34.623
+4
+00:00:28.733 --> 00:00:36.456
 Choose how many. You’re charged only for the rest of this billing period, and the new users are ready as soon as the payment goes through.
 
-00:00:35.067 --> 00:00:45.200
-Change plan compares Basic, Advance and Premium, and the AI credits each includes. Moving up applies right away. A cheaper plan starts at your next renewal.
+5
+00:00:36.900 --> 00:00:45.775
+Change plan compares Pro and Max, and the AI credits each includes. Moving up applies right away. A cheaper plan starts at your next renewal.
 
-00:00:45.633 --> 00:00:50.263
+6
+00:00:46.233 --> 00:00:50.863
 Invoices lists every invoice. View one, or download it as a PDF.
 
-00:00:50.700 --> 00:01:00.172
+7
+00:00:51.300 --> 00:01:00.772
 Credit packs are for AI. Each person gets credits with your plan every month. When someone runs out, they use extra credits from a pack, shared by everyone.
 
-00:01:00.633 --> 00:01:08.825
-Bigger packs cost less per credit. Extra credits are for the month you buy them in. Every purchase, with its receipt, is listed below.
+8
+00:01:01.233 --> 00:01:12.753
+Bigger packs cost less per credit. Each pack lasts thirty days from the day you buy it, and the oldest is used first. Every purchase is listed below, with when it expires and its receipt.
 
-00:01:09.267 --> 00:01:13.512
+9
+00:01:13.200 --> 00:01:22.309
+Need to stop? Back on Subscription, click Cancel subscription. Everything keeps working until the end of what you’ve paid for, and nothing more is charged.
+
+10
+00:01:22.767 --> 00:01:32.303
+After that, nobody at your company can sign in, and your data is kept for up to thirty days. Changed your mind? Click Keep subscription any time before then.
+
+11
+00:01:32.767 --> 00:01:37.012
 All payments go through Stripe, so your card details never reach Worklynq.
+
