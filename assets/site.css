@@ -80,13 +80,22 @@ header.nav{
   background:
     radial-gradient(closest-side at 22% 50%, rgba(47,174,142,.34), transparent 75%),
     radial-gradient(closest-side at 70% 50%, rgba(31,143,118,.18), transparent 80%);
+  background-size:140% 160%, 150% 170%;
+  background-repeat:no-repeat;
   filter:blur(14px);
-  animation:brand-glow 6s ease-in-out infinite;
+  animation:brand-glow 6s ease-in-out infinite, brand-drift 14s ease-in-out infinite;
   pointer-events:none;
 }
 @keyframes brand-glow{
   0%,100%{opacity:.75; transform:scale(1);}
   50%{opacity:1; transform:scale(1.06);}
+}
+/* The two colour spots wander slowly in opposite directions behind the logo. */
+@keyframes brand-drift{
+  0%,100%{background-position:0% 50%, 100% 50%;}
+  25%{background-position:35% 20%, 70% 80%;}
+  50%{background-position:80% 60%, 20% 40%;}
+  75%{background-position:40% 85%, 60% 15%;}
 }
 @media (prefers-reduced-motion: reduce){ .brand::before{animation:none;} }
 .nav-links{
