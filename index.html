@@ -81,7 +81,7 @@
       <a href="/how-it-works/">How it works</a>
       <a href="#plans">Plans</a>
       <a href="/docs/">Docs</a>
-      <a class="nav-cta" href="#demo">Request a demo</a>
+      <a class="nav-cta" href="https://login.worklynq.net/signup">Try Worklynq</a>
     </nav>
   </div>
 </header>
@@ -99,7 +99,6 @@
         <p class="lede">Worklynq is built to bring your teams, operations, documents, enterprise tools, and AI into one connected intelligent platform, helping you run your business with shared context, connected intelligence, and AI-powered execution.</p>
         <p class="lede lede-accent">So your teams spend less time searching, coordinating, and managing information—and more time moving the business forward.</p>
         <a class="hero-watch" href="#tour"><span class="hero-watch-fill" aria-hidden="true"></span><span class="hero-watch-play" aria-hidden="true"></span><span class="hero-watch-label">Watch a day on Worklynq</span><span class="hero-watch-time">2 min</span></a>
-        <p class="hero-plans">Two plans, every module included: <strong>Pro</strong> $25 and <strong>Max</strong> $49 per person a month, less for bigger teams. <a href="#plans">See plans <span aria-hidden="true">&rarr;</span></a></p>
       </div>
 
       <div class="hero-visual">
@@ -222,21 +221,21 @@
     <div class="wrap">
       <div class="beta-card">
         <div class="beta-date">
-          <span class="beta-eyebrow"><span class="beta-eyebrow-text">Beta opens</span></span>
+          <span class="beta-eyebrow"><span class="beta-eyebrow-text">Open now</span></span>
           <span class="beta-month">December</span>
           <span class="beta-year">2026</span>
         </div>
         <div class="beta-body">
-          <h2 id="beta-title">The Worklynq beta opens this December.</h2>
-          <p class="beta-lede">We're inviting a small group of businesses to run real work on Worklynq before general availability — and to help shape what it becomes.</p>
+          <h2 id="beta-title">Worklynq is open. Start today.</h2>
+          <p class="beta-lede">Sign up in minutes, pick a plan, and run real work on Worklynq today. No invitation needed — and you'll help shape what it becomes.</p>
           <ul class="beta-perks">
             <li><strong>Your own workspace</strong><span class="perk-text">A Worklynq workspace at your own address, set up for your industry.</span></li>
             <li><strong>A direct line to the team</strong><span class="perk-text">Talk to the people building it, not a ticket queue.</span></li>
-            <li><strong>Shape the roadmap</strong><span class="perk-text">Beta feedback decides what ships next.</span></li>
+            <li><strong>Shape the roadmap</strong><span class="perk-text">Your feedback decides what ships next.</span></li>
           </ul>
           <div class="beta-ctas">
-            <a class="btn-beta" href="#demo" data-interest="Joining the December beta">Request beta access</a>
-            <span class="beta-note">Limited spots &middot; invitations go out in December</span>
+            <a class="btn-beta" href="https://login.worklynq.net/signup">Try Worklynq</a>
+            <span class="beta-note">Pay on Stripe&rsquo;s secure checkout &middot; have a trial code? Enter it at sign-up</span>
           </div>
         </div>
       </div>
@@ -419,7 +418,7 @@
             <li>Up to 3 integrations</li>
             <li>Standard support</li>
           </ul>
-          <a class="plan-btn" href="#demo" data-interest="Joining the December beta">Request beta access</a>
+          <a class="plan-btn" href="https://login.worklynq.net/signup">Start with Pro</a>
         </article>
         <article class="plan-card plan-card--max">
           <span class="plan-badge">Most AI</span>
@@ -432,7 +431,7 @@
             <li>Unlimited integrations, including Custom apps</li>
             <li>Priority support</li>
           </ul>
-          <a class="plan-btn plan-btn--solid" href="#demo" data-interest="Joining the December beta">Request beta access</a>
+          <a class="plan-btn plan-btn--solid" href="https://login.worklynq.net/signup">Start with Max</a>
         </article>
       </div>
       <div class="plans-bands">
@@ -448,7 +447,7 @@
           </tbody>
         </table>
         </div>
-        <p class="plans-note">Yearly is ten times monthly, so two months are free. Prices are in US dollars and exclude tax. Beta customers can start with a free trial code. <a href="/docs/plans-and-billing/">Full plan details</a></p>
+        <p class="plans-note">Yearly is ten times monthly, so two months are free. Prices are in US dollars and exclude tax. Have a trial code? Enter it at sign-up for a free trial. <a href="/docs/plans-and-billing/">Full plan details</a></p>
       </div>
     </div>
   </section>
@@ -518,7 +517,6 @@
             <label for="demo-interest">What would you like to see?</label>
             <select id="demo-interest" name="interest">
               <option>All of Worklynq</option>
-              <option>Joining the December beta</option>
               <option>Project management</option>
               <option>Business operations</option>
               <option>Product management</option>
@@ -555,6 +553,7 @@
         <a href="/integrations/">Integrations</a>
         <a href="/how-it-works/">How it works</a>
         <a href="/docs/">Docs</a>
+        <a href="https://login.worklynq.net/signup">Try Worklynq</a>
         <a href="#demo">Request a demo</a>
         <a href="/terms/">Terms of Use</a>
         <a href="/privacy/">Privacy Policy</a>
@@ -635,7 +634,7 @@
     [].forEach.call(sel.options, function (o) { if (o.value === want) sel.value = want; });
   })();
 
-  // "Request beta access" jumps to the demo form and pre-selects the beta option.
+  // Links with data-interest jump to the demo form and pre-select that option.
   document.querySelectorAll('a[data-interest]').forEach(function (a) {
     a.addEventListener('click', function () {
       var sel = document.getElementById('demo-interest');
