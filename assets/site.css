@@ -2041,39 +2041,82 @@ footer{
   .wq-tool-q{font-size:12.5px;}
 }
 
-/* What Worklynq does: "Worklynq recommends" in the core card, what it watches, and on phones
-   the four tool tiles sit around the Worklynq card (two above, two below) with wires into it. */
-.wq-wires--top, .wq-wires--bottom{display:none;}
-.wq-tip{margin:16px auto 0; padding:14px 16px 12px; max-width:520px; text-align:left; background:#E8F1EC; border:1px solid #CFE2D8; border-radius:14px;}
-.wq-tip-label{display:flex; align-items:center; gap:7px; margin:0 0 6px; font-size:11.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--teal-deep);}
-.wq-tip-label::before{content:""; width:8px; height:8px; border-radius:50%; background:var(--teal-bright); box-shadow:0 0 0 3px rgba(47,174,142,.22);}
-.wq-tip-list{list-style:none; margin:0; padding:0; display:grid;}
-.wq-tip-list li{grid-area:1/1; font-size:15px; line-height:1.5; color:var(--ink); opacity:0; visibility:hidden; transform:translateY(4px); transition:opacity .45s ease, transform .45s ease, visibility 0s .45s;}
-.wq-tip-list li.is-on{opacity:1; visibility:visible; transform:none; transition:opacity .45s ease, transform .45s ease;}
-.wq-tip-list strong{color:var(--teal-deep);}
-.wq-tip-dots{display:flex; gap:6px; justify-content:center; margin-top:10px;}
-.wq-tip-dots button{width:8px; height:8px; padding:0; border:0; border-radius:50%; background:rgba(15,61,52,.22); cursor:pointer;}
-.wq-tip-dots button[aria-pressed="true"]{background:var(--teal-deep); width:20px; border-radius:6px;}
-.wq-watch{list-style:none; margin:18px auto 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; justify-content:center; max-width:960px;}
-.wq-watch li{font-size:13.5px; padding:6px 12px; border-radius:100px; color:var(--paper); background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.16);}
-.wq-watch li::before{content:"✓"; margin-right:6px; color:var(--teal-bright);}
+/* What Worklynq does, part 1: the four tools orbit the Worklynq core, each on a string.
+   Without JavaScript they sit in a row above the core. With it (.is-live) they revolve; drag to
+   spin, tap one to bring it to the front, and the core says what Worklynq does with it. */
+.wq-orbit{position:relative; max-width:960px; margin:0 auto;}
+.wq-sats{list-style:none; margin:0 0 18px; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:12px;}
+.wq-sat-btn{
+  display:block; width:100%; font:inherit; color:inherit; cursor:pointer; text-align:center;
+  background:#164A40; border:1px solid rgba(255,255,255,0.16); border-radius:14px; padding:14px 14px;
+  transition:border-color .3s, background .3s, box-shadow .3s;
+}
+.wq-sat-btn:hover{border-color:rgba(127,217,190,.55);}
+.wq-sat-btn:focus-visible{outline:2px solid var(--teal-bright); outline-offset:3px;}
+.wq-sat.is-active .wq-sat-btn{background:#1C5A4D; border-color:var(--teal-bright); box-shadow:0 0 0 4px rgba(47,174,142,.18);}
+.wq-strings{display:none;}
+.wq-hub{max-width:420px;}
+.wq-hub-detail{display:block; margin-top:8px; font-size:15px; line-height:1.5; color:var(--ink-soft); transition:opacity .35s;}
+.wq-hub-detail.is-fading{opacity:0;}
+.wq-hub-label{color:var(--teal-deep);}
+.wq-orbit-hint{display:none; margin:6px 0 0; text-align:center; font-size:13px; color:rgba(245,243,236,0.6);}
+.wq-orbit.is-live{height:540px; touch-action:pan-y; cursor:grab; user-select:none; -webkit-user-select:none;}
+.wq-orbit.is-live.is-dragging{cursor:grabbing;}
+.wq-orbit.is-live + .wq-orbit-hint{display:block;}
+.wq-orbit.is-live .wq-strings{display:block; position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none;}
+.wq-strings line{stroke:var(--teal-bright); stroke-width:2; stroke-dasharray:3 9; stroke-linecap:round;}
+.what.wq-play .wq-strings line{animation:wqFlow .9s linear infinite;}
+.wq-orbit.is-live .wq-sats{position:absolute; inset:0; margin:0; display:block;}
+.wq-orbit.is-live .wq-sat{position:absolute; left:0; top:0; width:210px; will-change:transform;}
+.wq-orbit.is-live .wq-hub{position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); width:320px; z-index:2; padding:20px 22px;}
+.wq-orbit.is-live .wq-hub .wq-core-q{font-size:21px;}
+
+/* Part 2: "Worklynq recommends", a beige Worklynq box of cards that scroll sideways. */
+.wq-recs-sec{margin:72px 0 64px;}
+.wq-recs-box{background:var(--paper); color:var(--ink); border-radius:22px; padding:22px 0 24px; box-shadow:0 0 0 6px rgba(47,174,142,0.16), 0 18px 40px rgba(0,0,0,0.22);}
+.wq-recs-top{display:flex; align-items:center; gap:14px; padding:0 24px 16px;}
+.wq-recs-top img{height:26px; width:auto;}
+.wq-recs-for{font-size:14px; color:var(--ink-soft);}
+.wq-recs-nav{margin-left:auto; display:flex; gap:8px;}
+.wq-recs-nav button{width:38px; height:38px; border-radius:50%; border:1px solid #CFE2D8; background:#fff; color:var(--teal-deep); font-size:22px; line-height:1; cursor:pointer;}
+.wq-recs-nav button:disabled{opacity:.35; cursor:default;}
+.wq-recs{
+  list-style:none; margin:0; padding:4px 24px 8px; display:flex; gap:14px; overflow-x:auto;
+  scroll-snap-type:x mandatory; scroll-padding:0 24px; scrollbar-width:none; overscroll-behavior-x:contain;
+}
+.wq-recs::-webkit-scrollbar{display:none;}
+.wq-recs:focus-visible{outline:2px solid var(--teal-bright); outline-offset:-2px;}
+.wq-rec{
+  flex:0 0 300px; scroll-snap-align:start; display:flex; flex-direction:column; gap:4px;
+  background:#fff; border:1px solid #E1EAE3; border-radius:16px; padding:16px 18px 18px;
+}
+.wq-rec-src{align-self:flex-start; font-size:11px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--teal-deep); background:#E8F1EC; border-radius:100px; padding:3px 9px;}
+.wq-rec-what{margin-top:8px; font-size:13.5px; font-weight:600; color:var(--ink-soft);}
+.wq-rec-num{font-family:'Fraunces', Georgia, serif; font-size:38px; line-height:1.05; color:var(--teal-deep);}
+.wq-rec-sub{font-size:14px; line-height:1.45; color:var(--ink-soft);}
+.wq-rec-do{margin-top:auto; padding-top:12px; border-top:1px solid #E1EAE3; font-size:14.5px; line-height:1.5; color:var(--ink);}
+.wq-rec-do::before{content:"→ "; color:var(--teal-bright); font-weight:700;}
+.wq-rec-sub + .wq-rec-do{margin-top:10px;}
+
 @media (max-width:640px){
-  .wq-flow{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); column-gap:10px;}
-  .wq-tools{display:contents;}
-  .wq-tool{padding:12px 8px;}
-  .wq-tool:nth-child(1){grid-row:1; grid-column:1;}
-  .wq-tool:nth-child(2){grid-row:1; grid-column:2;}
-  .wq-wires--wide{display:none;}
-  .wq-wires--top{display:block; grid-row:2; grid-column:1 / -1; height:34px;}
-  .wq-core{grid-row:3; grid-column:1 / -1; width:100%;}
-  .wq-wires--bottom{display:block; grid-row:4; grid-column:1 / -1; height:34px;}
-  .wq-tool:nth-child(3){grid-row:5; grid-column:1;}
-  .wq-tool:nth-child(4){grid-row:5; grid-column:2;}
-  .wq-watch{grid-row:6; grid-column:1 / -1; margin-top:16px; gap:6px;}
-  .wq-tool-name{font-size:10.5px; letter-spacing:.05em;}
-  .wq-tool-q{font-size:16px;}
-  .wq-core-q{font-size:21px;}
-  .wq-tip{padding:12px 13px 10px;}
-  .wq-tip-list li{font-size:14px;}
-  .wq-watch li{font-size:12.5px; padding:5px 10px;}
+  .wq-sats{grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px;}
+  .wq-sat-btn{padding:10px 8px; border-radius:12px;}
+  .wq-sat-btn .wq-tool-name{font-size:10px; letter-spacing:.05em;}
+  .wq-sat-btn .wq-tool-q{font-size:15px;}
+  .wq-orbit.is-live{height:470px;}
+  .wq-orbit.is-live .wq-sat{width:122px;}
+  .wq-orbit.is-live .wq-sat .wq-tool-q{font-size:14px;}
+  .wq-orbit.is-live .wq-hub{width:172px; padding:12px 10px;}
+  .wq-orbit.is-live .wq-hub .wq-core-name img{height:22px;}
+  .wq-orbit.is-live .wq-hub .wq-core-q{font-size:16px; margin-top:6px;}
+  .wq-hub-detail{font-size:12.5px; line-height:1.4;}
+  .wq-recs-sec{margin:56px 0 48px;}
+  .wq-recs-box{border-radius:18px; padding:16px 0 18px;}
+  .wq-recs-top{padding:0 16px 12px; gap:10px; flex-wrap:wrap;}
+  .wq-recs-top img{height:22px;}
+  .wq-recs-for{font-size:12.5px;}
+  .wq-recs-nav{display:none;}
+  .wq-recs{padding:4px 16px 6px; gap:10px; scroll-padding:0 16px;}
+  .wq-rec{flex-basis:78%;}
+  .wq-rec-num{font-size:34px;}
 }
