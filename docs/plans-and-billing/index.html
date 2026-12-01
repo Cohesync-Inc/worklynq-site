@@ -50,7 +50,7 @@
       <h1>Plans &amp; billing</h1>
       <p class="intro">Worklynq has two plans, Pro and Max, priced per person, monthly or yearly. The more people you have, the less each extra person costs. You choose a plan and how many people when you sign up and pay on Stripe’s secure checkout page. After that, your System Admin can change plan, add people, pay invoices, and buy AI credits from Worklynq itself.</p>
       <p><strong>Prefer to watch?</strong> This short video walks through your plan, adding users, invoices and credit packs. More are on <a href="/docs/videos/">Video tutorials</a>.</p>
-      <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/admin-13-billing.webp" width="1920" height="1080"><source src="/assets/videos/admin-13-billing.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/admin-13-billing.vtt" srclang="en" label="English"></video><figcaption>Plans, billing and credit packs (1 min)</figcaption></figure>
+      <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/admin-13-billing.webp" width="1920" height="1080"><source src="/assets/videos/admin-13-billing.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/admin-13-billing.vtt" srclang="en" label="English"></video><figcaption>Plans, billing and credit packs (2 min)</figcaption></figure>
       <div class="plans plans--two">
         <div class="plan"><h3>Pro</h3><span class="price">$25</span> <span class="per">per person / month</span><div class="per">down to $19 from user 101 · or $250 per person / year</div><ul><li>Projects, operations and tickets</li><li>1,000 AI credits per person a month</li><li>Up to 3 integrations</li><li>Standard support</li></ul></div>
         <div class="plan"><h3>Max</h3><span class="price">$49</span> <span class="per">per person / month</span><div class="per">down to $39 from user 101 · or $490 per person / year</div><ul><li>Everything in Pro</li><li>5,000 AI credits per person a month — five times Pro</li><li>Unlimited integrations, including <a href="/docs/integrations/custom-apps/">Custom apps</a></li><li>Priority support</li></ul></div>
@@ -100,14 +100,14 @@
       <section class="step" id="billing">
         <h2>Your subscription in Worklynq</h2>
         <p>Your System Admin manages billing in <strong>Admin console → Billing</strong> (account menu → <strong>System Admin</strong>). It has three pages: Subscription, Invoices, and Credit packs.</p>
-        <figure class="shot"><img src="/assets/screens/billing-subscription.webp?v=20261130" alt="Billing → Subscription: Pro plan at $25 per user a month, then $23 from user 26, $21 from user 51 and $19 from user 101, 1,000 AI credits per user, next payment $200 on Nov 12, paid by Visa ending 4242, 8 users paid for and 7 active, with Change plan and Add users buttons" loading="lazy" width="1600" height="1125"><figcaption>Admin console → Billing → Subscription</figcaption></figure>
+        <figure class="shot"><img src="/assets/screens/billing-subscription.webp?v=20261201" alt="Billing → Subscription: Pro plan at $25 per user a month, 1,000 AI credits per user, next payment $200 on Nov 12, paid by Visa ending 4242, 8 users paid for and 7 active, with Change plan, Add users and Cancel subscription" loading="lazy" width="1600" height="1125"><figcaption>Admin console → Billing → Subscription</figcaption></figure>
         <ul>
-          <li><strong>Subscription</strong> shows your plan, the price per person, the AI credits each person gets, how many people you pay for against how many are active, your next payment and its date, and the card on file. If a payment is overdue, the subscription is paused or ending, or the account is suspended, a banner at the top says so.</li>
+          <li><strong>Subscription</strong> shows your plan, the price per person, the AI credits each person gets, how many people you pay for against how many are active, your next payment and its date, and the card on file. If a payment is overdue, the subscription is paused or ending, or the account is suspended, a banner at the top says so. <strong>Cancel subscription</strong> is here too — see <a href="#cancel">Cancel your subscription</a>.</li>
           <li><strong>Invoices</strong> lists every invoice with its amount and status. Click <strong>Pay</strong> on one that’s due, or <strong>PDF</strong> to download it. If Worklynq bills you by invoice instead of by card, the page says your invoices come by email.</li>
           <li><strong>Credit packs</strong> shows the extra AI credits left and when each pack expires, lets you buy more, and lists every pack your company has bought, with Stripe receipts. See <a href="#ai-costs">AI</a> below.</li>
         </ul>
         <p>Only your System Admin, and roles your company has given billing access, can see Billing.</p>
-        <figure class="shot"><img src="/assets/screens/billing-invoices.webp?v=20261130" alt="Billing → Invoices: three paid monthly invoices of $200 for Pro × 8 users, each with a PDF link" loading="lazy" width="1600" height="1000"><figcaption>Admin console → Billing → Invoices</figcaption></figure>
+        <figure class="shot"><img src="/assets/screens/billing-invoices.webp?v=20261201" alt="Billing → Invoices: three paid monthly invoices for Pro × 8 users, each with a PDF link" loading="lazy" width="1600" height="1000"><figcaption>Admin console → Billing → Invoices</figcaption></figure>
       </section>
       <section class="step" id="changing">
         <h2>Change your plan or add people</h2>
@@ -116,7 +116,7 @@
           <li>Click <strong>Change plan</strong> and pick a plan, or <strong>Add users</strong> and enter how many.</li>
           <li>Worklynq shows what you’ll be charged now and your new recurring total, including tax and discounts. Check it and confirm.</li>
         </ol>
-        <figure class="shot shot--narrow"><img src="/assets/screens/billing-change-plan.webp?v=20261130" alt="Change plan dialog: moving from Pro ($25 per user, down to $19 from user 101) to Max ($49 per user, down to $39 from user 101) for 8 users, with $99.10 charged to your card now and $392 a month from the renewal" loading="lazy" width="720" height="618"><figcaption>Change plan shows the charge before you confirm</figcaption></figure>
+        <figure class="shot shot--narrow"><img src="/assets/screens/billing-change-plan.webp?v=20261201" alt="Change plan dialog: moving from Pro to Max for 8 users, with the amount charged to your card now and the new monthly total" loading="lazy" width="720" height="618"><figcaption>Change plan shows the charge before you confirm</figcaption></figure>
         <div class="table-wrap"><table>
           <thead><tr><th>Change</th><th>When it applies</th><th>What you’re charged</th></tr></thead>
           <tbody>
@@ -130,16 +130,40 @@
           <li><strong>Billed by invoice today?</strong> Your first change goes through Stripe’s checkout page, and from then on you pay by card.</li>
           <li>A subscription that is paused, ending, overdue or suspended can’t be changed in Worklynq — contact us.</li>
         </ul>
-        <p>To have fewer people, switch between monthly and yearly, update your card outside an invoice, or cancel, email <a href="mailto:support@cohesync.com">support@cohesync.com</a> from your System Admin’s address.</p>
+        <p>To have fewer people, switch between monthly and yearly, or update your card outside an invoice, email <a href="mailto:support@cohesync.com">support@cohesync.com</a> from your System Admin’s address. To stop, see <a href="#cancel">Cancel your subscription</a>.</p>
+      </section>
+      <section class="step" id="cancel">
+        <h2>Cancel your subscription</h2>
+        <p>Your System Admin can cancel in Worklynq. Cancelling doesn’t stop anything today: your workspace keeps working until the end of what you’ve paid for, and nothing more is charged. Nothing is refunded.</p>
+        <ol class="howto">
+          <li>Open <strong>Admin console → Billing → Subscription</strong> and click <strong>Cancel subscription</strong> (on a free trial, <strong>Cancel trial</strong>).</li>
+          <li>The window shows the date your subscription ends. If you like, tell us why you’re leaving.</li>
+          <li>Click <strong>Cancel subscription</strong>.</li>
+        </ol>
+        <figure class="shot shot--narrow"><img src="/assets/screens/billing-cancel.webp" alt="Cancel subscription: everything keeps working until Nov 12, 2026, nothing more is charged and nothing is refunded; your data is kept; an optional Why are you leaving? box; and Keep subscription and Cancel subscription buttons" loading="lazy" width="720" height="475"><figcaption>Cancel subscription shows the date it ends</figcaption></figure>
+        <p>Until that date, a banner on Subscription shows when it ends, with <strong>Keep subscription</strong> to undo it. Change plan and Add users are off while it’s ending, and the payment card says <em>No more payments</em>.</p>
+        <figure class="shot"><img src="/assets/screens/billing-ending.webp" alt="Billing → Subscription while cancelling: a banner says the subscription ends on Nov 12, 2026, with a Keep subscription button; the payment card says Ends Nov 12, 2026, No more payments" loading="lazy" width="1600" height="1000"><figcaption>Changed your mind? Keep subscription</figcaption></figure>
+        <h3>When the subscription ends</h3>
+        <ul>
+          <li>Your workspace is <strong>deactivated</strong>: nobody at your company can sign in, and every page shows a notice instead.</li>
+          <li>Your company’s data is kept for <strong>up to 30 days</strong>, and the notice shows until when. To reactivate it in that time, email <a href="mailto:support@cohesync.com">support@cohesync.com</a>.</li>
+          <li>The same happens however the subscription ends — for example, a free trial that ends without a card, or payments that keep failing.</li>
+        </ul>
+        <figure class="shot"><img src="/assets/screens/workspace-deactivated.webp" alt="This workspace has been deactivated: its Worklynq subscription has ended, so nobody can sign in; the company’s instance data is kept for up to 30 days, until Dec 30, 2026; to reactivate it, contact support@cohesync.com" loading="lazy" width="1600" height="1000"><figcaption>What everyone sees once it has ended</figcaption></figure>
+      </section>
+      <section class="step" id="phone">
+        <h2>Billing on a phone</h2>
+        <p>In your phone’s browser, Billing is for looking only. <strong>Subscription</strong> shows your plan, your next payment and your users, and <strong>Credit packs</strong> shows the packs, their prices and what you’ve bought. To change your plan, add users, cancel or buy credit packs, open Billing on a computer.</p>
+        <div class="shot-pair"><figure class="shot shot--phone"><img src="/assets/screens/billing-phone.webp" alt="Billing → Subscription on a phone: the Pro plan, with a note to open Billing on a computer to change the plan, add users or cancel" loading="lazy" width="780" height="1688"><figcaption>Subscription on a phone</figcaption></figure><figure class="shot shot--phone"><img src="/assets/screens/billing-phone-credits.webp" alt="Billing → Credit packs on a phone: 4,360 extra credits left, with a note to open Billing on a computer to buy credit packs" loading="lazy" width="780" height="1688"><figcaption>Credit packs on a phone</figcaption></figure></div>
       </section>
       <section class="step" id="ai-costs">
         <h2>AI</h2>
         <p>Worklynq’s built-in AI — Assist, AI Search, agents, and AI in dashboards — runs on <a href="/docs/ai-credits/">Worklynq AI credits</a>. Every person gets a monthly allowance with your plan: 1,000 credits on Pro and 5,000 on Max. (The earlier Basic, Advance and Premium plans keep 1,000, 3,000 and 7,000.)</p>
         <p>Need more? Your System Admin can buy extra credits, which last 30 days from purchase, in <strong>Admin console → Billing → Credit packs</strong> (or with <strong>Buy credits</strong> in AI Monitoring): 1,000 for $10, 5,000 for $45, or 20,000 for $160, shared by everyone once their own credits are used. See <a href="/docs/ai-credits/#extra">Extra credits</a>.</p>
-        <figure class="shot"><img src="/assets/screens/billing-credit-packs.webp?v=20261130" alt="Billing → Credit packs: 4,360 of 5,000 extra credits left this month, 1,000 credits per person included with Pro, three packs to buy, and past purchases with receipts" loading="lazy" width="1600" height="1125"><figcaption>Admin console → Billing → Credit packs</figcaption></figure>
+        <figure class="shot"><img src="/assets/screens/billing-credit-packs.webp?v=20261201" alt="Billing → Credit packs: 4,360 extra credits left, the next pack expiring on November 10, 1,000 credits per person included with Pro, three packs to buy, and past purchases with when each expires and its receipt" loading="lazy" width="1600" height="1125"><figcaption>Admin console → Billing → Credit packs</figcaption></figure>
         <p>Claude and Cursor coding agents, and any feature you point at your own Claude or OpenAI key, run on your own account with those providers. They bill you for that usage directly, and it uses no Worklynq credits.</p>
       </section>
-      <p class="doc-foot">Last updated: November 29, 2026. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
+      <p class="doc-foot">Last updated: December 1, 2026. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
 </article>
   </div>
 </main>
