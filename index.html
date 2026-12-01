@@ -64,7 +64,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261201a">
+<link rel="stylesheet" href="/assets/site.css?v=20261201b">
 </head>
 <body>
 
@@ -112,44 +112,47 @@
     <div class="wrap">
       <div class="what-head">
         <p class="what-kicker">What Worklynq does</p>
-        <h2 id="what-title">Your POS takes the sale. Your books track the money. Your CRM manages customers. Your socials bring them in. Worklynq runs the day — and shows you how to run it better.</h2>
-        <p class="what-lead">Worklynq isn’t a POS, accounting software, a CRM or a social media tool. It connects to the ones you have and keeps track of everything in between: the repairs, checklists, orders, crews and follow-ups that live in group chats and on paper today. And because it sees them all together, it tells you what to fix: food cost creeping up, margins slipping against last month, an invoice nobody chased.</p>
+        <h2 id="what-title">Your POS takes the sale. Your books track the money. Your CRM manages customers. Your socials bring them in. Worklynq runs the day.</h2>
+        <p class="what-lead">Worklynq isn’t a POS, accounting software, a CRM or a social media tool. It connects to the ones you have and keeps track of everything in between: the repairs, checklists, orders, crews and follow-ups that live in group chats and on paper today.</p>
       </div>
 
-      <div class="wq-flow">
-        <ul class="wq-tools" aria-label="The tools you already have">
-          <li class="wq-tool"><span class="wq-tool-name">Your POS</span><span class="wq-tool-q">What sold?</span></li>
-          <li class="wq-tool"><span class="wq-tool-name">Your books</span><span class="wq-tool-q">Where did the money go?</span></li>
-          <li class="wq-tool"><span class="wq-tool-name">Your CRM</span><span class="wq-tool-q">Who are our customers?</span></li>
-          <li class="wq-tool"><span class="wq-tool-name">Social &amp; marketing</span><span class="wq-tool-q">Who’s hearing about us?</span></li>
+      <div class="wq-orbit" aria-label="Your tools, connected to Worklynq">
+        <svg class="wq-strings" aria-hidden="true"></svg>
+        <ul class="wq-sats" aria-label="The tools you already have">
+            <li class="wq-sat" data-tool="pos"><button type="button" class="wq-sat-btn" data-label="From your POS" data-detail="Sales by the hour, next to who’s on shift and what ran out."><span class="wq-tool-name">Your POS</span><span class="wq-tool-q">What sold?</span></button></li>
+            <li class="wq-sat" data-tool="books"><button type="button" class="wq-sat-btn" data-label="From your books" data-detail="Food cost and margins as a %, against last month, with the repairs and orders behind them."><span class="wq-tool-name">Your books</span><span class="wq-tool-q">Where did the money go?</span></button></li>
+            <li class="wq-sat" data-tool="crm"><button type="button" class="wq-sat-btn" data-label="From your CRM" data-detail="Your best customers and who’s gone quiet, next to their orders and follow-ups."><span class="wq-tool-name">Your CRM</span><span class="wq-tool-q">Who are our customers?</span></button></li>
+            <li class="wq-sat" data-tool="social"><button type="button" class="wq-sat-btn" data-label="From social &amp; marketing" data-detail="Reviews and posts, next to the guest complaints and fixes they lead to."><span class="wq-tool-name">Social &amp; marketing</span><span class="wq-tool-q">Who’s hearing about us?</span></button></li>
         </ul>
-        <svg class="wq-wires wq-wires--wide" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M75 0 C75 40 300 30 300 70"/><path d="M225 0 C225 40 300 30 300 70"/><path d="M375 0 C375 40 300 30 300 70"/><path d="M525 0 C525 40 300 30 300 70"/>
-        </svg>
-        <svg class="wq-wires wq-wires--top" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M150 0 C150 26 300 14 300 40"/><path d="M450 0 C450 26 300 14 300 40"/>
-        </svg>
-        <div class="wq-core">
+        <div class="wq-core wq-hub">
           <span class="wq-core-name"><img src="/assets/worklynq-wordmark.png" alt="Worklynq" width="694" height="126"></span>
           <span class="wq-core-q">“What’s broken, late, or not done yet?”</span>
-          <span class="wq-core-note">Every task, request and check across your stores, job sites and client projects, with your sales and books right next to it.</span>
-          <div class="wq-tip">
-            <p class="wq-tip-label">Worklynq recommends</p>
-            <ul class="wq-tip-list">
-              <li class="is-on"><strong>Food cost is 34% of sales</strong>, up 3 points on last month. Dairy is most of the jump: compare suppliers before Friday’s order.</li>
-              <li><strong>Net margin fell to 8.2%</strong> from 11% last month. Other expenses rose $2,900, mostly the Riverside fridge repair.</li>
-              <li><strong>A $1,240 invoice from August is still open</strong>, 92 days overdue. Pier 7 Coworking hasn’t paid it: send a reminder today.</li>
-              <li><strong>Gross margin is 66%</strong>, the best this year. Same months last year it was 61%.</li>
-            </ul>
-            <div class="wq-tip-dots" role="group" aria-label="Recommendations"><button type="button" aria-label="Recommendation 1" aria-pressed="true"></button><button type="button" aria-label="Recommendation 2" aria-pressed="false"></button><button type="button" aria-label="Recommendation 3" aria-pressed="false"></button><button type="button" aria-label="Recommendation 4" aria-pressed="false"></button></div>
-          </div>
+          <span class="wq-hub-detail" aria-live="polite"><strong class="wq-hub-label">Every task, request and check</strong> <span class="wq-hub-text">across your stores, job sites and client projects, with your sales and books right next to it.</span></span>
         </div>
-        <svg class="wq-wires wq-wires--bottom" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M300 0 C300 26 150 14 150 40"/><path d="M300 0 C300 26 450 14 450 40"/>
-        </svg>
-        <ul class="wq-watch" aria-label="What Worklynq keeps an eye on">
-          <li>Food cost %</li><li>Gross &amp; net margin %</li><li>This month vs last</li><li>Every open invoice</li><li>Late &amp; overdue work</li>
-        </ul>
+      </div>
+      <p class="wq-orbit-hint">Drag to spin, or tap a tool.</p>
+
+      <div class="wq-recs-sec" id="recommends" aria-labelledby="recs-title">
+        <div class="what-head">
+          <p class="what-kicker">Worklynq recommends</p>
+          <h2 id="recs-title">It also shows you how to run it better.</h2>
+          <p class="what-lead">Because Worklynq sees your sales, books, customers and work together, it spots what’s slipping and tells you what to do about it: food cost creeping up, margins down on last month, an invoice nobody chased.</p>
+        </div>
+        <div class="wq-recs-box">
+          <div class="wq-recs-top">
+            <img src="/assets/worklynq-wordmark.png" alt="Worklynq" width="694" height="126">
+            <span class="wq-recs-for">Recommendations for Harbor &amp; Pine · this week</span>
+            <span class="wq-recs-nav"><button type="button" class="wq-recs-prev" aria-label="Previous recommendations">‹</button><button type="button" class="wq-recs-next" aria-label="More recommendations">›</button></span>
+          </div>
+          <ul class="wq-recs" tabindex="0" aria-label="Recommendations, scroll sideways for more">
+              <li class="wq-rec"><span class="wq-rec-src">QuickBooks</span><span class="wq-rec-what">Food cost</span><span class="wq-rec-num">34%</span><span class="wq-rec-sub">of sales this month, up 3 points on October</span><span class="wq-rec-do">Dairy is most of the jump. Compare suppliers before Friday’s order.</span></li>
+              <li class="wq-rec"><span class="wq-rec-src">QuickBooks</span><span class="wq-rec-what">Net margin</span><span class="wq-rec-num">8.2%</span><span class="wq-rec-sub">down from 11.0% last month</span><span class="wq-rec-do">Other expenses rose $2,900, mostly the Riverside fridge repair. Book a yearly service instead of call-outs.</span></li>
+              <li class="wq-rec"><span class="wq-rec-src">QuickBooks</span><span class="wq-rec-what">Open invoices</span><span class="wq-rec-num">$1,240</span><span class="wq-rec-sub">from August, 92 days overdue</span><span class="wq-rec-do">Pier 7 Coworking hasn’t paid. It’s your oldest open invoice: send a reminder today.</span></li>
+              <li class="wq-rec"><span class="wq-rec-src">QuickBooks</span><span class="wq-rec-what">Gross margin</span><span class="wq-rec-num">66%</span><span class="wq-rec-sub">Sep–Nov, up from 61% the same months last year</span><span class="wq-rec-do">The winter menu is working. Keep the new prices into January.</span></li>
+              <li class="wq-rec"><span class="wq-rec-src">Square + Shifts</span><span class="wq-rec-what">Weekday rush</span><span class="wq-rec-num">7–11 AM</span><span class="wq-rec-sub">Riverside sells most, with one barista on</span><span class="wq-rec-do">Move a barista from the quiet 2–4 PM slot to the morning rush.</span></li>
+              <li class="wq-rec"><span class="wq-rec-src">Tickets</span><span class="wq-rec-what">Overdue repairs</span><span class="wq-rec-num">5</span><span class="wq-rec-sub">at Riverside, three of them the same ice machine</span><span class="wq-rec-do">Replace the ice machine instead of fixing it a fourth time.</span></li>
+          </ul>
+        </div>
       </div>
 
       <div class="wq-ind">
@@ -737,22 +740,98 @@
     var tabs = [].slice.call(section.querySelectorAll('.wq-tab'));
     var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
     section.classList.add('wq-js');
-    // "Worklynq recommends": one tip at a time; the dots pick one. It moves on by itself every
-    // 6 seconds while the section is on screen, unless the visitor asked for reduced motion.
+
+    // Part 1: the tools revolve around the Worklynq core, each on a string. It turns slowly on its
+    // own while on screen; drag to spin it, or tap a tool to bring it to the front. The tool at the
+    // front says, in the core, what Worklynq does with it. Reduced motion: it holds still, taps snap.
     (function () {
-      var tips = [].slice.call(section.querySelectorAll('.wq-tip-list li'));
-      var dots = [].slice.call(section.querySelectorAll('.wq-tip-dots button'));
-      if (tips.length < 2) return;
-      var at = 0, timer = null, seen = false;
-      function show(i) {
-        at = (i + tips.length) % tips.length;
-        tips.forEach(function (t, k) { t.classList.toggle('is-on', k === at); });
-        dots.forEach(function (d, k) { d.setAttribute('aria-pressed', k === at ? 'true' : 'false'); });
+      var orbit = section.querySelector('.wq-orbit');
+      if (!orbit) return;
+      var sats = [].slice.call(orbit.querySelectorAll('.wq-sat'));
+      var svg = orbit.querySelector('.wq-strings');
+      var label = orbit.querySelector('.wq-hub-label'), text = orbit.querySelector('.wq-hub-text'), detail = orbit.querySelector('.wq-hub-detail');
+      var NS = 'http://www.w3.org/2000/svg', TAU = Math.PI * 2, STEP = TAU / sats.length, FRONT = Math.PI / 2;
+      var lines = sats.map(function () { var l = document.createElementNS(NS, 'line'); svg.appendChild(l); return l; });
+      orbit.classList.add('is-live');
+      var a = FRONT - STEP / 2, vel = 0, target = null, dragging = false, idleUntil = 0, onScreen = false, raf = 0, front = -1, last = 0;
+      function frontIndex() { var best = 0, bd = 9; sats.forEach(function (s, i) { var d = Math.abs(Math.atan2(Math.sin(a + i * STEP - FRONT), Math.cos(a + i * STEP - FRONT))); if (d < bd) { bd = d; best = i; } }); return best; }
+      function setFront(i) {
+        if (i === front) return; front = i;
+        sats.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        var b = sats[i].querySelector('button');
+        detail.classList.add('is-fading');
+        setTimeout(function () { label.textContent = b.getAttribute('data-label') + ':'; text.textContent = b.getAttribute('data-detail'); detail.classList.remove('is-fading'); }, reduce ? 0 : 300);
       }
-      function run() { clearInterval(timer); if (!reduce && seen && !document.hidden) timer = setInterval(function () { show(at + 1); }, 6000); }
-      dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); run(); }); });
-      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; run(); }, { threshold: 0.3 }).observe(section.querySelector('.wq-core'));
-      document.addEventListener('visibilitychange', run);
+      function draw() {
+        var W = orbit.clientWidth, H = orbit.clientHeight, cx = W / 2, cy = H / 2;
+        sats.forEach(function (s, i) {
+          var w = s.offsetWidth, h = s.offsetHeight, t = a + i * STEP;
+          var rx = Math.max(60, cx - w / 2 - 2), ry = Math.max(60, cy - h / 2 - 4);
+          var x = cx + rx * Math.cos(t), y = cy + ry * Math.sin(t), depth = (Math.sin(t) + 1) / 2;
+          s.style.transform = 'translate(' + (x - w / 2).toFixed(1) + 'px,' + (y - h / 2).toFixed(1) + 'px) scale(' + (0.8 + 0.2 * depth).toFixed(3) + ')';
+          s.style.opacity = (0.5 + 0.5 * depth).toFixed(2);
+          s.style.zIndex = depth > 0.72 ? 3 : 1;
+          lines[i].setAttribute('x1', cx); lines[i].setAttribute('y1', cy); lines[i].setAttribute('x2', x.toFixed(1)); lines[i].setAttribute('y2', y.toFixed(1));
+          lines[i].style.opacity = (0.35 + 0.65 * depth).toFixed(2);
+        });
+      }
+      function tick(now) {
+        var dt = last ? Math.min(50, now - last) / 1000 : 0; last = now;
+        if (target !== null) {
+          var d = target - a; a += reduce ? d : d * Math.min(1, dt * 6);
+          if (Math.abs(d) < 0.002) { a = target; target = null; }
+        } else if (!dragging) {
+          if (Math.abs(vel) > 0.02) { a += vel * dt; vel *= Math.pow(0.04, dt); }
+          else if (vel !== 0) { vel = 0; snapTo(frontIndex()); }
+          else if (!reduce && now > idleUntil) a += 0.22 * dt;
+        }
+        draw(); setFront(frontIndex());
+        raf = onScreen && !document.hidden ? requestAnimationFrame(tick) : 0;
+      }
+      function wake() { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } }
+      function snapTo(i) {
+        var t = FRONT - i * STEP; t += Math.round((a - t) / TAU) * TAU;
+        target = t; vel = 0; idleUntil = performance.now() + 7000; wake();
+      }
+      sats.forEach(function (s, i) { s.querySelector('button').addEventListener('click', function (e) { if (moved) { e.preventDefault(); return; } snapTo(i); }); });
+      var px = 0, pt = 0, moved = false, startX = 0;
+      orbit.addEventListener('pointerdown', function (e) {
+        if (e.button !== 0) return;
+        dragging = true; moved = false; startX = px = e.clientX; pt = performance.now(); target = null; vel = 0;
+        orbit.classList.add('is-dragging'); wake();
+      });
+      window.addEventListener('pointermove', function (e) {
+        if (!dragging) return;
+        var dx = e.clientX - px, now = performance.now();
+        if (Math.abs(e.clientX - startX) > 6) moved = true;
+        var k = 2.2 / Math.max(200, orbit.clientWidth);
+        a -= dx * k; vel = -dx * k / Math.max(0.008, (now - pt) / 1000);
+        px = e.clientX; pt = now;
+      });
+      window.addEventListener('pointerup', function () {
+        if (!dragging) return;
+        dragging = false; orbit.classList.remove('is-dragging'); idleUntil = performance.now() + 7000;
+        if (performance.now() - pt > 80) vel = 0;
+        if (reduce || Math.abs(vel) < 0.02) { vel = 0; snapTo(frontIndex()); }
+        setTimeout(function () { moved = false; }, 0);
+      });
+      window.addEventListener('resize', function () { draw(); });
+      draw(); setFront(frontIndex());
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; if (onScreen) wake(); }, { threshold: 0.15 }).observe(orbit);
+      else { onScreen = true; wake(); }
+      document.addEventListener('visibilitychange', function () { if (!document.hidden && onScreen) wake(); });
+    })();
+
+    // Part 2: the recommendation cards scroll sideways; the arrows move one card at a time.
+    (function () {
+      var track = section.querySelector('.wq-recs');
+      if (!track) return;
+      var prev = section.querySelector('.wq-recs-prev'), next = section.querySelector('.wq-recs-next');
+      function step() { var c = track.querySelector('.wq-rec'); return c ? c.offsetWidth + 14 : 300; }
+      function update() { prev.disabled = track.scrollLeft < 4; next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4; }
+      prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }); });
+      next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }); });
+      track.addEventListener('scroll', update, { passive: true }); window.addEventListener('resize', update); update();
     })();
 
     // Each panel keeps its examples; the visible list becomes an animated stack and screen
