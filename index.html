@@ -64,7 +64,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261130d">
+<link rel="stylesheet" href="/assets/site.css?v=20261201a">
 </head>
 <body>
 
@@ -112,8 +112,8 @@
     <div class="wrap">
       <div class="what-head">
         <p class="what-kicker">What Worklynq does</p>
-        <h2 id="what-title">Your POS takes the sale. Your books track the money. Your CRM manages customers. Your socials bring them in. Worklynq runs the day.</h2>
-        <p class="what-lead">Worklynq isn’t a POS, accounting software, a CRM or a social media tool. It connects to the ones you have and keeps track of everything in between: the repairs, checklists, orders, crews and follow-ups that live in group chats and on paper today.</p>
+        <h2 id="what-title">Your POS takes the sale. Your books track the money. Your CRM manages customers. Your socials bring them in. Worklynq runs the day — and shows you how to run it better.</h2>
+        <p class="what-lead">Worklynq isn’t a POS, accounting software, a CRM or a social media tool. It connects to the ones you have and keeps track of everything in between: the repairs, checklists, orders, crews and follow-ups that live in group chats and on paper today. And because it sees them all together, it tells you what to fix: food cost creeping up, margins slipping against last month, an invoice nobody chased.</p>
       </div>
 
       <div class="wq-flow">
@@ -123,14 +123,33 @@
           <li class="wq-tool"><span class="wq-tool-name">Your CRM</span><span class="wq-tool-q">Who are our customers?</span></li>
           <li class="wq-tool"><span class="wq-tool-name">Social &amp; marketing</span><span class="wq-tool-q">Who’s hearing about us?</span></li>
         </ul>
-        <svg class="wq-wires" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true">
+        <svg class="wq-wires wq-wires--wide" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true">
           <path d="M75 0 C75 40 300 30 300 70"/><path d="M225 0 C225 40 300 30 300 70"/><path d="M375 0 C375 40 300 30 300 70"/><path d="M525 0 C525 40 300 30 300 70"/>
+        </svg>
+        <svg class="wq-wires wq-wires--top" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M150 0 C150 26 300 14 300 40"/><path d="M450 0 C450 26 300 14 300 40"/>
         </svg>
         <div class="wq-core">
           <span class="wq-core-name"><img src="/assets/worklynq-wordmark.png" alt="Worklynq" width="694" height="126"></span>
           <span class="wq-core-q">“What’s broken, late, or not done yet?”</span>
           <span class="wq-core-note">Every task, request and check across your stores, job sites and client projects, with your sales and books right next to it.</span>
+          <div class="wq-tip">
+            <p class="wq-tip-label">Worklynq recommends</p>
+            <ul class="wq-tip-list">
+              <li class="is-on"><strong>Food cost is 34% of sales</strong>, up 3 points on last month. Dairy is most of the jump: compare suppliers before Friday’s order.</li>
+              <li><strong>Net margin fell to 8.2%</strong> from 11% last month. Other expenses rose $2,900, mostly the Riverside fridge repair.</li>
+              <li><strong>A $1,240 invoice from August is still open</strong>, 92 days overdue. Pier 7 Coworking hasn’t paid it: send a reminder today.</li>
+              <li><strong>Gross margin is 66%</strong>, the best this year. Same months last year it was 61%.</li>
+            </ul>
+            <div class="wq-tip-dots" role="group" aria-label="Recommendations"><button type="button" aria-label="Recommendation 1" aria-pressed="true"></button><button type="button" aria-label="Recommendation 2" aria-pressed="false"></button><button type="button" aria-label="Recommendation 3" aria-pressed="false"></button><button type="button" aria-label="Recommendation 4" aria-pressed="false"></button></div>
+          </div>
         </div>
+        <svg class="wq-wires wq-wires--bottom" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M300 0 C300 26 150 14 150 40"/><path d="M300 0 C300 26 450 14 450 40"/>
+        </svg>
+        <ul class="wq-watch" aria-label="What Worklynq keeps an eye on">
+          <li>Food cost %</li><li>Gross &amp; net margin %</li><li>This month vs last</li><li>Every open invoice</li><li>Late &amp; overdue work</li>
+        </ul>
       </div>
 
       <div class="wq-ind">
@@ -718,6 +737,23 @@
     var tabs = [].slice.call(section.querySelectorAll('.wq-tab'));
     var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
     section.classList.add('wq-js');
+    // "Worklynq recommends": one tip at a time; the dots pick one. It moves on by itself every
+    // 6 seconds while the section is on screen, unless the visitor asked for reduced motion.
+    (function () {
+      var tips = [].slice.call(section.querySelectorAll('.wq-tip-list li'));
+      var dots = [].slice.call(section.querySelectorAll('.wq-tip-dots button'));
+      if (tips.length < 2) return;
+      var at = 0, timer = null, seen = false;
+      function show(i) {
+        at = (i + tips.length) % tips.length;
+        tips.forEach(function (t, k) { t.classList.toggle('is-on', k === at); });
+        dots.forEach(function (d, k) { d.setAttribute('aria-pressed', k === at ? 'true' : 'false'); });
+      }
+      function run() { clearInterval(timer); if (!reduce && seen && !document.hidden) timer = setInterval(function () { show(at + 1); }, 6000); }
+      dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); run(); }); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; run(); }, { threshold: 0.3 }).observe(section.querySelector('.wq-core'));
+      document.addEventListener('visibilitychange', run);
+    })();
 
     // Each panel keeps its examples; the visible list becomes an animated stack and screen
     // readers get the full list instead.
