@@ -64,7 +64,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261201c">
+<link rel="stylesheet" href="/assets/site.css?v=20261201d">
 </head>
 <body>
 
@@ -125,11 +125,12 @@
             <li class="wq-sat" data-tool="social"><button type="button" class="wq-sat-btn" data-label="From social &amp; marketing" data-detail="Reviews next to guest complaints, and which to answer first."><span class="wq-tool-name">Social &amp; marketing</span><span class="wq-tool-q">Who’s hearing about us?</span></button></li>
         </ul>
         <div class="wq-core wq-hub">
-          <span class="wq-hub-logo"><img src="/favicon.svg" alt="Worklynq" width="57" height="57"></span>
+          <button type="button" class="wq-hub-logo" aria-label="Worklynq: runs the day, recommends what’s next"><img src="/favicon.svg" alt="" width="57" height="57"></button>
           <span class="wq-core-q">Runs the day. Recommends what’s next.</span>
           <span class="wq-hub-detail" aria-live="polite"><strong class="wq-hub-label">Every task, request and check</strong> <span class="wq-hub-text">across your stores and sites, and what to fix first.</span></span>
         </div>
       </div>
+      <p class="wq-orbit-cap" aria-hidden="true"><strong class="wq-hub-label">Every task, request and check</strong> <span class="wq-hub-text">across your stores and sites, and what to fix first.</span></p>
       <p class="wq-orbit-hint">Drag to spin, or tap a tool.</p>
 
       <div class="wq-recs-sec" id="recommends" aria-labelledby="recs-title">
@@ -749,7 +750,21 @@
       if (!orbit) return;
       var sats = [].slice.call(orbit.querySelectorAll('.wq-sat'));
       var svg = orbit.querySelector('.wq-strings');
-      var label = orbit.querySelector('.wq-hub-label'), text = orbit.querySelector('.wq-hub-text'), detail = orbit.querySelector('.wq-hub-detail');
+      // The tool's line shows in the core on wider screens and in a caption under the orbit on phones.
+      var labels = [].slice.call(section.querySelectorAll('.wq-hub-label')), texts = [].slice.call(section.querySelectorAll('.wq-hub-text'));
+      var fades = [].slice.call(section.querySelectorAll('.wq-hub-detail, .wq-orbit-cap'));
+      function say(l, t) {
+        fades.forEach(function (f) { f.classList.add('is-fading'); });
+        setTimeout(function () {
+          labels.forEach(function (x) { x.textContent = l; }); texts.forEach(function (x) { x.textContent = t; });
+          fades.forEach(function (f) { f.classList.remove('is-fading'); });
+        }, reduce ? 0 : 300);
+      }
+      // Tapping the W says what Worklynq does (on phones the core is just the logo).
+      orbit.querySelector('.wq-hub-logo').addEventListener('click', function () {
+        if (moved) return;
+        say('Worklynq', 'runs the day and recommends what’s next.'); idleUntil = performance.now() + 7000;
+      });
       var NS = 'http://www.w3.org/2000/svg', TAU = Math.PI * 2, STEP = TAU / sats.length, FRONT = Math.PI / 2;
       var lines = sats.map(function () { var l = document.createElementNS(NS, 'line'); svg.appendChild(l); return l; });
       orbit.classList.add('is-live');
@@ -759,8 +774,7 @@
         if (i === front) return; front = i;
         sats.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
         var b = sats[i].querySelector('button');
-        detail.classList.add('is-fading');
-        setTimeout(function () { label.textContent = b.getAttribute('data-label') + ':'; text.textContent = b.getAttribute('data-detail'); detail.classList.remove('is-fading'); }, reduce ? 0 : 300);
+        say(b.getAttribute('data-label') + ':', b.getAttribute('data-detail'));
       }
       function draw() {
         var W = orbit.clientWidth, H = orbit.clientHeight, cx = W / 2, cy = H / 2;
