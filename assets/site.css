@@ -2056,7 +2056,7 @@ footer{
 .wq-sat.is-active .wq-sat-btn{background:#1C5A4D; border-color:var(--teal-bright); box-shadow:0 0 0 4px rgba(47,174,142,.18);}
 .wq-strings{display:none;}
 .wq-hub{max-width:420px;}
-.wq-hub-detail{display:block; margin-top:8px; font-size:15px; line-height:1.5; color:var(--ink-soft); transition:opacity .35s;}
+.wq-hub-detail{display:block; margin-top:6px; font-size:13.5px; line-height:1.45; color:var(--ink-soft); transition:opacity .35s;}
 .wq-hub-detail.is-fading{opacity:0;}
 .wq-hub-label{color:var(--teal-deep);}
 .wq-orbit-hint{display:none; margin:6px 0 0; text-align:center; font-size:13px; color:rgba(245,243,236,0.6);}
@@ -2068,8 +2068,10 @@ footer{
 .what.wq-play .wq-strings line{animation:wqFlow .9s linear infinite;}
 .wq-orbit.is-live .wq-sats{position:absolute; inset:0; margin:0; display:block;}
 .wq-orbit.is-live .wq-sat{position:absolute; left:0; top:0; width:210px; will-change:transform;}
-.wq-orbit.is-live .wq-hub{position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); width:320px; z-index:2; padding:20px 22px;}
-.wq-orbit.is-live .wq-hub .wq-core-q{font-size:21px;}
+.wq-orbit.is-live .wq-hub{position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); width:236px; z-index:2; padding:16px 16px 14px;}
+.wq-orbit.is-live .wq-hub .wq-core-q{font-size:18px; margin-top:6px;}
+.wq-hub-logo{display:flex; justify-content:center;}
+.wq-hub-logo img{display:block; width:44px; height:44px;}
 
 /* Part 2: "Worklynq recommends", a beige Worklynq box of cards that scroll sideways. */
 .wq-recs-sec{margin:72px 0 64px;}
@@ -2106,10 +2108,10 @@ footer{
   .wq-orbit.is-live{height:470px;}
   .wq-orbit.is-live .wq-sat{width:122px;}
   .wq-orbit.is-live .wq-sat .wq-tool-q{font-size:14px;}
-  .wq-orbit.is-live .wq-hub{width:172px; padding:12px 10px;}
-  .wq-orbit.is-live .wq-hub .wq-core-name img{height:22px;}
-  .wq-orbit.is-live .wq-hub .wq-core-q{font-size:16px; margin-top:6px;}
-  .wq-hub-detail{font-size:12.5px; line-height:1.4;}
+  .wq-orbit.is-live .wq-hub{width:150px; padding:10px 9px;}
+  .wq-hub-logo img{width:34px; height:34px;}
+  .wq-orbit.is-live .wq-hub .wq-core-q{font-size:14.5px; margin-top:5px;}
+  .wq-hub-detail{font-size:11.5px; line-height:1.35;}
   .wq-recs-sec{margin:56px 0 48px;}
   .wq-recs-box{border-radius:18px; padding:16px 0 18px;}
   .wq-recs-top{padding:0 16px 12px; gap:10px; flex-wrap:wrap;}
