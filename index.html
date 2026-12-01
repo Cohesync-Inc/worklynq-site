@@ -64,7 +64,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261130c">
+<link rel="stylesheet" href="/assets/site.css?v=20261130d">
 </head>
 <body>
 
@@ -220,14 +220,10 @@
   <section class="beta" id="beta" aria-labelledby="beta-title">
     <div class="wrap">
       <div class="beta-card">
-        <div class="beta-date">
-          <span class="beta-eyebrow"><span class="beta-eyebrow-text">Open now</span></span>
-          <span class="beta-month">December</span>
-          <span class="beta-year">2026</span>
-        </div>
         <div class="beta-body">
-          <h2 id="beta-title">Worklynq is open. Start today.</h2>
-          <p class="beta-lede">Sign up in minutes, pick a plan, and run real work on Worklynq today. No invitation needed — and you'll help shape what it becomes.</p>
+          <span class="beta-eyebrow"><span class="beta-eyebrow-text">Open now</span></span>
+          <h2 id="beta-title">You can now try Worklynq.</h2>
+          <p class="beta-lede">Sign up in minutes, pick a plan, and start running real work today. No invitation needed — and your feedback helps shape what comes next.</p>
           <ul class="beta-perks">
             <li><strong>Your own workspace</strong><span class="perk-text">A Worklynq workspace at your own address, set up for your industry.</span></li>
             <li><strong>A direct line to the team</strong><span class="perk-text">Talk to the people building it, not a ticket queue.</span></li>
@@ -563,8 +559,7 @@
 </footer>
 
 <script>
-  // Beta section entrance animation. Splits "December" into letters and the heading
-  // into words, then plays the whole sequence once when the card scrolls into view,
+  // Launch section entrance animation. Splits the heading into words, then plays the whole sequence once when the card scrolls into view,
   // ending with a small burst around the button. Skipped for reduced-motion visitors
   // and without JavaScript: they see the finished card.
   (function () {
@@ -587,7 +582,6 @@
         if (byWord && i < parts.length - 1) el.appendChild(document.createTextNode(' '));
       });
     }
-    split(section.querySelector('.beta-month'), 'ch', false);
     split(section.querySelector('.beta-body h2'), 'w', true);
     section.querySelectorAll('.beta-perks li').forEach(function (li, i) { li.style.setProperty('--i', i); });
 
