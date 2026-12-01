@@ -52,7 +52,7 @@
       <p><strong>Prefer to watch?</strong> This short video walks through your plan, adding users, invoices and credit packs. More are on <a href="/docs/videos/">Video tutorials</a>.</p>
       <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/admin-13-billing.webp" width="1920" height="1080"><source src="/assets/videos/admin-13-billing.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/admin-13-billing.vtt" srclang="en" label="English"></video><figcaption>Plans, billing and credit packs (2 min)</figcaption></figure>
       <div class="plans plans--two">
-        <div class="plan"><h3>Pro</h3><span class="price">$25</span> <span class="per">per person / month</span><div class="per">down to $19 from user 101 · or $250 per person / year</div><ul><li>Projects, operations and tickets</li><li>1,000 AI credits per person a month</li><li>Up to 3 integrations</li><li>Standard support</li></ul></div>
+        <div class="plan"><h3>Pro</h3><span class="price">$25</span> <span class="per">per person / month</span><div class="per">down to $19 from user 101 · or $250 per person / year</div><ul><li>Projects, operations and tickets</li><li>1,000 AI credits per person a month</li><li>Up to 2 <a href="#integrations">integrations</a></li><li>Standard support</li></ul></div>
         <div class="plan"><h3>Max</h3><span class="price">$49</span> <span class="per">per person / month</span><div class="per">down to $39 from user 101 · or $490 per person / year</div><ul><li>Everything in Pro</li><li>5,000 AI credits per person a month — five times Pro</li><li>Unlimited integrations, including <a href="/docs/integrations/custom-apps/">Custom apps</a></li><li>Priority support</li></ul></div>
       </div>
       <section class="step" id="team-pricing">
@@ -75,6 +75,16 @@
       </section>
       <p>Prices are in US dollars and exclude tax. Every module is included in both plans — you don’t pay extra to turn one on. Need more AI or more integrations on Pro? Buy <a href="#ai-costs">credit packs</a> any time, or move to Max.</p>
       <p><strong>On Basic, Advance or Premium?</strong> Those were our earlier plans. If your company is on one, you keep it and its price until you change plan. When you do, you choose between Pro and Max.</p>
+      <section class="step" id="integrations">
+        <h2>How many integrations</h2>
+        <p><strong>Pro</strong> includes <strong>2 integrations</strong>. <strong>Max</strong> has no limit.</p>
+        <ul>
+          <li><strong>What counts:</strong> each app your System Admin connects for the company in <strong>Admin console → Integrations</strong> — for example Square, QuickBooks, Outlook, each calendar, GitHub, Claude, Cursor, or a custom app. Facebook + Instagram counts as one, and so does Google, however many Pages, accounts or properties you connect.</li>
+          <li><strong>What doesn’t:</strong> people signing in to an app your company already connected, and AI apps people connect for themselves (<a href="/docs/connect-your-ai/">Connect your AI</a>).</li>
+          <li><strong>At the limit,</strong> the Integrations page shows how many are in use and the other apps can’t be configured. Disconnect one to add another, or <a href="#changing">change to Max</a>. Reconnecting an app you already have always works.</li>
+          <li><strong>Moving from Max to Pro</strong> doesn’t disconnect anything. Apps already connected keep working; you just can’t add more until you’re back under 2.</li>
+        </ul>
+      </section>
       <section class="step" id="paying">
         <h2>How paying works</h2>
         <ul>
@@ -100,7 +110,7 @@
       <section class="step" id="billing">
         <h2>Your subscription in Worklynq</h2>
         <p>Your System Admin manages billing in <strong>Admin console → Billing</strong> (account menu → <strong>System Admin</strong>). It has three pages: Subscription, Invoices, and Credit packs.</p>
-        <figure class="shot"><img src="/assets/screens/billing-subscription.webp?v=20261201" alt="Billing → Subscription: Pro plan at $25 per user a month, 1,000 AI credits per user, next payment $200 on Nov 12, paid by Visa ending 4242, 8 users paid for and 7 active, with Change plan, Add users and Cancel subscription" loading="lazy" width="1600" height="1125"><figcaption>Admin console → Billing → Subscription</figcaption></figure>
+        <figure class="shot"><img src="/assets/screens/billing-subscription.webp?v=20261201b" alt="Billing → Subscription: Pro plan at $25 per user a month, 1,000 AI credits per user, next payment $200 on Nov 12, paid by Visa ending 4242, 8 users paid for and 7 active, with Change plan, Add users and Cancel subscription" loading="lazy" width="1600" height="1125"><figcaption>Admin console → Billing → Subscription</figcaption></figure>
         <ul>
           <li><strong>Subscription</strong> shows your plan, the price per person, the AI credits each person gets, how many people you pay for against how many are active, your next payment and its date, and the card on file. If a payment is overdue, the subscription is paused or ending, or the account is suspended, a banner at the top says so. <strong>Cancel subscription</strong> is here too — see <a href="#cancel">Cancel your subscription</a>.</li>
           <li><strong>Invoices</strong> lists every invoice with its amount and status. Click <strong>Pay</strong> on one that’s due, or <strong>PDF</strong> to download it. If Worklynq bills you by invoice instead of by card, the page says your invoices come by email.</li>
@@ -116,7 +126,7 @@
           <li>Click <strong>Change plan</strong> and pick a plan, or <strong>Add users</strong> and enter how many.</li>
           <li>Worklynq shows what you’ll be charged now and your new recurring total, including tax and discounts. Check it and confirm.</li>
         </ol>
-        <figure class="shot shot--narrow"><img src="/assets/screens/billing-change-plan.webp?v=20261201" alt="Change plan dialog: moving from Pro to Max for 8 users, with the amount charged to your card now and the new monthly total" loading="lazy" width="720" height="618"><figcaption>Change plan shows the charge before you confirm</figcaption></figure>
+        <figure class="shot shot--narrow"><img src="/assets/screens/billing-change-plan.webp?v=20261201b" alt="Change plan dialog: moving from Pro to Max for 8 users, with the amount charged to your card now and the new monthly total" loading="lazy" width="720" height="618"><figcaption>Change plan shows the charge before you confirm</figcaption></figure>
         <div class="table-wrap"><table>
           <thead><tr><th>Change</th><th>When it applies</th><th>What you’re charged</th></tr></thead>
           <tbody>
@@ -142,7 +152,7 @@
         </ol>
         <figure class="shot shot--narrow"><img src="/assets/screens/billing-cancel.webp" alt="Cancel subscription: everything keeps working until Nov 12, 2026, nothing more is charged and nothing is refunded; your data is kept; an optional Why are you leaving? box; and Keep subscription and Cancel subscription buttons" loading="lazy" width="720" height="475"><figcaption>Cancel subscription shows the date it ends</figcaption></figure>
         <p>Until that date, a banner on Subscription shows when it ends, with <strong>Keep subscription</strong> to undo it. Change plan and Add users are off while it’s ending, and the payment card says <em>No more payments</em>.</p>
-        <figure class="shot"><img src="/assets/screens/billing-ending.webp" alt="Billing → Subscription while cancelling: a banner says the subscription ends on Nov 12, 2026, with a Keep subscription button; the payment card says Ends Nov 12, 2026, No more payments" loading="lazy" width="1600" height="1000"><figcaption>Changed your mind? Keep subscription</figcaption></figure>
+        <figure class="shot"><img src="/assets/screens/billing-ending.webp?v=20261201b" alt="Billing → Subscription while cancelling: a banner says the subscription ends on Nov 12, 2026, with a Keep subscription button; the payment card says Ends Nov 12, 2026, No more payments" loading="lazy" width="1600" height="1000"><figcaption>Changed your mind? Keep subscription</figcaption></figure>
         <h3>When the subscription ends</h3>
         <ul>
           <li>Your workspace is <strong>deactivated</strong>: nobody at your company can sign in, and every page shows a notice instead.</li>
@@ -154,7 +164,7 @@
       <section class="step" id="phone">
         <h2>Billing on a phone</h2>
         <p>In your phone’s browser, Billing is for looking only. <strong>Subscription</strong> shows your plan, your next payment and your users, and <strong>Credit packs</strong> shows the packs, their prices and what you’ve bought. To change your plan, add users, cancel or buy credit packs, open Billing on a computer.</p>
-        <div class="shot-pair"><figure class="shot shot--phone"><img src="/assets/screens/billing-phone.webp" alt="Billing → Subscription on a phone: the Pro plan, with a note to open Billing on a computer to change the plan, add users or cancel" loading="lazy" width="780" height="1688"><figcaption>Subscription on a phone</figcaption></figure><figure class="shot shot--phone"><img src="/assets/screens/billing-phone-credits.webp" alt="Billing → Credit packs on a phone: 4,360 extra credits left, with a note to open Billing on a computer to buy credit packs" loading="lazy" width="780" height="1688"><figcaption>Credit packs on a phone</figcaption></figure></div>
+        <div class="shot-pair"><figure class="shot shot--phone"><img src="/assets/screens/billing-phone.webp?v=20261201b" alt="Billing → Subscription on a phone: the Pro plan, with a note to open Billing on a computer to change the plan, add users or cancel" loading="lazy" width="780" height="1688"><figcaption>Subscription on a phone</figcaption></figure><figure class="shot shot--phone"><img src="/assets/screens/billing-phone-credits.webp" alt="Billing → Credit packs on a phone: 4,360 extra credits left, with a note to open Billing on a computer to buy credit packs" loading="lazy" width="780" height="1688"><figcaption>Credit packs on a phone</figcaption></figure></div>
       </section>
       <section class="step" id="ai-costs">
         <h2>AI</h2>
