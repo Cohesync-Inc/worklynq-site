@@ -2122,3 +2122,21 @@ footer{
   .wq-rec{flex-basis:78%;}
   .wq-rec-num{font-size:34px;}
 }
+
+/* Orbit: the W in the core is a button (tap it to hear what Worklynq does). On phones the core
+   is just the W, and the tool's line shows in a caption under the orbit. */
+.wq-hub-logo{margin:0 auto; padding:0; border:0; background:none; cursor:pointer; border-radius:12px;}
+.wq-hub-logo:focus-visible{outline:2px solid var(--teal-bright); outline-offset:3px;}
+.wq-orbit-cap{display:none; margin:8px auto 0; max-width:320px; min-height:2.9em; text-align:center; font-size:14px; line-height:1.45; color:rgba(245,243,236,0.85); transition:opacity .35s;}
+.wq-orbit-cap.is-fading{opacity:0;}
+.wq-orbit-cap .wq-hub-label{color:var(--teal-bright);}
+@media (max-width:640px){
+  .wq-orbit.is-live{height:410px;}
+  .wq-orbit.is-live .wq-sat{width:136px;}
+  .wq-orbit.is-live .wq-sat .wq-tool-q{font-size:15px;}
+  .wq-orbit.is-live .wq-hub{width:auto; padding:9px; border-radius:16px;}
+  .wq-orbit.is-live .wq-hub .wq-core-q, .wq-orbit.is-live .wq-hub .wq-hub-detail{display:none;}
+  .wq-orbit.is-live .wq-hub-logo img{width:40px; height:40px;}
+  .wq-orbit.is-live ~ .wq-orbit-cap{display:block;}
+  .wq-orbit.is-live ~ .wq-orbit-hint{margin-top:2px;}
+}
