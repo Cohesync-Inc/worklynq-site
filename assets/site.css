@@ -57,6 +57,8 @@ header.nav{
   border-bottom:1px solid var(--line);
 }
 .brand{
+  position:relative;
+  isolation:isolate;
   display:flex;
   align-items:center;
   gap:12px;
@@ -64,9 +66,29 @@ header.nav{
   color:var(--ink);
 }
 .brand .wordmark{
-  height:68px;
+  position:relative;
+  height:96px;
   width:auto;
 }
+/* Accent glow behind the logo: a soft teal halo that slowly breathes. */
+.brand::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:-28px; right:-28px; top:-18px; bottom:-18px;
+  border-radius:999px;
+  background:
+    radial-gradient(closest-side at 22% 50%, rgba(47,174,142,.34), transparent 75%),
+    radial-gradient(closest-side at 70% 50%, rgba(31,143,118,.18), transparent 80%);
+  filter:blur(14px);
+  animation:brand-glow 6s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes brand-glow{
+  0%,100%{opacity:.75; transform:scale(1);}
+  50%{opacity:1; transform:scale(1.06);}
+}
+@media (prefers-reduced-motion: reduce){ .brand::before{animation:none;} }
 .nav-links{
   display:flex;
   align-items:center;
@@ -1999,7 +2021,7 @@ footer{
 .nav-links a{white-space:nowrap;}
 .brand{flex-shrink:0;}
 @media (max-width:1100px){ .nav-links{gap:18px; font-size:14px;} }
-@media (max-width:900px){ .nav-links{gap:12px; font-size:13px;} .nav-cta{padding:8px 12px;} .brand .wordmark{height:44px;} }
+@media (max-width:900px){ .nav-links{gap:12px; font-size:13px;} .nav-cta{padding:8px 12px;} .brand .wordmark{height:64px;} }
 
 /* What Worklynq does: four tool tiles on phones */
 @media (max-width:640px){
