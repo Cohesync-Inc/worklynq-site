@@ -48,22 +48,22 @@
     <article class="doc">
       <p class="eyebrow">Integrations</p>
       <h1>QuickBooks</h1>
-      <p class="intro">Connect QuickBooks Online so your dashboards and reports can show profit and loss, invoices, and open balances next to the work that drives them. Worklynq only <strong>reads</strong> from QuickBooks — it never creates, changes, or sends anything there.</p>
+      <p class="intro">Connect QuickBooks Online so your dashboards and reports can show your margins, food cost, cash, invoices, bills and payments next to the work that drives them, each compared with the period before. Worklynq only <strong>reads</strong> from QuickBooks — it never creates, changes, or sends anything there.</p>
       <p><strong>Prefer to watch?</strong> This short video shows how to set up QuickBooks and where it shows up. More are on <a href="/docs/videos/#integrations">Video tutorials</a>.</p>
       <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/int-02-quickbooks.webp" width="1920" height="1080"><source src="/assets/videos/int-02-quickbooks.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/int-02-quickbooks.vtt" srclang="en" label="English"></video><figcaption>QuickBooks (2 min)</figcaption></figure>
       <section class="sec" id="what"><h2>What it does</h2>
         <ul>
           <li>Connects your company’s QuickBooks Online company to Worklynq, once, for the whole company.</li>
-          <li>Adds two widgets to <a href="/docs/dashboards/">dashboards</a> and scheduled reports: <strong>QuickBooks profit &amp; loss</strong> and <strong>QuickBooks invoices</strong>.</li>
+          <li>Adds eight kinds of QuickBooks widgets to <a href="/docs/dashboards/">dashboards</a> and scheduled reports: profit &amp; loss, invoices, payments, bills, spend by vendor, balances, cash flow, and sales by product. See <a href="#dashboards">QuickBooks in dashboards</a>.</li>
         </ul>
       </section>
       <section class="sec" id="reads"><h2>What Worklynq reads</h2>
         <ul>
           <li>Your company name, currency, and fiscal year</li>
-          <li>Your profit and loss report</li>
-          <li>Your invoices and their balances</li>
+          <li>Your profit and loss, balance sheet, cash flow, expenses by vendor and sales by product reports</li>
+          <li>Your invoices, payments and bills, and their balances</li>
         </ul>
-        <p>All access is <strong>read-only</strong>. Worklynq can’t create invoices, record payments, or change anything in QuickBooks.</p>
+        <p>All access is <strong>read-only</strong>. Worklynq can’t create invoices, record payments, pay bills, or change anything in QuickBooks.</p>
       </section>
       <section class="sec" id="before"><h2>Before you start</h2>
         <ul>
@@ -80,20 +80,32 @@
         </ol>
       </section>
       <section class="sec" id="dashboards"><h2>QuickBooks in dashboards</h2>
-        <p>In <strong>Dashboards</strong> or <strong>Reports</strong>, add a QuickBooks widget:</p>
+        <p>In <strong>Dashboards</strong> or <strong>Reports</strong>, click <strong>Add widget</strong> and ask for what you want to see — “food cost % per month”, “who owes us money” — or pick QuickBooks under <strong>Data from</strong> and start from one of its ready-made widgets.</p>
+        <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/int-14-quickbooks-dashboards.webp" width="1920" height="1080"><source src="/assets/videos/int-14-quickbooks-dashboards.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/int-14-quickbooks-dashboards.vtt" srclang="en" label="English"></video><figcaption>Watch: QuickBooks in your dashboards (1:25)</figcaption></figure>
+        <figure class="shot"><img src="/assets/screens/dashboard-money.webp" alt="A Money dashboard built from QuickBooks: food cost 34.1% this month, up 2.9 points on the same days last month; net margin 8.2%, down 2.8 points; cash in bank $48,210; food cost % per month for a year; receivables aging with $1,240 over 90 days late; net income, days to get paid, other expenses, spend by vendor, bills due this week and top products" loading="lazy" width="1600" height="1429"><figcaption>A “Money” dashboard, all from QuickBooks</figcaption></figure>
         <div class="table-wrap"><table>
-          <thead><tr><th>Widget</th><th>Shows</th><th>Split by</th></tr></thead>
+          <thead><tr><th>Data from</th><th>Shows</th><th>Split by</th></tr></thead>
           <tbody>
-            <tr><td>QuickBooks profit &amp; loss</td><td>Income, cost of sales, gross profit, expenses, net income — as a total or a trend by day, week, or month</td><td>Account (income, cost of sales, or expenses)</td></tr>
-            <tr><td>QuickBooks invoices</td><td>Amount invoiced, open balance, overdue balance, number of invoices</td><td>Customer, or status (open, overdue, paid); by invoice date or due date, including invoices due in the next 7 days</td></tr>
+            <tr><td>QuickBooks profit &amp; loss</td><td>Income, cost of sales, gross profit, expenses, <strong>net operating income</strong>, other income, <strong>other expenses</strong>, net income — and as percentages: <strong>gross margin %</strong>, <strong>net margin %</strong>, <strong>cost of sales % of income</strong> (food cost % for a restaurant) and expenses % of income</td><td>Account; or QuickBooks location or class (bar or table)</td></tr>
+            <tr><td>QuickBooks invoices</td><td>Amount invoiced, open balance, overdue balance, number of invoices</td><td>Customer, status, or <strong>how late</strong> (aging: not due yet, 1–30, 31–60, 61–90, 90+ days late); invoices due in the next 7 days</td></tr>
+            <tr><td>QuickBooks payments</td><td>Money received, number of payments, <strong>days to get paid</strong></td><td>Customer; recent payments</td></tr>
+            <tr><td>QuickBooks bills</td><td>Billed, unpaid, overdue, number of bills</td><td>Vendor, status, or how late; bills due in the next 7 days</td></tr>
+            <tr><td>QuickBooks spend by vendor</td><td>What you spent with each vendor</td><td>Vendor</td></tr>
+            <tr><td>QuickBooks balances</td><td>Cash in bank, money owed to you, money you owe, credit cards, working capital</td><td>Account</td></tr>
+            <tr><td>QuickBooks cash flow</td><td>Net change in cash, and cash from operating, investing and financing</td><td>Activity</td></tr>
+            <tr><td>QuickBooks sales by product</td><td>Sales and quantity sold</td><td>Product or service</td></tr>
           </tbody>
         </table></div>
         <ul>
-          <li>Profit and loss uses your QuickBooks reporting settings (cash or accrual), so the numbers match your QuickBooks reports. Weekly trends run Monday to Sunday, like the rest of Worklynq, built from QuickBooks’ daily figures — so the first and last weeks of a month show their real amounts.</li>
-          <li>Invoice lists link straight to each invoice in QuickBooks.</li>
-          <li>Numbers can be up to 5 minutes behind QuickBooks.</li>
+          <li><strong>Compared with the period before.</strong> A number shows its change underneath — “▲ 12% vs same days last month”. This month and this week are compared like for like (from the 1st to today, against the same days last month), and percentages change in points.</li>
+          <li><strong>Margins add up.</strong> A margin is worked out from the totals for each period, not as an average of daily percentages. Other income and other expenses close the gap between your operating profit and net income, so the numbers on screen add up the way your P&amp;L does.</li>
+          <li><strong>Every open invoice.</strong> Choose <strong>All time</strong> with an open or overdue balance and every unpaid invoice counts, however old, so an old one doesn’t quietly drop out. Aging sorts the same balances by how late they are.</li>
+          <li><strong>Balances</strong> are today’s, compared with the day before the range; a trend shows the balance at the end of each week or month.</li>
+          <li>Profit and loss uses your QuickBooks reporting settings (cash or accrual), so the numbers match your QuickBooks reports. Weekly trends run Monday to Sunday, like the rest of Worklynq, built from QuickBooks’ daily figures.</li>
+          <li>Location and class splits need Locations or Classes turned on in QuickBooks.</li>
+          <li>Invoice and bill lists link straight to each one in QuickBooks, soonest due first. Numbers can be up to 5 minutes behind QuickBooks.</li>
         </ul>
-        <p class="tip">Put a profit and loss trend next to your store or project dashboards to see how the work and the money move together.</p>
+        <p class="tip">Pick a <a href="/docs/dashboards/#style">style and color</a> for each widget — a quiet Plain card for most numbers, Bold for the one you watch most.</p>
       </section>
       <section class="sec" id="access"><h2>Who can see the numbers</h2>
         <p>By default, only System Admins can use QuickBooks widgets. To share them, a System Admin opens <strong>Dashboards → Connected data</strong> and sets QuickBooks to <strong>everyone in the company</strong>. Widgets always run as the person looking, so on a shared dashboard, people who aren’t allowed to see QuickBooks data see a note instead of the numbers.</p>
@@ -113,6 +125,8 @@
           <dt>“QuickBooks needs to be reconnected” or “Needs attention”</dt><dd>The connection ended or was removed in QuickBooks. Click <strong>Reconnect QuickBooks</strong> and approve access again.</dd>
           <dt>The numbers don’t match a QuickBooks report</dt><dd>Check the report uses the same dates and the same cash or accrual setting as your QuickBooks company. Recent changes can take up to 5 minutes to show.</dd>
           <dt>Some invoices seem to be missing</dt><dd>Only invoices in your company’s home currency are counted.</dd>
+          <dt>An error with a “QuickBooks reference”</dt>
+          <dd>QuickBooks turned the request down. Send the reference to <a href="mailto:support@cohesync.com">support@cohesync.com</a> — there’s a support link in the QuickBooks window too — and we’ll look it up with Intuit.</dd>
           <dt>“QuickBooks isn’t set up on this Worklynq server yet”</dt><dd>Contact us at <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we’ll turn it on for your workspace.</dd>
         </dl>
       </section>

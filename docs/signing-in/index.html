@@ -56,7 +56,7 @@
         <h2>Sign in</h2>
         <ol class="howto">
           <li>Go to <code>login.worklynq.net</code>, or your workspace address — it sends you to the same page.</li>
-          <li>Enter your email and password and click <strong>Sign in</strong>. The eye button shows what you typed.</li>
+          <li>Enter your email and password and click <strong>Sign in</strong>. The eye button shows what you typed. With <a href="#two-step">two-step sign-in</a> on, confirm it’s you — or click <strong>Sign in with a passkey</strong> and skip the password.</li>
           <li>You land in your company’s workspace, on Home — or on the page you were trying to open, if a link brought you to sign in.</li>
         </ol>
         <p><code>login.worklynq.net</code> is only for signing in. If you open it while you’re already signed in — from an old bookmark or email link, say — it takes you straight back to your workspace. Signing out of your workspace signs you out there too.</p>
@@ -76,6 +76,24 @@
         <p>When someone at your company invites you, you get an email from <em>invites@worklynq.net</em> with your company’s name — “Maya invited you to Harbor &amp; Pine on Worklynq”. Click <strong>Accept invitation</strong>: it opens your company’s own workspace, where you create a password and click <strong>Join</strong>. Invitations last 14 days and work once; if yours has expired, ask your company’s admin to send a new one.</p>
         <p>After that, sign in with the same email and password either at your workspace’s address or at <a href="https://login.worklynq.net">login.worklynq.net</a>, which takes you to your company’s workspace.</p>
         <p>If an admin added you directly, the email says who added you, with your sign-in email and an <strong>Open</strong> button for your workspace. Too many emails from Worklynq later? See <a href="/docs/people/#email">Email notifications</a>.</p>
+      </section>
+      <section class="step" id="two-step">
+        <h2>Two-step sign-in</h2>
+        <p>Two-step sign-in means your password alone isn’t enough to get into your account. It’s optional, and each person turns it on for themselves in <strong>Profile → Sign-in security</strong>. Use either or both:</p>
+        <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/06-two-step-sign-in.webp" width="1920" height="1080"><source src="/assets/videos/06-two-step-sign-in.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/06-two-step-sign-in.vtt" srclang="en" label="English"></video><figcaption>Watch: Two-step sign-in (0:55)</figcaption></figure>
+        <ul>
+          <li><strong>A passkey</strong> — Face ID, Touch ID, your fingerprint, Windows Hello or a security key. Click <strong>Add a passkey on this device</strong> on each phone or computer you use. On Apple and Android phones a passkey can sync to your other devices. A passkey also lets you sign in <strong>without your password</strong>: type your email and click <strong>Sign in with a passkey</strong>.</li>
+          <li><strong>An authenticator app</strong> — Microsoft Authenticator, Google Authenticator, 1Password or any similar app. Click <strong>Set up an authenticator app</strong>, scan the code (or type the key), and enter the 6-digit code it shows.</li>
+        </ul>
+        <p>Adding or removing a method asks for your password again. Remove your last method and two-step sign-in turns off.</p>
+        <div class="shot-pair"><figure class="shot"><img src="/assets/screens/signin-security.webp" alt="Profile, Sign-in security: two-step sign-in is on, with passkeys on an iPhone 16 (Face ID) and a MacBook Air (Touch ID), each with Rename and Remove, an Add a passkey on this device button, and Microsoft Authenticator as the authenticator app" loading="lazy" width="1600" height="1125"><figcaption>Profile → Sign-in security</figcaption></figure><figure class="shot shot--narrow"><img src="/assets/screens/signin-security-totp.webp" alt="Set up an authenticator app: open the app and add an account, scan the QR code or enter the key, and type the 6-digit code, then Turn on" loading="lazy" width="560" height="743"><figcaption>Setting up an authenticator app</figcaption></figure></div>
+        <h3>Signing in with it on</h3>
+        <p>After your password, Worklynq asks you to <strong>Confirm it’s you</strong>: click <strong>Use your passkey</strong>, or type the 6-digit code from your app. It works at <code>login.worklynq.net</code> and at your workspace’s own address, with the same passkey.</p>
+        <figure class="shot shot--medium"><img src="/assets/screens/signin-confirm.webp" alt="Confirm it’s you: Use your passkey, or enter the code from your authenticator app in six boxes and click Verify code; lost your phone or passkey? Ask your company’s Worklynq admin to reset your two-step sign-in" loading="lazy" width="1600" height="1000"><figcaption>The second step, after your password</figcaption></figure>
+        <h3>Lost your phone?</h3>
+        <p>There are no backup codes. Ask your company’s Worklynq admin: in <strong>Admin console → User Management → Users</strong>, they open your details and click <strong>Reset</strong> under <em>Two-step sign-in</em>. You then sign in with your password and set it up again. Only the System Admin can reset another admin. A password-reset link never skips the second step.</p>
+        <figure class="shot shot--medium"><img src="/assets/screens/admin-user-mfa.webp" alt="User Details for Priya Shah: user information, roles, Security with Change Password, and Two-step sign-in: On, 1 passkey, with a Reset link" loading="lazy" width="1120" height="895"><figcaption>What an admin sees: Two-step sign-in, with Reset</figcaption></figure>
+        <p class="tip">The user dialog opens on <em>Edit User</em>; click <strong>Cancel</strong> to see the person’s details, including Two-step sign-in.</p>
       </section>
       <section class="step" id="passwords">
         <h2>Passwords</h2>
