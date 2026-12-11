@@ -1,0 +1,30 @@
+SHORT:
+Tickets, checklists, team chat and AI for running your business, in one app.
+FULL:
+Worklynq is the operations app for teams that run real businesses: restaurants and cafés, field service, construction, retail and offices. Your company's tickets, checklists, schedules, chat and records live in one workspace, and Worklynq puts it in your pocket.
+
+What you can do in the app
+
+• Home: see what's open, overdue, due this week and assigned to you, across every location.
+• Tickets: create, assign and update repairs, requests, orders and tasks. Add photos and comments, and get notified when something is assigned to you.
+• Checklists and food safety: log opening and closing checklists, temperature readings and holding checks on the spot, with what's due now highlighted.
+• Team chat: channels and direct messages for your whole team, with notifications for direct messages.
+• Daily brief: a short summary of each location's day, with what needs your attention.
+• Operations and shifts: see who's on duty, today's tasks and the calendar.
+• Inventory: count stock, record deliveries and waste, and see what's running low.
+• Training: work through courses and quizzes your company assigns.
+• Worklynq Assist: ask about your work in plain words, such as "what's overdue today?", and open the right page straight away.
+
+Built for teams
+
+Worklynq works with the tools your company already uses, such as point of sale, accounting and calendars, once your administrator connects them. Everyone sees only what their role allows. Your company's workspace is private to your company.
+
+Getting started
+
+The Worklynq app is for people whose company has a Worklynq workspace. Your administrator invites you, and you sign in with the email address and password from your invitation. If your company doesn't use Worklynq yet, ask your manager.
+
+Privacy
+
+We don't sell your data or use it for advertising. See worklynq.com/privacy for details, and worklynq.com/delete-account to delete your account.
+
+Worklynq is made by Cohesync Inc. in Sunnyvale, California. Questions: support@cohesync.com.
