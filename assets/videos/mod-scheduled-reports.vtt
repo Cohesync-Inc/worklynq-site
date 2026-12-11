@@ -1,30 +1,42 @@
 WEBVTT
 
 1
-00:00:00.633 --> 00:00:09.764
-Reports are sets of widgets made to be read and sent. Open one any time, or have it emailed every morning, with a short AI summary on top.
+00:00:00.633 --> 00:00:10.532
+A report is a set of numbers for a period, like last week, with a short AI summary on top. Every time it runs, Worklynq keeps a copy you can open later.
 
 2
-00:00:10.833 --> 00:00:19.943
-Reports has its own place in the sidebar, right after Dashboards. Here are the reports you made, and the ones shared with you, with how often each is emailed.
+00:00:11.600 --> 00:00:14.160
+The quickest way to start is Start from a template.
 
 3
-00:00:20.400 --> 00:00:30.384
-Start one with New Report, or Describe a report, and AI builds it. Reports use the same widgets as dashboards: tickets, and data from your connected tools.
+00:00:14.700 --> 00:00:26.753
+There are ready-made reports for restaurants, finance, software teams, field service, IT and services, and any team. Each one says what it needs. Here, Housecall Pro isn’t connected yet.
 
 4
-00:00:31.367 --> 00:00:34.801
-To send it on a schedule, open the report and click Email.
+00:00:27.733 --> 00:00:34.880
+Here’s a weekly restaurant report. It covers last week, compared with the week before, and the summary picks out what changed.
 
 5
-00:00:35.267 --> 00:00:45.123
-Tick Send it on a schedule. Pick every day, weekdays, a day each week, or a day each month, and the time. Add the people who get it, and choose the AI for the summary.
+00:00:35.333 --> 00:00:43.483
+History keeps every run. Because this one sends a copy per location, each café has its own copy, with only its own numbers.
 
 6
-00:00:45.567 --> 00:00:54.079
-Each person gets their own copy, worked out as them, so they only see numbers they’re allowed to see. Under Last send, you can check who got it.
+00:00:43.933 --> 00:00:48.541
+Download PDF gives you the same report as a file, to print or forward.
 
 7
-00:00:54.533 --> 00:00:59.461
-If Reports is turned off, scheduled emails pause, and pick up again when it’s back on.
+00:00:49.533 --> 00:00:52.819
+To change who gets it, open the report’s sending settings.
+
+8
+00:00:53.267 --> 00:00:59.133
+Pick the day and time, and the people who get it. Each person gets their own copy, worked out as them.
+
+9
+00:00:59.600 --> 00:01:05.979
+Tick Also send one copy per location, and choose who gets each location’s copy, like its manager.
+
+10
+00:01:06.433 --> 00:01:16.119
+Attach a PDF if you like, and post the summary to a Slack or Microsoft Teams channel. Everyone in the channel sees your numbers, so pick the channel with care.
 
