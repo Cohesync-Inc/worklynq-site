@@ -13,26 +13,26 @@ A System Admin connects it in the Admin Console, under Integrations.
 Worklynq only reads. It never creates, schedules or changes anything in Housecall Pro.
 
 4
-00:00:22.533 --> 00:00:33.328
-You need Housecall Pro’s MAX plan, which includes its API. Sign in there as an Admin, open the App Store, then API Key Management, and generate a key.
+00:00:22.533 --> 00:00:32.901
+You need Housecall Pro’s Max plan, which includes its API. Sign in there as an Admin, open the App Store, then API Key Management, and generate a key.
 
 5
-00:00:33.767 --> 00:00:39.783
+00:00:33.367 --> 00:00:39.383
 Paste the key here and connect. It’s stored encrypted, and you can delete it in Housecall Pro at any time.
 
 6
-00:00:40.767 --> 00:00:48.020
+00:00:40.367 --> 00:00:47.620
 Then add Housecall Pro widgets to any dashboard. Here’s job revenue this week, and what’s still unpaid on completed jobs.
 
 7
-00:00:48.467 --> 00:00:52.605
+00:00:48.067 --> 00:00:52.205
 Your estimate win rate, this week’s schedule, and hours on site by crew.
 
 8
-00:00:53.267 --> 00:01:01.139
+00:00:52.867 --> 00:01:00.739
 Revenue by job type, and jobs per week. The newest week says so far, so a half-finished week isn’t mistaken for a slow one.
 
 9
-00:01:01.600 --> 00:01:06.571
+00:01:01.200 --> 00:01:06.171
 Housecall Pro numbers start out for System Admins only; you choose who else can see them.
 
