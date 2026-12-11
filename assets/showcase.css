@@ -1,0 +1,140 @@
+/* worklynq.com product pages (Modules, Assist, Integrations) — loaded after site.css and integrations.css */
+
+/* ---------- Hero collage (Modules) ---------- */
+.collage{position:relative; aspect-ratio:1/0.92; margin:0;}
+.collage .shot{position:absolute; margin:0; box-shadow:0 30px 60px -30px rgba(11,59,54,.55);}
+.collage .shot img{display:block; width:100%; height:auto;}
+.collage figcaption{display:none;}
+.collage .c1{left:0; top:0; width:72%; z-index:1;}
+.collage .c2{right:0; top:14%; width:52%; z-index:2; transform:rotate(1.4deg);}
+.collage .c3{left:14%; top:47%; width:50%; z-index:3; transform:rotate(-1.2deg);}
+.collage .shot-bar{padding:7px 10px;}
+.collage .shot-bar i{width:7px; height:7px;}
+.collage .shot-bar span{font-size:10.5px;}
+@media (max-width:980px){ .collage{max-width:640px; margin:0 auto; width:100%;} }
+
+/* Small numbers under a hero */
+.hstats{list-style:none; margin:28px 0 0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px; max-width:560px;}
+.hstats li{padding:12px 12px 10px; border-radius:12px; background:#fff; border:1px solid var(--line); font-size:12.5px; line-height:1.35; color:var(--ink-soft);}
+.hstats strong{display:block; font-family:'Fraunces', Georgia, serif; font-size:24px; font-weight:560; color:var(--teal-deep); line-height:1.1; margin-bottom:2px;}
+@media (max-width:640px){ .hstats{grid-template-columns:repeat(2, minmax(0,1fr)); margin-left:auto; margin-right:auto;} }
+
+/* ---------- Four services (Modules) ---------- */
+.svc-grid{list-style:none; margin:44px 0 0; padding:28px 0 0; border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px;}
+.svc-grid a{display:flex; flex-direction:column; height:100%; padding:18px 18px 16px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--ink); transition:transform .15s ease, border-color .15s ease, box-shadow .15s ease;}
+.svc-grid a:hover{transform:translateY(-3px); border-color:var(--teal); box-shadow:0 18px 36px -24px rgba(11,59,54,.5);}
+.svc-name{display:flex; align-items:center; gap:10px; font-family:'Fraunces', Georgia, serif; font-size:19px; font-weight:560; color:var(--teal-deep);}
+.svc-name .mlogo{width:32px; height:32px; border-radius:9px;}
+.svc-name .mlogo svg{width:17px; height:17px;}
+.svc-tag{margin:8px 0 10px; font-size:14px; line-height:1.45; color:var(--ink-soft);}
+.svc-list{margin:auto 0 0; font-size:12.5px; line-height:1.55; color:var(--ink-soft);}
+.svc-count{display:inline-block; margin-top:10px; font-size:12.5px; font-weight:600; color:var(--teal);}
+@media (max-width:980px){ .svc-grid{grid-template-columns:repeat(2, minmax(0,1fr));} }
+@media (max-width:640px){ .svc-grid{grid-template-columns:1fr; text-align:left;} }
+
+/* Module icon in a row's name */
+.mlogo{display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:40px; height:40px; border-radius:11px; background:var(--teal-deep); color:var(--teal-bright);}
+.mlogo svg{width:21px; height:21px;}
+.irow-parts{display:flex; flex-wrap:wrap; gap:6px; margin:-4px 0 16px;}
+.irow-parts span{font-size:12.5px; font-weight:500; padding:3px 10px; border-radius:100px; background:#fff; border:1px solid var(--line); color:var(--teal-deep);}
+@media (max-width:640px){ .irow-parts{order:1; justify-content:center; margin:0 0 14px;} }
+
+/* ---------- Video wall ---------- */
+.vwall{margin:8px 0 56px; padding:26px 26px 28px; border-radius:18px; background:var(--teal-deep); color:var(--paper);}
+.vwall-head{display:flex; align-items:baseline; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; margin-bottom:18px;}
+.vwall-head h3{font-size:21px; color:#fff;}
+.vwall-head p{margin:0; font-size:14px; color:var(--sage);}
+.vwall-head a{color:var(--teal-bright); font-weight:600; text-decoration:none;}
+.vwall-head a:hover{text-decoration:underline;}
+.vgrid{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px 16px;}
+.vcard{display:block; width:100%; padding:0; border:0; background:none; text-align:left; color:inherit; text-decoration:none; font:inherit; cursor:pointer;}
+.vthumb{position:relative; display:block; border-radius:10px; overflow:hidden; background:#0b1a18; aspect-ratio:16/9; box-shadow:0 10px 26px -16px rgba(0,0,0,.7); transition:transform .18s ease, box-shadow .18s ease;}
+.vthumb img{display:block; width:100%; height:100%; object-fit:cover;}
+.vthumb::before{content:""; position:absolute; left:50%; top:50%; width:44px; height:44px; margin:-22px 0 0 -22px; border-radius:50%; background:rgba(11,59,54,.82); box-shadow:0 0 0 3px rgba(47,174,142,.55); transition:transform .18s ease, background .18s ease;}
+.vthumb::after{content:""; position:absolute; left:50%; top:50%; margin:-8px 0 0 -4px; border-style:solid; border-width:8px 0 8px 13px; border-color:transparent transparent transparent #fff;}
+.vtime{position:absolute; right:7px; bottom:7px; z-index:1; padding:2px 7px; border-radius:6px; background:rgba(0,0,0,.72); color:#fff; font-size:11.5px; font-weight:600; font-variant-numeric:tabular-nums;}
+.vcard:hover .vthumb, .vcard:focus-visible .vthumb{transform:translateY(-3px); box-shadow:0 18px 30px -14px rgba(0,0,0,.75);}
+.vcard:hover .vthumb::before{transform:scale(1.1); background:var(--teal);}
+.vtitle{display:block; margin-top:9px; font-weight:600; font-size:14.5px; color:#fff;}
+.vtag{display:block; margin-top:2px; font-size:13px; line-height:1.4; color:var(--sage);}
+.vsoon .vthumb{display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,.06); border:1px dashed rgba(255,255,255,.25); box-shadow:none;}
+.vsoon .vthumb::before, .vsoon .vthumb::after{display:none;}
+.vsoon .vthumb span{font-size:12.5px; font-weight:600; color:#F3D98A;}
+@media (max-width:980px){ .vgrid{grid-template-columns:repeat(3, minmax(0,1fr));} }
+@media (max-width:640px){
+  .vwall{margin:4px -8px 40px; padding:20px 16px 22px; border-radius:14px; text-align:left;}
+  .vwall-head{flex-direction:column; gap:6px;}
+  .vgrid{grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px 12px;}
+  .vtitle{font-size:13.5px;}
+  .vtag{display:none;}
+}
+
+/* ---------- Two-column feature (How modules work, Custom modules) ---------- */
+.mfeat{padding:80px 0; border-top:1px solid var(--line); scroll-margin-top:58px;}
+.mfeat--tint{background:var(--paper-2);}
+.mfeat-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:56px; align-items:center;}
+.mfeat-grid--flip > :first-child{order:2;}
+.mfeat h2{font-size:clamp(26px, 3vw, 36px); color:var(--teal-deep); margin-bottom:12px;}
+.mfeat-lede{margin:0 0 20px; font-size:16px; line-height:1.6; color:var(--ink-soft);}
+.mfeat .shot figcaption{padding:11px 16px 13px; font-size:13.5px; color:var(--ink-soft); border-top:1px solid var(--line);}
+.msteps{list-style:none; counter-reset:s; margin:0 0 22px; padding:0; display:flex; flex-direction:column; gap:12px;}
+.msteps li{counter-increment:s; position:relative; padding-left:40px; font-size:15px; line-height:1.55; color:var(--ink-soft);}
+.msteps li::before{content:counter(s); position:absolute; left:0; top:-1px; width:26px; height:26px; border-radius:50%; background:var(--teal-deep); color:#fff; font-size:13px; font-weight:600; display:flex; align-items:center; justify-content:center;}
+.msteps strong{color:var(--ink);}
+@media (max-width:980px){ .mfeat-grid{grid-template-columns:1fr; gap:32px;} .mfeat-grid--flip > :first-child{order:0;} }
+@media (max-width:640px){ .mfeat{padding:56px 0;} .mfeat h2, .mfeat-lede{text-align:center;} .msteps li{text-align:left;} }
+
+/* Always included strip */
+.always{list-style:none; margin:24px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px;}
+.always li{font-size:13px; padding:5px 12px; border-radius:100px; background:#fff; border:1px solid var(--line); color:var(--ink-soft);}
+@media (max-width:640px){ .always{justify-content:center;} }
+
+/* ---------- Assist: prompt tiles ---------- */
+.atiles{list-style:none; margin:28px 0 0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px;}
+.atiles li{padding:16px 16px 14px; border-radius:14px; background:#fff; border:1px solid var(--line); transition:transform .15s ease, border-color .15s ease;}
+.atiles li:hover{transform:translateY(-2px); border-color:var(--teal);}
+.atile-name{display:flex; align-items:center; gap:9px; margin:0 0 10px; font-weight:600; font-size:15px; color:var(--teal-deep);}
+.atile-name .mlogo{width:30px; height:30px; border-radius:8px;}
+.atile-name .mlogo svg{width:16px; height:16px;}
+.atiles q{display:block; margin:0 0 6px; padding:7px 11px; border-radius:10px 10px 10px 3px; background:var(--sage); font-size:13.5px; line-height:1.4; color:var(--ink); quotes:"“" "”";}
+.atiles a{display:inline-block; margin-top:4px; font-size:12.5px; font-weight:600; color:var(--teal); text-decoration:none;}
+.atiles a:hover{text-decoration:underline;}
+@media (max-width:980px){ .atiles{grid-template-columns:repeat(2, minmax(0,1fr));} }
+@media (max-width:640px){ .atiles{grid-template-columns:1fr; text-align:left;} }
+
+/* Things Assist can see on your screen */
+.ascreen{list-style:none; margin:0 0 22px; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px;}
+.ascreen li{padding:12px 14px; border-radius:12px; background:#fff; border:1px solid var(--line); font-size:14px; line-height:1.45; color:var(--ink-soft);}
+.ascreen strong{display:block; color:var(--ink); font-size:14.5px; margin-bottom:3px;}
+.ascreen q{color:var(--teal-deep); font-style:italic; quotes:"“" "”";}
+@media (max-width:640px){ .ascreen{order:4; grid-template-columns:1fr; text-align:left;} }
+
+/* Phone screenshots, side by side */
+.pshots{display:flex; justify-content:center; align-items:flex-start; gap:22px; margin:0;}
+.pshot{margin:0; width:min(42%, 250px);}
+.pshot .shot-zoom{border-radius:28px; overflow:hidden; border:8px solid #10201d; box-shadow:0 26px 50px -26px rgba(11,59,54,.6); background:#10201d;}
+.pshot img{display:block; width:100%; height:auto;}
+.pshot figcaption{margin-top:10px; text-align:center; font-size:13px; color:var(--ink-soft);}
+.pshot:nth-child(2){margin-top:44px;}
+
+/* Assist in different looks */
+.looks{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; margin-top:16px;}
+.looks .shot img{aspect-ratio:16/10; object-fit:cover; object-position:top right;}
+.looks .shot figcaption{padding:8px 10px; font-size:12.5px; color:var(--ink-soft); border-top:1px solid var(--line);}
+@media (max-width:640px){ .looks{order:2; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; margin:0 0 20px;} .looks .shot figcaption{font-size:11px; padding:6px;} }
+
+/* An inline video inside a row */
+.irow-media .tour-player{margin:0;}
+.irow-media .tour-player figcaption{padding:11px 16px 13px; font-size:13.5px; color:var(--ink-soft); border-top:1px solid var(--line);}
+
+/* Dark trust band reused from integrations (.iwhere) — 3 columns of 2 rows */
+.iwhere--assist .iwhere-grid{grid-template-columns:repeat(3, minmax(0,1fr));}
+@media (max-width:980px){ .iwhere--assist .iwhere-grid{grid-template-columns:repeat(2, minmax(0,1fr));} }
+@media (max-width:640px){ .iwhere--assist .iwhere-grid{grid-template-columns:1fr;} }
+
+/* Business types band keeps its own look; give it room for the bar above */
+.modules{scroll-margin-top:58px;}
+.icat .vwall:last-child{margin-bottom:72px;}
+.irow-thumbs--tall .shot img{aspect-ratio:4/5; object-position:center;}
+/* The fade hints on the chip rows hang 20px past the edge; don't let them scroll the page sideways on phones */
+.ibar, .ih{overflow-x:clip;}
