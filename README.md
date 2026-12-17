@@ -15,6 +15,7 @@ The Worklynq website. Plain HTML pages — no build step, no framework. GitHub P
 | `assets/videos/` | Tutorial videos for worklynq.com/docs/videos (MP4, WebVTT captions, WebP poster). They're made with `aura_monorepo/tools/product-videos`. |
 | `assets/one-video.js` | Makes sure only one video plays at a time. Add `<script src="/assets/one-video.js" defer></script>` before `</body>` on any new page with a video. |
 | `assets/logos/` | Optional official logos for the integrations section (see below). |
+| `assets/analytics.js` | Google Analytics 4. Every page loads it with `<script src="/assets/analytics.js"></script>` just before `</head>`. **Add that line to any new page.** The Measurement ID is set only in this file. It sends nothing from localhost, and visitors in the EEA, UK and Switzerland get cookieless measurement (Consent Mode). Pages report events with `window.wlqTrack(name, params)`; the demo form sends `generate_lead`. If you change what's collected, update the Privacy Policy (section 8). |
 | `robots.txt`, `sitemap.xml` | Tell Google what to crawl. **When you add a page, add its URL to `sitemap.xml`.** |
 | `assets/og-image.png` | The 1200×630 preview image shown when a worklynq.com link is shared (LinkedIn, Slack, iMessage…). |
 | `CNAME` | Tells GitHub Pages to serve this site at worklynq.com. Don't delete it. |
