@@ -1,0 +1,34 @@
+WEBVTT
+
+1
+00:00:00.633 --> 00:00:10.361
+If you take payments with Stripe, connect it once, and your Stripe customers show up in Customers with their subscriptions and payments, kept up to date every few minutes.
+
+2
+00:00:11.433 --> 00:00:17.044
+A System Admin connects it in the Admin Console, under Integrations, Sales and finance.
+
+3
+00:00:17.500 --> 00:00:22.641
+Worklynq only reads. It never charges, refunds or changes anything in Stripe.
+
+4
+00:00:23.100 --> 00:00:29.436
+In Stripe, make a restricted key named Worklynq, with Read on the seven things listed here, and nothing else.
+
+5
+00:00:29.900 --> 00:00:36.705
+Paste it here and connect. Your secret key isn’t accepted, because it can move money, and Worklynq never needs that.
+
+6
+00:00:37.167 --> 00:00:44.911
+Worklynq brings in everything already in Stripe, then checks for new customers, subscription changes and payments every few minutes.
+
+7
+00:00:45.900 --> 00:00:54.241
+In Customers, here’s Northside Yoga. Their Stripe subscription and payments sit next to the orders your team made, each with a Stripe badge.
+
+8
+00:00:54.700 --> 00:01:04.257
+Click the badge to open it in your Stripe dashboard. Stripe customers are tagged stripe, and one you already had with the same email is linked, not added twice.
+
