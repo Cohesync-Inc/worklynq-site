@@ -353,4 +353,5 @@ footer{padding:52px 0 60px;}
 /* Official logos on live integrations (2026-12-19) */
 .int-name--logo{display:flex; align-items:center; min-height:34px;}
 .int-name--logo img{display:block; height:auto; max-height:26px; width:auto; max-width:150px;}
-.int-card .int-badge{display:block; height:32px; width:auto; margin:2px 0 4px;}
+.int-card .int-badge{display:block; align-self:flex-start; height:32px; width:auto; margin:2px 0 4px;}
+#approvals table th:first-child, #approvals table td:first-child{width:22%; white-space:normal;}
