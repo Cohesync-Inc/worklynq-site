@@ -232,3 +232,12 @@
   .itable tbody th{font-size:16px;}
   .itable td::before{content:attr(data-label); display:block; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--ink-soft); margin-bottom:2px;}
 }
+
+/* Official partner logos (QuickBooks, 2026-12-19): shown only once an integration is approved
+   and ready to connect. Intuit's rules: white or approved light background, clear space of half
+   the symbol's height, symbol never under 16px, no recolouring or containing shapes. */
+.irow-name--brand{display:inline-flex; align-items:center; gap:18px; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px;}
+.irow-name--brand h3{margin:0; line-height:0;}
+.irow-name--brand .brand-logo{display:block; width:125px; height:32px;}
+.ijump a.ijump-brand{padding-left:13px; gap:13px;}
+.ijump .brand-symbol{display:block; width:26px; height:26px; flex-shrink:0;}
