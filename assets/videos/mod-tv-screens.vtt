@@ -1,29 +1,50 @@
 WEBVTT
 
-00:00:00.633 --> 00:00:11.684
-TV screens put a store’s live orders, today’s tasks, and who’s on duty on any TV in the shop. In this video, you’ll see what a screen shows, set one up, and connect a TV.
+1
+00:00:00.633 --> 00:00:10.809
+TV screens puts Worklynq on the TVs in your stores: open orders, today’s tasks, who’s on duty, and your own pictures, videos, pages and messages.
 
-00:00:12.767 --> 00:00:21.833
-Here’s the front counter TV. Open orders sit in columns by stage: new, in progress, and ready for pickup, with the longest wait on top.
+2
+00:00:11.900 --> 00:00:19.879
+TV screens has its own place in the sidebar. All screens shows every TV at every location, and what it’s showing right now.
 
-00:00:22.267 --> 00:00:30.288
-Anything that’s been waiting too long turns red, so the team can see it from across the room. It updates on its own, every few seconds.
+3
+00:00:20.333 --> 00:00:29.699
+Each one says whether it’s live, online or offline, whether it’s a TV’s web browser or a Worklynq Player, and which item in its rotation is on now.
 
-00:00:31.267 --> 00:00:40.013
-In the kitchen, the TV shows today’s tasks and checklists, with a column for each person on duty, each one marked done, now, or overdue.
+4
+00:00:30.133 --> 00:00:35.147
+At Riverside, the Window TV is showing the page announcing our new Bayview café.
 
-00:00:41.000 --> 00:00:47.123
-To set one up, open Order Tracking, or Operations, with a store chosen, and click Show on TV.
+5
+00:00:36.133 --> 00:00:42.640
+Content holds your own things to show: pictures, videos, web pages, web addresses and short messages.
 
-00:00:47.567 --> 00:00:55.609
-Name the screen, and tick what it should show: the order board, today’s tasks, who’s on duty. With more than one, the TV takes turns.
+6
+00:00:43.100 --> 00:00:50.332
+Click Add content and choose what it is. A web page is a single file someone made for you, like an animated sign.
 
-00:00:56.067 --> 00:01:07.331
-On the TV, open its web browser at your workspace address, followed by slash TV. It shows a short code. Type it here, and the TV switches to your screen in a few seconds.
+7
+00:00:50.767 --> 00:00:55.993
+Or write a message, like your holiday hours. Each piece can have its own time on screen.
 
-00:01:08.300 --> 00:01:14.913
-Every screen is listed in Screens and devices, by store. A screen is read-only, and needs no sign-in.
+8
+00:00:56.433 --> 00:00:59.313
+To show something, pick a screen under Put on a screen.
 
-00:01:15.367 --> 00:01:21.959
-Pick one to see what it’s showing, take a snapshot, set a schedule for when it’s on, or turn it off from here at any time.
+9
+00:01:00.300 --> 00:01:02.732
+Or, on a screen, click Change what it shows.
+
+10
+00:01:04.133 --> 00:01:13.499
+Tick your own content and the live Worklynq views, put them in order, and choose how often the TV switches. A new order still brings Order tracking to the front.
+
+11
+00:01:13.933 --> 00:01:25.645
+To connect a TV, open its web browser, Silk on a Fire TV, at your Worklynq address followed by slash T V. Then click Connect a TV here, and type the code it shows.
+
+12
+00:01:26.733 --> 00:01:32.621
+And there it is, on the TV. Pages you upload run on their own, with no access to Worklynq.
 
