@@ -67,6 +67,9 @@
 .ifacts{display:flex; gap:10px; align-items:flex-start; margin:0 0 22px; padding:12px 14px; border-radius:10px; background:#fff; border:1px solid var(--line); font-size:13.5px; line-height:1.5; color:var(--ink-soft);}
 .ifacts svg{width:18px; height:18px; flex-shrink:0; color:var(--teal); margin-top:1px;}
 .ifacts strong{color:var(--ink);}
+/* Square's "Built with Square" badge, unchanged, with clear space around it (Square brand guidelines). */
+.ibuilt{margin:0 0 22px; padding:6px 0;}
+.ibuilt img{display:block; height:40px; width:auto;}
 .irow-links{display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px;}
 .iwatch{display:inline-flex; align-items:center; gap:10px; padding:8px 16px 8px 8px; border-radius:100px; background:var(--teal-deep); color:var(--paper); text-decoration:none; font-size:14px; font-weight:500; border:0; cursor:pointer; font-family:inherit; transition:background .15s ease;}
 .iwatch:hover{background:var(--teal);}
@@ -176,11 +179,12 @@
   .irow-name{order:0; margin-bottom:10px;}
   .irow-copy > .irow-pitch{order:1; text-align:center; margin-bottom:18px; font-size:21px;}
   .irow-media{order:2; margin-bottom:20px;}
-  .irow-copy > p:not(.irow-pitch):not(.ifacts){order:3; font-size:15px;}
+  .irow-copy > p:not(.irow-pitch):not(.ifacts):not(.ibuilt){order:3; font-size:15px;}
   .itrio{order:4;}
   .ibenefits{order:5;}
   .imore{order:6; justify-self:center;}
   .ifacts{order:7;}
+  .ibuilt{order:7; justify-self:start;}
   .irow-links{order:8; flex-direction:column; gap:4px;}
   .isetup, .itrio a, .itrust-foot a, .isoon-head a{display:inline-block; padding:10px 6px;}
   .irow-thumbs{display:none;}

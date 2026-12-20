@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/docs/docs.css?v=20261126i">
+<link rel="stylesheet" href="/docs/docs.css?v=20261219a">
 <script src="/assets/analytics.js"></script>
 </head>
 <body>
@@ -49,8 +49,8 @@
     <article class="doc">
       <p class="eyebrow">Integrations</p>
       <h1>Square</h1>
-      <p class="intro">Connect your Square point of sale so Worklynq can show sales, orders, and refunds for each of your stores on your dashboards and reports, put each store’s Square orders on its Order Tracking board and TVs, and clock staff in and out when their shifts start and end. Apart from those timecards, Worklynq only <strong>reads</strong> from Square — it never takes payments or changes anything else in your Square account.</p>
-      <p class="tip">Waiting on Square: Square reviews apps that connect to other businesses&rsquo; accounts, and Worklynq is in that review now. Until it&rsquo;s approved, email <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we&rsquo;ll tell you when your company can connect. See <a href="/docs/integrations/#approvals">where each approval stands</a>.</p>
+      <p class="intro">Connect your Square point of sale so Worklynq can show sales, orders, and refunds for each of your stores on your dashboards and reports, put each store’s Square orders on its Order Tracking board and TVs, clock staff in and out when their shifts start and end, and send card sales from the <a href="/docs/order-tracking/#register">Register</a> to your Square Terminal. Everything else is <strong>read-only</strong>: Worklynq never issues refunds or changes your items, prices, or team in Square.</p>
+      <p class="tip">Available now for every company. Square doesn&rsquo;t need to approve anything first: you approve Worklynq yourself when you sign in to Square.</p>
       <p><strong>Prefer to watch?</strong> This short video shows how to set up Square and where it shows up. More are on <a href="/docs/videos/#integrations">Video tutorials</a>.</p>
       <figure class="video"><video controls preload="metadata" playsinline poster="/assets/videos/int-01-square.webp" width="1920" height="1080"><source src="/assets/videos/int-01-square.mp4" type="video/mp4"><track kind="captions" src="/assets/videos/int-01-square.vtt" srclang="en" label="English"></video><figcaption>Square (2 min)</figcaption></figure>
       <section class="sec" id="what"><h2>What it does</h2>
@@ -60,6 +60,7 @@
           <li>Adds a <strong>Square sales</strong> widget to <a href="/docs/dashboards/">dashboards</a> and scheduled reports: sales, orders, average order, refunds, and items sold — by store, item, payment type, day, or hour.</li>
           <li>Shows each store’s open Square orders on its <a href="/docs/order-tracking/#square">Order Tracking board</a> and <a href="/docs/tv-screens/">TV screens</a>.</li>
           <li>Clocks people in and out on Square when they start and end a <a href="/docs/shifts/">shift</a> in Worklynq.</li>
+          <li>Lets the <a href="/docs/order-tracking/#register">Register</a> use your Square items as buttons and send card sales to your Square Terminal.</li>
         </ul>
       </section>
       <section class="sec" id="reads"><h2>What Worklynq uses</h2>
@@ -69,10 +70,11 @@
             <tr><td>Your business profile and locations</td><td>To link Square locations to your stores</td></tr>
             <tr><td>Orders, payments, and refunds</td><td>Sales, orders, and refunds on your dashboards</td></tr>
             <tr><td>Items, inventory, and customers</td><td>Items sold today; more to come</td></tr>
-            <tr><td>Team members and timecards</td><td>Matching staff by email, and clocking them in and out from their shifts — the only thing Worklynq writes to Square</td></tr>
+            <tr><td>Team members and timecards</td><td>Matching staff by email, and clocking them in and out from their shifts</td></tr>
+            <tr><td>Orders, payments, and devices (Register only)</td><td>Creating a card order, sending it to your paired Square Terminal, and pairing that Terminal</td></tr>
           </tbody>
         </table></div>
-        <p>Everything except timecards is <strong>read-only</strong>. Worklynq can’t take payments, issue refunds, change prices or items, or edit orders in Square. It only creates and closes a timecard for the person starting or ending their own shift, at the current time.</p>
+        <p>Worklynq writes to Square in two places only. It creates and closes a timecard for the person starting or ending their own shift, at the current time. And when someone rings up a card sale on the Register, it creates that order in Square and sends the total to your Square Terminal, where Square takes the card; if the sale is cancelled, it cancels the unpaid order. It never issues refunds, changes prices or items, or edits other orders.</p>
       </section>
       <section class="sec" id="before"><h2>Before you start</h2>
         <ul>
@@ -84,8 +86,8 @@
       <section class="sec" id="connect"><h2>Connect Square</h2>
         <ol class="howto">
           <li>In Worklynq, open <strong>Admin console → Integrations</strong> and choose <strong>Square</strong> under <em>Sales &amp; finance</em>.</li>
-          <li>Review what Worklynq will read, then click <strong>Continue to Square</strong>.</li>
-          <li>Sign in to Square and approve access.</li>
+          <li>Review what Worklynq will read and do, then click <strong>Continue to Square</strong>.</li>
+          <li>Sign in to Square. Check that it shows your business and says <strong>Worklynq wants access</strong>, then click <strong>Allow</strong>.</li>
           <li>You’re taken back to Worklynq. Square shows as <strong>Connected</strong> with your Square account and its locations.</li>
         </ol>
       </section>
@@ -136,12 +138,14 @@
           <dt>“No locations found in this Square account”</dt><dd>You signed in to a Square account without locations. Disconnect, then connect again with the account that owns your stores.</dd>
           <dt>A store’s dashboard shows no Square sales</dt><dd>Link that store to its Square location under <a href="#locations">Link your locations</a>.</dd>
           <dt>“Square isn’t set up on this Worklynq server yet”</dt><dd>Contact us at <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we’ll turn it on for your workspace.</dd>
-          <dt>Shifts say “Square needs to be reconnected”</dt><dd>Square was connected before clock-ins were added. A System Admin disconnects and connects Square again to allow them.</dd>
+          <dt>Shifts or the Register say “Square needs to be reconnected”</dt><dd>Square was connected before clock-ins or the Register were added. A System Admin disconnects and connects Square again to allow them.</dd>
+          <dt>Square asks you to sign in to a different business</dt><dd>On Square’s page, click <strong>Use a different business</strong>, or sign out of Square in that browser first, then connect again.</dd>
           <dt>Someone’s shift didn’t clock them in on Square</dt><dd>Check that the store is linked to its Square location and that their Square team member uses the same email as their Worklynq sign-in.</dd>
           <dt>A new location is missing</dt><dd>Click <strong>Refresh from Square</strong>.</dd>
         </dl>
       </section>
-      <p class="doc-foot">Last updated: October 25, 2026. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
+      <p class="built-with"><img src="/assets/logos/built-with-square.png" alt="Built with Square" width="140" height="40" loading="lazy"></p>
+      <p class="doc-foot">Last updated: December 19, 2026. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
     </article>
   </div>
 </main>
