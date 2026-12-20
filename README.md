@@ -44,8 +44,6 @@ Get logos from each company's official brand or press kit and follow its usage g
 | Google (Search, Analytics, Business Profile) | `google.svg` |
 | Custom apps (optional icon) | `custom-apps.svg` |
 | Cursor | `cursor.svg` |
-| Jira | `jira.svg` |
-| Confluence | `confluence.svg` |
 | GitLab | `gitlab.svg` |
 | Gmail | `gmail.svg` |
 | Outlook | `outlook.svg` |
