@@ -200,3 +200,44 @@
   .icat{padding:52px 0 8px;}
   .icat-head h2{font-size:26px;}
 }
+
+/* Platform approvals (2026-12-19) */
+.ibadge--review{background:#EAF0F7; color:#2D4A6B;}
+.ibadge--review::before{background:#5B7FA8;}
+.irow-name{flex-wrap:wrap;}
+.iapproval{display:flex; gap:10px; align-items:flex-start; margin:0 0 12px; padding:12px 14px; border-radius:10px; background:#F4F7FB; border:1px solid #D7E1EC; font-size:13.5px; line-height:1.5; color:var(--ink-soft);}
+.iapproval svg{width:18px; height:18px; flex-shrink:0; color:#5B7FA8; margin-top:1px;}
+.iapproval strong{color:var(--ink);}
+.iapproval a{white-space:nowrap;}
+.iapprovals{padding:72px 0; border-top:1px solid var(--line);}
+.iapprovals h2{font-size:clamp(24px, 2.8vw, 32px); margin-bottom:10px;}
+.iapprovals > .wrap > p{max-width:760px; font-size:15.5px; line-height:1.6; color:var(--ink-soft); margin:0 0 24px;}
+.itable-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:#fff;}
+.itable{width:100%; border-collapse:collapse; font-size:14px; line-height:1.5;}
+.itable th, .itable td{text-align:left; vertical-align:top; padding:12px 14px; border-bottom:1px solid var(--line);}
+.itable thead th{font-size:12.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--ink-soft); background:#FAFAF7;}
+.itable tbody tr:last-child th, .itable tbody tr:last-child td{border-bottom:0;}
+.itable tbody th{font-weight:600; color:var(--ink); min-width:150px;}
+.istatus{display:inline-block; font-weight:600; font-size:12.5px; padding:2px 9px; border-radius:100px; white-space:normal;}
+.istatus--ok{background:var(--sage); color:var(--teal-deep);}
+.istatus--wait{background:#EAF0F7; color:#2D4A6B;}
+.iapprovals .iapprovals-foot{margin:14px 0 0; font-size:13.5px;}
+@media (max-width:980px){ .iapproval{order:7; text-align:left;} .iapproval span{text-align:left;} }
+@media (max-width:700px){
+  .itable-wrap{border:0; background:none; overflow:visible;}
+  .itable thead{display:none;}
+  .itable, .itable tbody, .itable tr, .itable th, .itable td{display:block; width:100%;}
+  .itable tr{background:#fff; border:1px solid var(--line); border-radius:12px; margin:0 0 12px; padding:6px 0;}
+  .itable th, .itable td{border:0; padding:6px 16px;}
+  .itable tbody th{font-size:16px;}
+  .itable td::before{content:attr(data-label); display:block; font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--ink-soft); margin-bottom:2px;}
+}
+
+/* Official partner logos (QuickBooks, 2026-12-19): shown only once an integration is approved
+   and ready to connect. Intuit's rules: white or approved light background, clear space of half
+   the symbol's height, symbol never under 16px, no recolouring or containing shapes. */
+.irow-name--brand{display:inline-flex; align-items:center; gap:18px; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px;}
+.irow-name--brand h3{margin:0; line-height:0;}
+.irow-name--brand .brand-logo{display:block; width:125px; height:32px;}
+.ijump a.ijump-brand{padding-left:13px; gap:13px;}
+.ijump .brand-symbol{display:block; width:26px; height:26px; flex-shrink:0;}
