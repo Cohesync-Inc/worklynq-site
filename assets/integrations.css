@@ -264,3 +264,11 @@
 .ijump .brand-wordmark--stripe{height:20px;}
 .isoon .int-card--approval{border-color:#C9D7E6; background:#F4F7FB;}
 .isoon .int-card--approval .int-icon{color:#2D4A6B;}
+/* Phones: the jump list wraps instead of scrolling sideways, and logo chips keep their size (2026-12-19) */
+.ijump li{flex-shrink:0;}
+.ijump .brand-wordmark, .ijump .brand-symbol{max-width:none; flex-shrink:0;}
+@media (max-width:720px){
+  .ijump ul{flex-wrap:wrap; justify-content:center; overflow-x:visible; margin:0; padding:0; gap:8px;}
+  .ijump::after{display:none;}
+  .ijump a{font-size:13.5px;}
+}
