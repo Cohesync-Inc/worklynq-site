@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=20261210">
-<link rel="stylesheet" href="/assets/integrations.css?v=20261219c">
+<link rel="stylesheet" href="/assets/integrations.css?v=20261219d">
 <link rel="stylesheet" href="/assets/showcase.css?v=20261210">
 <script src="/assets/analytics.js"></script>
 </head>
@@ -81,6 +81,7 @@
         <p class="ijump-title">Available now</p>
         <ul>
           <li><a href="#quickbooks" class="ijump-brand"><img class="brand-symbol" src="/assets/logos/quickbooks-symbol.webp" alt="" width="26" height="26">QuickBooks</a></li>
+          <li><a href="#stripe" class="ijump-brand ijump-brand--wordmark"><img class="brand-wordmark brand-wordmark--stripe" src="/assets/logos/stripe-wordmark.svg" alt="Stripe" width="48" height="20"></a></li>
           <li><a href="#housecallpro" class="ijump-brand"><img class="brand-symbol" src="/assets/logos/housecallpro-icon.webp" alt="" width="26" height="26">Housecall Pro</a></li>
           <li><a href="#mailchimp" class="ijump-brand ijump-brand--wordmark"><img class="brand-wordmark" src="/assets/logos/mailchimp-logo.webp" alt="Mailchimp" width="75" height="20"></a></li>
           <li><a href="#coding-agents" class="ijump-brand"><img class="brand-symbol brand-symbol--github" src="/assets/logos/github-mark.svg" alt="" width="24" height="24">GitHub</a></li>
@@ -175,6 +176,25 @@
           </ul>
           <p class="ifacts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span><strong>Read-only.</strong> Worklynq can’t create invoices, record payments or change anything in QuickBooks. Works with QuickBooks Online.</span></p>
           <div class="irow-links"><a class="iwatch" href="/docs/videos/#int-02-quickbooks" data-video="int-02-quickbooks" data-title="QuickBooks"><span class="iwatch-play" aria-hidden="true"></span>Watch: QuickBooks <span class="iwatch-time">2:24</span></a><a class="iwatch" href="/docs/videos/#int-14-quickbooks-dashboards" data-video="int-14-quickbooks-dashboards" data-title="QuickBooks dashboards"><span class="iwatch-play" aria-hidden="true"></span>Watch: QuickBooks dashboards <span class="iwatch-time">1:25</span></a><a class="isetup" href="/docs/integrations/quickbooks/">Set up QuickBooks &rarr;</a></div>
+        </div>
+      </article>
+      <article class="irow" id="stripe" aria-labelledby="stripe-name">
+        <div class="irow-media">
+          <figure class="shot"><div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>harborandpine.worklynq.net</span></div><button type="button" class="shot-zoom" data-full="/assets/screens/stripe-connected.webp" aria-label="Enlarge: Stripe customers, subscriptions and payments, kept up to date"><img src="/assets/screens/stripe-connected.webp" alt="The Stripe window once connected: the Harbor &amp; Pine account, 412 customers, 38 subscriptions and 1964 payments brought in, last checked 4 minutes ago, with Sync now and Use a new key" loading="lazy" width="1120" height="528"></button><figcaption>Stripe customers, subscriptions and payments, kept up to date</figcaption></figure>
+          <div class="irow-thumbs"><figure class="shot"><button type="button" class="shot-zoom" data-full="/assets/screens/stripe-connect.webp" aria-label="Enlarge: Connect with a read-only key"><img src="/assets/screens/stripe-connect.webp" alt="Connecting Stripe: what comes into Customers, how to make a read-only restricted key in Stripe, and a box to paste it" loading="lazy" width="1120" height="748"></button><figcaption>Connect with a read-only key</figcaption></figure></div>
+        </div>
+        <div class="irow-copy">
+          <div class="irow-name irow-name--brand"><h3 id="stripe-name"><img class="brand-logo brand-logo--stripe" src="/assets/logos/stripe-wordmark.svg" alt="Stripe" width="67" height="28"></h3><span class="ibadge">Available now</span></div>
+          <p class="irow-pitch">Your paying customers, without typing them in.</p>
+          <p>Connect your Stripe account once, and every Stripe customer shows up in Customers with their subscriptions and payments, kept up to date every few minutes.</p>
+          <ul class="ibenefits">
+            <li><strong>Customers from Stripe.</strong> Name, email, phone and address. Someone you already have with the same email is linked, not added twice, and keeps the name you gave them.</li>
+            <li><strong>Subscriptions with the real numbers.</strong> Plan, price per month or year, status, trial and renewal date, with notes for failed payments, discounts and plans that are ending.</li>
+            <li><strong>Every payment.</strong> What each payment was for, with refunds marked, so a customer&rsquo;s history is all in one place.</li>
+            <li><strong>No double entry.</strong> A subscription you typed in by hand is taken over the first time Stripe sends it.</li>
+          </ul>
+          <p class="ifacts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span><strong>Read-only.</strong> Worklynq uses a restricted key that can only read, and never charges, refunds or changes anything in Stripe. Delete the key in Stripe to cut it off at any time.</span></p>
+          <div class="irow-links"><a class="isetup" href="/docs/integrations/stripe/">Set up Stripe &rarr;</a></div>
         </div>
       </article>
       <article class="irow" id="housecallpro" aria-labelledby="housecallpro-name">
@@ -422,7 +442,7 @@
         <tbody>
           <tr><th scope="row">QuickBooks Online</th><td data-label="Whose approval">Intuit</td><td data-label="Status"><span class="istatus istatus--ok">Approved</span></td><td data-label="What it means for you">Connect now. Worklynq isn&rsquo;t listed in the QuickBooks App Store yet, so connect from Worklynq.</td></tr>
           <tr><th scope="row">GitHub</th><td data-label="Whose approval">GitHub</td><td data-label="Status"><span class="istatus istatus--ok">Live</span></td><td data-label="What it means for you">Connect now.</td></tr>
-          <tr><th scope="row">Housecall Pro, Mailchimp, Claude, Cursor</th><td data-label="Whose approval">None: you connect with your own key or account</td><td data-label="Status"><span class="istatus istatus--ok">Nothing to wait for</span></td><td data-label="What it means for you">Connect now.</td></tr>
+          <tr><th scope="row">Stripe, Housecall Pro, Mailchimp, Claude, Cursor</th><td data-label="Whose approval">None: you connect with your own key or account</td><td data-label="Status"><span class="istatus istatus--ok">Nothing to wait for</span></td><td data-label="What it means for you">Connect now.</td></tr>
           <tr><th scope="row">Square</th><td data-label="Whose approval">Square: app review</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Email <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we&rsquo;ll tell you when your company can connect.</td></tr>
           <tr><th scope="row">Facebook + Instagram</th><td data-label="Whose approval">Meta: Business Verification and App Review</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Only Worklynq&rsquo;s own team can connect until Meta approves. Plan, approve and copy posts in the meantime.</td></tr>
           <tr><th scope="row">LinkedIn</th><td data-label="Whose approval">LinkedIn: Community Management API, Standard access</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">LinkedIn has granted development access. Customer Company Pages can be connected once LinkedIn grants Standard access.</td></tr>

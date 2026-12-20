@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<title>Stripe — Worklynq Docs</title>
+<meta name="description" content="Connect Stripe to Worklynq with a read-only restricted key and bring your Stripe customers, subscriptions and payments into Customers, kept up to date.">
+<link rel="canonical" href="https://worklynq.com/docs/integrations/stripe/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Worklynq">
+<meta property="og:title" content="Stripe — Worklynq Docs">
+<meta property="og:description" content="Connect Stripe to Worklynq with a read-only restricted key and bring your Stripe customers, subscriptions and payments into Customers, kept up to date.">
+<meta property="og:url" content="https://worklynq.com/docs/integrations/stripe/">
+<meta property="og:image" content="https://worklynq.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Worklynq: one intelligent platform to run your business">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/docs/docs.css?v=20261126i">
+<script src="/assets/analytics.js"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/"><img src="/assets/worklynq-logo.png" alt="Worklynq" width="237" height="68"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#plans">Plans</a>
+      <a href="/docs/" aria-current="page">Docs</a>
+      <a href="/integrations/">Integrations</a>
+      <a class="nav-cta" href="https://login.worklynq.net/signup">Try Worklynq</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap docs-layout">
+    <aside class="docs-side"><details class="side-details" id="docs-nav"><summary>Docs menu</summary><nav aria-label="Documentation"><p class="side-title">Get started</p><ul class="side-pages"><li><a href="/docs/">Overview</a></li><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/videos/">Video tutorials</a></li><li><a href="/docs/signing-in/">Signing in</a></li><li><a href="/docs/roles/">Roles &amp; permissions</a></li><li><a href="/docs/people/">People &amp; org chart</a></li><li><a href="/docs/appearance/">Appearance</a></li><li><a href="/docs/plans-and-billing/">Plans &amp; billing</a></li><li><a href="/docs/ai-credits/">AI credits</a></li><li><a href="/docs/whats-new/">What’s new</a></li></ul><p class="side-title">Features</p><ul class="side-pages"><li><a href="/docs/home/">Home</a></li><li><a href="/docs/tickets/">Tickets</a></li><li><a href="/docs/projects/">Projects</a></li><li><a href="/docs/product-releases/">Product Releases</a></li><li><a href="/docs/dashboards/">Dashboards</a></li><li><a href="/docs/reports/">Reports</a></li><li><a href="/docs/approvals/">Approvals</a></li><li><a href="/docs/order-tracking/">Order Tracking</a></li><li><a href="/docs/inventory/">Inventory</a></li><li><a href="/docs/food-safety/">Food safety</a></li><li><a href="/docs/training/">Training</a></li><li><a href="/docs/daily-brief/">Daily brief</a></li><li><a href="/docs/marketing/">Marketing &amp; Social</a></li><li><a href="/docs/agents/">Agents</a></li><li><a href="/docs/connect-your-ai/">Connect your AI</a></li><li><a href="/docs/assist/">Assist</a></li><li><a href="/docs/voice/">Voice</a></li><li><a href="/docs/chat/">Chat</a></li><li><a href="/docs/shifts/">Shifts</a></li><li><a href="/docs/tv-screens/">TV screens</a></li></ul><p class="side-title">Reference</p><ul class="side-pages"><li><a href="/docs/modules/">Modules</a></li><li><a href="/docs/integrations/">Integrations</a></li><li class="sub"><a href="/docs/integrations/github/">GitHub</a></li><li class="sub"><a href="/docs/integrations/claude/">Claude</a></li><li class="sub"><a href="/docs/integrations/cursor/">Cursor</a></li><li class="sub"><a href="/docs/integrations/square/">Square</a></li><li class="sub"><a href="/docs/integrations/quickbooks/">QuickBooks</a></li><li class="sub"><a href="/docs/integrations/calendars/">Google &amp; Microsoft Calendar</a></li><li class="sub"><a href="/docs/integrations/stripe/" aria-current="page">Stripe</a><ul class="side-sections"><li><a href="#what">What it does</a></li><li><a href="#before">Before you start</a></li><li><a href="#connect">Connect Stripe</a></li><li><a href="#sync">Keeping it up to date</a></li><li><a href="#matching">Customers you already had</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul></li><li class="sub"><a href="/docs/integrations/housecall-pro/">Housecall Pro</a></li><li class="sub"><a href="/docs/integrations/outlook/">Outlook</a></li><li class="sub"><a href="/docs/integrations/custom-apps/">Custom apps</a></li></ul><p class="side-title">Industry guides</p><ul class="side-pages"><li><a href="/docs/guides/restaurants/">Restaurants &amp; cafés</a></li><li><a href="/docs/guides/construction/">Construction &amp; trades</a></li><li><a href="/docs/guides/software/">Software teams</a></li><li><a href="/docs/guides/it-services/">IT services &amp; agencies</a></li></ul><p class="side-title">Help</p><ul class="side-pages"><li><a href="/docs/faq/">FAQ</a></li><li><a href="/docs/security/">Security &amp; data</a></li></ul></nav></details></aside><script>(function(){var d=document.getElementById("docs-nav");if(d&&window.matchMedia("(min-width: 981px)").matches)d.open=true;})();</script>
+    <article class="doc">
+      <p class="eyebrow">Integrations</p>
+      <h1>Stripe</h1>
+      <p class="intro">If you take payments with <strong>Stripe</strong>, connect it once and your Stripe customers show up in <a href="/docs/modules/#customers">Customers</a> with their subscriptions and payments, kept up to date every few minutes. No more typing in a customer who already paid.</p>
+      <section class="sec" id="what"><h2>What it does</h2>
+        <ul>
+          <li>Each <strong>Stripe customer</strong> becomes a customer in Worklynq, tagged <strong>stripe</strong>: name, email, phone, address and when they became a customer.</li>
+          <li>Each <strong>subscription</strong> becomes a subscription on that customer: the products, price per month or year, status, and when it started and renews. Trials, failed payments, discounts and plans ending at the end of the period get a note.</li>
+          <li>Each <strong>successful payment</strong> becomes a purchase, named after what the invoice paid for. Refunds are marked, and partial refunds noted.</li>
+          <li>In a customer&rsquo;s panel, anything from Stripe has a <strong>Stripe</strong> badge that opens it in your Stripe dashboard.</li>
+          <li><strong>Read-only.</strong> Worklynq never charges, refunds or changes anything in Stripe.</li>
+        </ul>
+      </section>
+      <section class="sec" id="before"><h2>Before you start</h2>
+        <ul>
+          <li>You need to be able to create API keys in your Stripe account, and be a <strong>System Admin</strong> in Worklynq.</li>
+          <li>Stripe counts as one of your plan&rsquo;s integrations. See <a href="/docs/integrations/#plan-limit">How many you can connect</a>.</li>
+        </ul>
+      </section>
+      <section class="sec" id="connect"><h2>Connect Stripe</h2>
+        <ol class="howto">
+          <li>In Stripe, open <strong>Developers → API keys</strong> and click <strong>Create restricted key</strong>. Name it &ldquo;Worklynq&rdquo;.</li>
+          <li>Set <strong>Read</strong> on Customers, Subscriptions, Charges, Invoices, Products, Prices and Events. Leave everything else at None. Create the key and copy it: it starts with <code>rk_live_</code>.</li>
+          <li>In Worklynq, open <strong>Admin console → Integrations</strong>. Stripe is under <strong>Sales &amp; finance</strong>. Click <strong>Configure</strong>, paste the key and click <strong>Connect Stripe</strong>. Worklynq checks each permission with Stripe before saving the key, and tells you if one is missing.</li>
+        </ol>
+        <figure class="shot shot--medium"><img src="/assets/screens/stripe-connect.webp" alt="The Stripe window: what comes into Customers, the steps to make a read-only restricted key in Stripe, a box to paste the key, and Connect Stripe" loading="lazy" width="1120" height="748"><figcaption>Paste a Stripe restricted key</figcaption></figure>
+        <p>Your secret key (<code>sk_live_</code>) isn&rsquo;t accepted: it can move money, and Worklynq never needs that. The restricted key is stored encrypted. To cut Worklynq off at any time, delete the key in Stripe, or click <strong>Disconnect</strong> in Worklynq.</p>
+      </section>
+      <section class="sec" id="sync"><h2>Keeping it up to date</h2>
+        <figure class="shot shot--medium"><img src="/assets/screens/stripe-connected.webp" alt="The Stripe window once connected: 412 customers, 38 subscriptions and 1964 payments brought in, last checked 4 minutes ago, with Sync now, Use a new key and Disconnect" loading="lazy" width="1120" height="528"><figcaption>What&rsquo;s come in, and when Stripe was last checked</figcaption></figure>
+        <ul>
+          <li>Right after you connect, Worklynq brings in everything already in Stripe. A large account finishes in the background over a few minutes.</li>
+          <li>After that, new customers, subscription changes and payments come in every few minutes. Click <strong>Sync now</strong> to check straight away.</li>
+          <li>Nothing is deleted in Worklynq. A customer deleted in Stripe is marked inactive.</li>
+        </ul>
+      </section>
+      <section class="sec" id="matching"><h2>Customers you already had</h2>
+        <ul>
+          <li>A Stripe customer is linked to a customer you already have <strong>with the same email</strong>, instead of being added twice. Your customer keeps the name and anything your team typed; Stripe only fills in what&rsquo;s empty.</li>
+          <li>The first time Stripe sends a subscription, a subscription you <strong>typed in by hand</strong> on that customer is taken over rather than duplicated.</li>
+        </ul>
+      </section>
+      <section class="sec" id="troubleshooting"><h2>Troubleshooting</h2>
+        <dl class="ts">
+          <dt>The key is refused</dt><dd>Check that it&rsquo;s a restricted key (<code>rk_live_</code>) with Read on all seven: Customers, Subscriptions, Charges, Invoices, Products, Prices and Events. The message names any that are missing.</dd>
+          <dt>Stripe says it needs a new key</dt><dd>The key was deleted, rolled, or lost a permission in Stripe. Make a new restricted key and click <strong>Use a new key</strong>.</dd>
+          <dt>A customer shows up twice</dt><dd>That happens when the emails differ, or when more than one customer already had that email. Email <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we&rsquo;ll help.</dd>
+        </dl>
+      </section>
+      <p class="doc-foot">Last updated: December 19, 2026. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-mark">
+        <img src="/assets/cohesync-logo.png" alt="Cohesync" width="190" height="48">
+        Where Humans and AI Thrive Together
+      </div>
+      <div class="footer-links">
+        <a href="https://cohesync.com" target="_blank" rel="noopener">cohesync.com</a>
+        <a href="/#features">Features</a>
+        <a href="/docs/">Docs</a>
+        <a href="https://login.worklynq.net/signup">Try Worklynq</a>
+        <a href="/#demo">Request a demo</a>
+        <a href="/terms/">Terms of Use</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/dpa/">Data Processing Agreement</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
