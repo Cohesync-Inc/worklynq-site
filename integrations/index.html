@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=20261210">
-<link rel="stylesheet" href="/assets/integrations.css?v=20261219">
+<link rel="stylesheet" href="/assets/integrations.css?v=20261219b">
 <link rel="stylesheet" href="/assets/showcase.css?v=20261210">
 <script src="/assets/analytics.js"></script>
 </head>
@@ -78,23 +78,26 @@
         </figure>
       </div>
       <nav class="ijump" aria-label="Jump to an integration">
-        <p class="ijump-title">Available now, and waiting on platform approval</p>
+        <p class="ijump-title">Available now</p>
         <ul>
-          <li><a href="#square"><span class="int-logo" data-logo="square" aria-hidden="true">S</span>Square</a></li>
           <li><a href="#quickbooks" class="ijump-brand"><img class="brand-symbol" src="/assets/logos/quickbooks-symbol.webp" alt="" width="26" height="26">QuickBooks</a></li>
           <li><a href="#housecallpro"><span class="int-logo" data-logo="housecallpro" aria-hidden="true">H</span>Housecall Pro</a></li>
-          <li><a href="#google"><span class="int-logo" data-logo="google" aria-hidden="true">G</span>Google</a></li>
+          <li><a href="#mailchimp" class="ijump-brand ijump-brand--wordmark"><img class="brand-wordmark" src="/assets/logos/mailchimp-logo.webp" alt="Mailchimp" width="75" height="20"></a></li>
+          <li><a href="#coding-agents" class="ijump-brand"><img class="brand-symbol brand-symbol--github" src="/assets/logos/github-mark.svg" alt="" width="24" height="24">GitHub</a></li>
+          <li><a href="#coding-agents"><span class="int-logo" data-logo="claude" aria-hidden="true">C</span>Claude</a></li>
+          <li><a href="#coding-agents" class="ijump-brand"><img class="brand-symbol brand-symbol--cursor" src="/assets/logos/cursor-cube.svg" alt="" width="22" height="25">Cursor</a></li>
+          <li><a href="#your-ai"><span class="int-logo" data-logo="chatgpt" aria-hidden="true">AI</span>Claude &amp; ChatGPT</a></li>
+          <li><a href="#custom-apps"><span class="int-logo" data-logo="custom-apps" aria-hidden="true">+</span>Your own apps</a></li>
+        </ul>
+        <p class="ijump-title ijump-title--next">Waiting on platform approval</p>
+        <ul>
+          <li><a href="#square"><span class="int-logo" data-logo="square" aria-hidden="true">S</span>Square</a></li>
           <li><a href="#meta"><span class="int-logo" data-logo="facebook" aria-hidden="true">f</span>Facebook + Instagram</a></li>
           <li><a href="#linkedin"><span class="int-logo" data-logo="linkedin" aria-hidden="true">in</span>LinkedIn</a></li>
-          <li><a href="#mailchimp"><span class="int-logo" data-logo="mailchimp" aria-hidden="true">M</span>Mailchimp</a></li>
+          <li><a href="#google"><span class="int-logo" data-logo="google" aria-hidden="true">G</span>Google</a></li>
           <li><a href="#email"><span class="int-logo" data-logo="gmail" aria-hidden="true">G</span>Gmail</a></li>
           <li><a href="#email"><span class="int-logo" data-logo="outlook" aria-hidden="true">O</span>Outlook</a></li>
           <li><a href="#calendars"><span class="int-logo" data-logo="google-calendar" aria-hidden="true">GC</span>Calendars</a></li>
-          <li><a href="#coding-agents"><span class="int-logo" data-logo="github" aria-hidden="true">G</span>GitHub</a></li>
-          <li><a href="#coding-agents"><span class="int-logo" data-logo="claude" aria-hidden="true">C</span>Claude</a></li>
-          <li><a href="#coding-agents"><span class="int-logo" data-logo="cursor" aria-hidden="true">C</span>Cursor</a></li>
-          <li><a href="#your-ai"><span class="int-logo" data-logo="chatgpt" aria-hidden="true">AI</span>Claude &amp; ChatGPT</a></li>
-          <li><a href="#custom-apps"><span class="int-logo" data-logo="custom-apps" aria-hidden="true">+</span>Your own apps</a></li>
         </ul>
       </nav>
     </div>
@@ -271,7 +274,7 @@
           <div class="irow-thumbs"><figure class="shot"><button type="button" class="shot-zoom" data-full="/assets/screens/customer-panel.webp" aria-label="Enlarge: Every customer’s purchases, and whether they agreed to promo emails"><img src="/assets/screens/customer-panel.webp" alt="A customer record with purchases, orders and agreement to promo emails" loading="lazy" width="1600" height="1250"></button><figcaption>Every customer’s purchases, and whether they agreed to promo emails</figcaption></figure></div>
         </div>
         <div class="irow-copy">
-          <div class="irow-name"><span class="int-logo" data-logo="mailchimp" aria-hidden="true">M</span><h3 id="mailchimp-name">Mailchimp</h3><span class="ibadge">Available now</span></div>
+          <div class="irow-name irow-name--brand"><h3 id="mailchimp-name"><img class="brand-logo brand-logo--mailchimp" src="/assets/logos/mailchimp-logo.webp" alt="Mailchimp" width="120" height="32"></h3><span class="ibadge">Available now</span></div>
           <p class="irow-pitch">Promo emails to the customers who’ll actually care.</p>
           <p>With the Engagement module, write a promo email, pick who gets it from what and when they bought, and send it through your own Mailchimp account.</p>
           <ul class="ibenefits">
@@ -340,7 +343,7 @@
           <div class="irow-thumbs"><figure class="shot"><button type="button" class="shot-zoom" data-full="/assets/screens/github-code-health.webp" aria-label="Enlarge: Code health: who writes the code, and what to fix"><img src="/assets/screens/github-code-health.webp" alt="A code health dashboard from GitHub" loading="lazy" width="1600" height="1905"></button><figcaption>Code health: who writes the code, and what to fix</figcaption></figure><figure class="shot"><button type="button" class="shot-zoom" data-full="/assets/screens/dev-github-connection.webp" aria-label="Enlarge: The GitHub App, on the repositories you choose"><img src="/assets/screens/dev-github-connection.webp" alt="The GitHub connection: one organization, 20 repositories, and the permissions granted" loading="lazy" width="1600" height="1250"></button><figcaption>The GitHub App, on the repositories you choose</figcaption></figure></div>
         </div>
         <div class="irow-copy">
-          <div class="irow-name"><span class="int-logo" data-logo="github" aria-hidden="true">G</span><h3 id="coding-agents-name">GitHub, Claude &amp; Cursor</h3><span class="ibadge">Available now</span></div>
+          <div class="irow-name irow-name--brand"><h3 id="coding-agents-name" class="brand-multi"><img class="brand-logo brand-logo--github" src="/assets/logos/github-lockup.svg" alt="GitHub" width="123" height="28"><span class="brand-sep" aria-hidden="true">,</span><span class="brand-text">Claude</span><span class="brand-sep">&amp;</span><img class="brand-logo brand-logo--cursor" src="/assets/logos/cursor-lockup.svg" alt="Cursor" width="109" height="26"></h3><span class="ibadge">Available now</span></div>
           <p class="irow-pitch">Hand the ticket to an AI agent. Get a pull request back.</p>
           <p>Connect GitHub, then Claude, Cursor or both. Agents pick up bugs, stories and small features from your tickets, work in the right repository, and your team reviews what comes back.</p>
           <div class="itrio">
@@ -413,19 +416,19 @@
   <section class="iapprovals" id="approvals" aria-labelledby="approvals-title">
     <div class="wrap">
       <h2 id="approvals-title">Where each platform approval stands</h2>
-      <p>Square, Meta (Facebook and Instagram), LinkedIn, Google and Microsoft each review apps like Worklynq before letting them reach other businesses&rsquo; accounts. They check who we are, what we ask for and why, and how we protect the data. Worklynq is going through those reviews now. The features are built and work on our own accounts; your company can connect each one as soon as its platform approves it. We update this table as each review moves. When an integration is approved and ready to connect, it shows that company&rsquo;s official logo on this page.</p>
+      <p>Square, Meta (Facebook and Instagram), LinkedIn, Google and Microsoft each review apps like Worklynq before letting them reach other businesses&rsquo; accounts. They check who we are, what we ask for and why, and how we protect the data. Worklynq is going through those reviews now. The features are built and work on our own accounts; your company can connect each one as soon as its platform approves it. We update this table as each review moves. When an integration is approved and ready to connect, it shows that company&rsquo;s official logo on this page. Integrations you connect with your own account and need no platform approval show theirs too, where the company publishes its logo for this use.</p>
       <div class="itable-wrap"><table class="itable">
         <thead><tr><th scope="col">Integration</th><th scope="col">Whose approval</th><th scope="col">Status</th><th scope="col">What it means for you</th></tr></thead>
         <tbody>
+          <tr><th scope="row">QuickBooks Online</th><td data-label="Whose approval">Intuit</td><td data-label="Status"><span class="istatus istatus--ok">Approved</span></td><td data-label="What it means for you">Connect now. Worklynq isn&rsquo;t listed in the QuickBooks App Store yet, so connect from Worklynq.</td></tr>
+          <tr><th scope="row">GitHub</th><td data-label="Whose approval">GitHub</td><td data-label="Status"><span class="istatus istatus--ok">Live</span></td><td data-label="What it means for you">Connect now.</td></tr>
+          <tr><th scope="row">Housecall Pro, Mailchimp, Claude, Cursor</th><td data-label="Whose approval">None: you connect with your own key or account</td><td data-label="Status"><span class="istatus istatus--ok">Nothing to wait for</span></td><td data-label="What it means for you">Connect now.</td></tr>
+          <tr><th scope="row">Square</th><td data-label="Whose approval">Square: app review</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Email <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we&rsquo;ll tell you when your company can connect.</td></tr>
           <tr><th scope="row">Facebook + Instagram</th><td data-label="Whose approval">Meta: Business Verification and App Review</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Only Worklynq&rsquo;s own team can connect until Meta approves. Plan, approve and copy posts in the meantime.</td></tr>
           <tr><th scope="row">LinkedIn</th><td data-label="Whose approval">LinkedIn: Community Management API, Standard access</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">LinkedIn has granted development access. Customer Company Pages can be connected once LinkedIn grants Standard access.</td></tr>
           <tr><th scope="row">Google: Search Console, Analytics, Business Profile</th><td data-label="Whose approval">Google: app verification, and Business Profile API access</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Google may show an &ldquo;unverified app&rdquo; screen. Business Profile waits on Google&rsquo;s API approval.</td></tr>
           <tr><th scope="row">Gmail and Google Calendar</th><td data-label="Whose approval">Google: app verification (and a security assessment for Gmail)</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Google shows an &ldquo;unverified app&rdquo; screen when you connect, and only a limited number of companies can connect until it&rsquo;s verified.</td></tr>
           <tr><th scope="row">Outlook and Microsoft Calendar</th><td data-label="Whose approval">Microsoft: publisher verification</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Email <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we&rsquo;ll tell you when your company can connect.</td></tr>
-          <tr><th scope="row">Square</th><td data-label="Whose approval">Square: app review</td><td data-label="Status"><span class="istatus istatus--wait">In progress</span></td><td data-label="What it means for you">Email <a href="mailto:support@cohesync.com">support@cohesync.com</a> and we&rsquo;ll tell you when your company can connect.</td></tr>
-          <tr><th scope="row">QuickBooks Online</th><td data-label="Whose approval">Intuit</td><td data-label="Status"><span class="istatus istatus--ok">Approved</span></td><td data-label="What it means for you">Connect now. Worklynq isn&rsquo;t listed in the QuickBooks App Store yet, so connect from Worklynq.</td></tr>
-          <tr><th scope="row">GitHub</th><td data-label="Whose approval">GitHub</td><td data-label="Status"><span class="istatus istatus--ok">Live</span></td><td data-label="What it means for you">Connect now.</td></tr>
-          <tr><th scope="row">Housecall Pro, Mailchimp, Claude, Cursor</th><td data-label="Whose approval">None: you connect with your own key or account</td><td data-label="Status"><span class="istatus istatus--ok">Nothing to wait for</span></td><td data-label="What it means for you">Connect now.</td></tr>
         </tbody>
       </table></div>
       <p class="iapprovals-foot">Status as of December 19, 2026. Worklynq is made by Cohesync Inc. Reviews are decided by each platform, so we can&rsquo;t promise dates. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
