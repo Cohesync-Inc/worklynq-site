@@ -64,7 +64,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261219">
+<link rel="stylesheet" href="/assets/site.css?v=20261225">
 <script src="/assets/analytics.js"></script>
 </head>
 <body>
@@ -157,89 +157,80 @@
         </div>
       </div>
 
-      <div class="wq-ind">
-        <p class="wq-ind-title">See it for your kind of business</p>
+      <div class="wq-ind" id="tour">
+        <p class="what-kicker">See it for your kind of business</p>
+        <h2 class="wq-ind-title">Pick yours and watch it in action.</h2>
         <div class="wq-tabs" role="tablist" aria-label="Kind of business"><button class="wq-tab" type="button" role="tab" id="wq-tab-rest" aria-controls="wq-panel-rest" aria-selected="true"><span class="wq-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l1.5-5h13L20 10"/><path d="M4 10h16v10H4z"/><path d="M10 20v-5h4v5"/></svg></span><span>Restaurants<span class="wq-tab-more"> &amp; cafés</span></span></button><button class="wq-tab" type="button" role="tab" id="wq-tab-build" aria-controls="wq-panel-build" aria-selected="false" tabindex="-1"><span class="wq-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></span><span>Construction<span class="wq-tab-more"> &amp; trades</span></span></button><button class="wq-tab" type="button" role="tab" id="wq-tab-serv" aria-controls="wq-panel-serv" aria-selected="false" tabindex="-1"><span class="wq-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/><path d="M3 13h18"/></svg></span><span>Services<span class="wq-tab-more"> &amp; agencies</span></span></button></div>
         <div class="wq-panel" id="wq-panel-rest" role="tabpanel" aria-labelledby="wq-tab-rest">
           <div class="wq-panel-text">
             <h3>Restaurants &amp; cafés</h3>
             <p class="wq-panel-sub">Every store’s day in one place, from the opening checklist to the closing count.</p>
-            <ul class="wq-chips" aria-label="What restaurants use"><li>Daily checklists</li><li>Repairs</li><li>Supplier orders</li><li>Inventory</li><li>Shifts</li><li>Order Tracking</li><li>Kitchen TV</li><li>Chat</li><li>Dashboards</li><li>Square</li></ul>
-            <div class="wq-guides"><a class="wq-guide" href="/docs/guides/restaurants/">Read the restaurant guide <span aria-hidden="true">→</span></a></div>
-          </div>
-          <div class="wq-feed">
+            <div class="wq-feed">
             <div class="wq-feed-top"><span class="wq-live" aria-hidden="true"></span>Downtown café · today</div>
             <ol class="wq-feed-list"><li class="wq-item"><p class="wq-ask">“Did anyone call about the walk-in cooler?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Maintenance</span> DC-14 is with Tom. The technician comes at 2 PM.</p></li><li class="wq-item"><p class="wq-ask">“Are we running low on oat milk?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Inventory</span> 6 cartons left at Downtown. It’s on Thursday’s order list.</p></li><li class="wq-item"><p class="wq-ask">“Who’s opening tomorrow?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Shifts</span> Priya at 6:30 AM, then Sam at 7. Everyone sees their next shift.</p></li><li class="wq-item"><p class="wq-ask">“Orders are running late and the kitchen doesn’t know.”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Order Tracking</span> Square orders on one board. Late ones turn red on the kitchen TV.</p></li><li class="wq-item"><p class="wq-ask">“Did Riverside close properly last night?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Checklists</span> Closing checklist done at 10:42 PM, fridge temperatures logged.</p></li><li class="wq-item"><p class="wq-ask">“Can someone turn this chat into a ticket?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Chat</span> Pick the messages, then Make ticket. The conversation comes with it.</p></li></ol>
+          </div>
+          </div>
+          <div class="wq-panel-watch">
+            <button type="button" class="wq-watch" data-film="industry-01-cafe" data-title="A day at a café">
+              <span class="wq-watch-pic"><img src="/assets/videos/industry-01-cafe-thumb.webp" alt="" loading="lazy" width="800" height="450"><span class="wq-watch-play" aria-hidden="true"></span><span class="tour-time">2:16</span></span>
+              <span class="wq-watch-title"><span class="wq-sr">Watch: </span>A day at a café</span>
+            </button>
+            <ul class="wq-chips" aria-label="What restaurants use"><li>Daily checklists</li><li>Repairs</li><li>Supplier orders</li><li>Inventory</li><li>Shifts</li><li>Order Tracking</li><li>Kitchen TV</li><li>Chat</li><li>Dashboards</li><li>Square</li></ul>
+            <div class="wq-guides"><a class="wq-guide" href="/docs/guides/restaurants/">Read the restaurant guide <span aria-hidden="true">→</span></a></div>
           </div>
         </div>
         <div class="wq-panel" id="wq-panel-build" role="tabpanel" aria-labelledby="wq-tab-build" data-hidden>
           <div class="wq-panel-text">
             <h3>Construction &amp; trades</h3>
             <p class="wq-panel-sub">Every job’s RFIs, change orders, punch items and inspections, tracked to done.</p>
-            <ul class="wq-chips" aria-label="What construction use"><li>Projects</li><li>RFIs &amp; submittals</li><li>Change orders</li><li>Punch lists</li><li>Inspections</li><li>Daily logs</li><li>Time logging</li><li>Approvals</li><li>Chat</li><li>Dashboards</li></ul>
-            <div class="wq-guides"><a class="wq-guide" href="/docs/guides/construction/">Read the construction guide <span aria-hidden="true">→</span></a></div>
-          </div>
-          <div class="wq-feed">
+            <div class="wq-feed">
             <div class="wq-feed-top"><span class="wq-live" aria-hidden="true"></span>Maple Street remodel</div>
             <ol class="wq-feed-list"><li class="wq-item"><p class="wq-ask">“Which RFIs are still waiting on an answer?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">RFIs</span> 3 on Maple Street. MPL-21, the window header size, is 2 days overdue with the architect.</p></li><li class="wq-item"><p class="wq-ask">“Did the client sign off on the pantry wall?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Change orders</span> Yes. MPL-34, $2,450, approved by Dana Ruiz on Monday.</p></li><li class="wq-item"><p class="wq-ask">“Log a punch item: the cabinet door in unit 2 won’t close.”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Punch lists</span> Created MPL-41 under Final walkthrough and assigned it to Luis.</p></li><li class="wq-item"><p class="wq-ask">“Did the framing inspection pass?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Inspections</span> Passed Tuesday at 10:40 AM. The inspector’s notes and 6 photos are on MPL-18.</p></li><li class="wq-item"><p class="wq-ask">“How’s the Maple Street job doing?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Projects</span> 68% done, 2 tickets overdue. Drywall is next, due Friday.</p></li><li class="wq-item"><p class="wq-ask">“Who agreed to move the concrete pour?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Chat</span> Sam, in #maple-street on Oct 22: Thursday at 7 AM. It’s on MPL-29 now.</p></li></ol>
+          </div>
+          </div>
+          <div class="wq-panel-watch">
+            <button type="button" class="wq-watch" data-film="mod-projects" data-title="Plan a project and follow it to done">
+              <span class="wq-watch-pic"><img src="/assets/videos/mod-projects-thumb.webp" alt="" loading="lazy" width="800" height="450"><span class="wq-watch-play" aria-hidden="true"></span><span class="tour-time">1:13</span></span>
+              <span class="wq-watch-title"><span class="wq-sr">Watch: </span>Plan a project and follow it to done</span>
+            </button>
+            <ul class="wq-chips" aria-label="What construction use"><li>Projects</li><li>RFIs &amp; submittals</li><li>Change orders</li><li>Punch lists</li><li>Inspections</li><li>Daily logs</li><li>Time logging</li><li>Approvals</li><li>Chat</li><li>Dashboards</li></ul>
+            <div class="wq-guides"><a class="wq-guide" href="/docs/guides/construction/">Read the construction guide <span aria-hidden="true">→</span></a></div>
           </div>
         </div>
         <div class="wq-panel" id="wq-panel-serv" role="tabpanel" aria-labelledby="wq-tab-serv" data-hidden>
           <div class="wq-panel-text">
             <h3>Services &amp; agencies</h3>
             <p class="wq-panel-sub">Every client project with goals, a plan, and a dashboard that shows how it’s going.</p>
-            <ul class="wq-chips" aria-label="What services use"><li>Projects</li><li>AI-drafted plans</li><li>Project dashboards</li><li>Time logging</li><li>Approvals</li><li>Chat</li><li>Templates</li><li>Knowledge Library</li><li class="wq-chip-brand"><img src="/assets/logos/quickbooks-symbol.webp" alt="" width="16" height="16">QuickBooks</li></ul>
-            <div class="wq-guides"><a class="wq-guide" href="/docs/projects/">See how Projects work <span aria-hidden="true">→</span></a><a class="wq-guide" href="/docs/guides/it-services/">Read the IT services guide <span aria-hidden="true">→</span></a></div>
-          </div>
-          <div class="wq-feed">
+            <div class="wq-feed">
             <div class="wq-feed-top"><span class="wq-live" aria-hidden="true"></span>Acme website relaunch</div>
             <ol class="wq-feed-list"><li class="wq-item"><p class="wq-ask">“Where are we on the Acme relaunch?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Projects</span> 64% done. Design is signed off, 2 tickets are overdue, and Content is due Friday.</p></li><li class="wq-item"><p class="wq-ask">“Plan a 6-week onboarding project for Northwind.”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Assist</span> Drafted 5 milestones and 14 deliverables, from kickoff Nov 16 to go-live Dec 24. Start it?</p></li><li class="wq-item"><p class="wq-ask">“Who’s overloaded this week?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Dashboards</span> Jess has 11 open tickets, 4 due this week. Omar has 3, so he could take the blog posts.</p></li><li class="wq-item"><p class="wq-ask">“How many hours have we put into Acme so far?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Time logging</span> 86.5 hours across 41 tickets, 12 of them this week.</p></li><li class="wq-item"><p class="wq-ask">“Did Acme approve the homepage design?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Approvals</span> Yes. Kim Patel approved it on Nov 3, with one note about the hero image.</p></li><li class="wq-item"><p class="wq-ask">“How do we onboard a new client again?”</p><p class="wq-ans"><span class="wq-check" aria-hidden="true"></span><span class="wq-tag">Knowledge Library</span> Your Client onboarding playbook has 7 steps. First: send the kickoff questionnaire.</p></li></ol>
+          </div>
+          </div>
+          <div class="wq-panel-watch">
+            <button type="button" class="wq-watch" data-film="industry-02-it-services" data-title="A day at an IT services company">
+              <span class="wq-watch-pic"><img src="/assets/videos/industry-02-it-services-thumb.webp" alt="" loading="lazy" width="800" height="450"><span class="wq-watch-play" aria-hidden="true"></span><span class="tour-time">2:22</span></span>
+              <span class="wq-watch-title"><span class="wq-sr">Watch: </span>A day at an IT services company</span>
+            </button>
+            <ul class="wq-chips" aria-label="What services use"><li>Projects</li><li>AI-drafted plans</li><li>Project dashboards</li><li>Time logging</li><li>Approvals</li><li>Chat</li><li>Templates</li><li>Knowledge Library</li><li class="wq-chip-brand"><img src="/assets/logos/quickbooks-symbol.webp" alt="" width="16" height="16">QuickBooks</li></ul>
+            <div class="wq-guides"><a class="wq-guide" href="/docs/projects/">See how Projects work <span aria-hidden="true">→</span></a><a class="wq-guide" href="/docs/guides/it-services/">Read the IT services guide <span aria-hidden="true">→</span></a></div>
           </div>
         </div>
       </div>
 
       <div class="wq-foot">
         <p><strong>Keep the tools you have.</strong> Worklynq connects to Square, QuickBooks <a href="/integrations/">and more</a>. Anything else, just ask Assist.</p>
-        <nav class="wq-guide-row" aria-label="Industry guides"><span>Industry guides</span><a href="/docs/guides/restaurants/">Restaurants &amp; cafés</a><a href="/docs/guides/construction/">Construction &amp; trades</a><a href="/docs/guides/it-services/">IT services &amp; agencies</a><a href="/docs/guides/software/">Software teams</a></nav>
+        <p class="wq-more"><a href="/docs/guides/software/">Software team? Read your guide</a><a href="/docs/videos/">All video tutorials</a></p>
       </div>
     </div>
   </section>
 
-  <section class="tour" id="tour" aria-labelledby="tour-title">
-    <div class="wrap">
-      <div class="tour-head">
-        <p class="tour-kicker">Watch it in action</p>
-        <h2 id="tour-title">Follow one café through a day on Worklynq.</h2>
-        <p>Two cafés, an owner, two shift leads and a small crew. From the morning brief to closing, see how the work gets done, in about two minutes.</p>
-      </div>
-      <figure class="tour-player">
-        <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>harborandpine.worklynq.net</span></div>
-        <div class="tour-frame">
-          <video id="tour-video" controls preload="none" playsinline poster="assets/videos/industry-01-cafe.webp" width="1920" height="1080">
-            <source src="assets/videos/industry-01-cafe.mp4" type="video/mp4">
-            <track kind="captions" src="assets/videos/industry-01-cafe.vtt" srclang="en" label="English">
-          </video>
-          <button type="button" class="tour-play" aria-label="Play: A day at a café, 2 minutes"><span class="tour-play-btn" aria-hidden="true"></span></button>
-        </div>
-      </figure>
-      <dialog class="tour-film" id="tour-film" aria-label="A day at a café">
+  <dialog class="tour-film" id="tour-film" data-film="industry-01-cafe" aria-label="A day at a café">
         <button type="button" class="tour-film-close" aria-label="Close video">&times;</button>
-        <video controls preload="none" playsinline poster="assets/videos/industry-01-cafe.webp" width="1920" height="1080">
-          <source src="assets/videos/industry-01-cafe.mp4" type="video/mp4">
-          <track kind="captions" src="assets/videos/industry-01-cafe.vtt" srclang="en" label="English">
+        <video controls preload="none" playsinline poster="/assets/videos/industry-01-cafe.webp" width="1920" height="1080">
+          <source src="/assets/videos/industry-01-cafe.mp4" type="video/mp4">
+          <track kind="captions" src="/assets/videos/industry-01-cafe.vtt" srclang="en" label="English">
         </video>
       </dialog>
-      <div class="tour-more">
-        <p class="tour-more-title">Short tutorials to get you going</p>
-        <ul class="tour-cards">
-          <li><a href="/docs/videos/#first-look"><span class="tour-thumb"><img src="assets/videos/01-first-look-thumb.webp" alt="" loading="lazy" width="800" height="450"><span class="tour-time">2:10</span></span><span class="tour-card-title">Your first look at Worklynq</span></a></li>
-          <li><a href="/docs/videos/#tickets"><span class="tour-thumb"><img src="assets/videos/02-tickets-thumb.webp" alt="" loading="lazy" width="800" height="450"><span class="tour-time">1:56</span></span><span class="tour-card-title">Working with tickets</span></a></li>
-          <li><a href="/docs/videos/#03-assist"><span class="tour-thumb"><img src="assets/videos/03-assist-thumb.webp" alt="" loading="lazy" width="800" height="450"><span class="tour-time">1:39</span></span><span class="tour-card-title">Getting more out of Assist</span></a></li>
-        </ul>
-        <a class="tour-all" href="/docs/videos/">All video tutorials &rarr;</a>
-      </div>
-    </div>
-  </section>
 
   <section class="beta" id="beta" aria-labelledby="beta-title">
     <div class="wrap">
@@ -262,161 +253,55 @@
     </div>
   </section>
 
-  <section class="who" id="who">
+  <section class="built" id="features" aria-labelledby="built-title">
     <div class="wrap">
-      <div class="who-grid">
-        <div class="who-copy">
-          <p class="who-kicker">Who we build for</p>
-          <h2>Built for the businesses that need it most</h2>
-          <p class="who-lead">Most business software is built for big companies with IT teams and big budgets. The businesses people rely on every day get left with spreadsheets, sticky notes, and a dozen apps that don't talk to each other.</p>
-          <p>The local shop owner, the family restaurant, the contractor running jobs from a truck — they deal with the same scattered information, with fewer people to absorb it. Worklynq is being built for them first.</p>
-          <ul class="who-types" aria-label="Businesses Worklynq is built for">
-            <li>Local shops</li>
-            <li>Restaurants &amp; cafés</li>
-            <li>Contractors &amp; trades</li>
-            <li>Salons &amp; studios</li>
-            <li>Franchise locations</li>
-          </ul>
-        </div>
-        <div class="who-media">
-          <!-- Photo: Unsplash (free license), photo-1556741533-6e6a62bd8b49 -->
-          <img class="who-photo" src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?auto=format&fit=crop&w=1000&h=625&q=72" alt="A shop owner serving a customer at a bright counter, with a laptop beside the register" loading="lazy" width="1000" height="625">
-        </div>
+      <div class="explore-head">
+        <p class="explore-kicker">Who we build for</p>
+        <h2 id="built-title">One product for the businesses that need it most</h2>
+        <p>Local shops, restaurants, contractors, salons and franchises: the businesses left with spreadsheets, sticky notes and a dozen apps that don't talk to each other.</p>
       </div>
-      <div class="who-points">
-        <article class="who-point">
-          <div class="who-point-head"><span class="who-point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Simple on a busy day</h3></div>
-          <p>Designed for owners and staff between customers, not for an implementation team. Clock in by saying “start my shift”, and keep today’s orders on the TV.</p>
-        </article>
-        <article class="who-point">
-          <div class="who-point-head"><span class="who-point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l1.5-5h13L20 10"/><path d="M4 10h16v10H4z"/><path d="M10 20v-5h4v5"/></svg></span><h3>Everything that runs the business</h3></div>
-          <p>Staff, schedules, customers, orders, vendors, and cash in one place — not just tickets and code.</p>
-        </article>
-        <article class="who-point">
-          <div class="who-point-head"><span class="who-point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg></span><h3>AI that handles the busywork</h3></div>
-          <p>Ask Assist on any page — by typing or talking — and it finds the information, keeps track, and follows up. You stay in charge of the decisions.</p>
-        </article>
-      </div>
+      <ul class="explore-grid">
+        <li><a class="explore-card explore-card--peek" href="/modules/#operations"><span class="explore-peek built-photo"><img src="https://images.unsplash.com/photo-1556742393-d75f468bfcb0?auto=format&fit=crop&w=900&h=520&q=70" alt="" loading="lazy" width="900" height="520"></span><span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l1.5-5h13L20 10"/><path d="M4 10h16v10H4z"/><path d="M10 20v-5h4v5"/></svg></span><h3>Business operations</h3><p>Stores, shifts, checklists, repairs and orders.</p><span class="explore-go">Explore <span class="explore-arrow" aria-hidden="true">&rarr;</span></span></a></li>
+        <li><a class="explore-card explore-card--peek" href="/modules/#projects"><span class="explore-peek built-photo"><img src="https://images.unsplash.com/photo-1586936893354-362ad6ae47ba?auto=format&fit=crop&w=900&h=520&q=70" alt="" loading="lazy" width="900" height="520"></span><span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h5M8 16h8"/></svg></span><h3>Project management</h3><p>Goals, milestones, tasks and time, per job or client.</p><span class="explore-go">Explore <span class="explore-arrow" aria-hidden="true">&rarr;</span></span></a></li>
+        <li><a class="explore-card explore-card--peek" href="/modules/#customer-experience"><span class="explore-peek built-photo"><img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=900&h=520&q=70" alt="" loading="lazy" width="900" height="520"></span><span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><path d="M15.5 5.2a3 3 0 010 5.6M17.5 14.6c1.6.6 2.7 2.2 3 4.4"/></svg></span><h3>Customer experience management</h3><p>Every customer, conversation and follow-up.</p><span class="explore-go">Explore <span class="explore-arrow" aria-hidden="true">&rarr;</span></span></a></li>
+        <li><a class="explore-card explore-card--peek" href="/docs/product-releases/"><span class="explore-peek built-photo"><img src="https://images.unsplash.com/photo-1532622785990-d2c36a76f5a6?auto=format&fit=crop&w=900&h=520&q=70" alt="" loading="lazy" width="900" height="520"></span><span class="explore-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><h3>Product management</h3><p>Roadmaps, releases and the reasons behind them.</p><span class="explore-go">Explore <span class="explore-arrow" aria-hidden="true">&rarr;</span></span></a></li>
+      </ul>
+      <p class="built-more"><a href="/how-it-works/#who">Why we build for small businesses &rarr;</a></p>
     </div>
   </section>
 
-  <section class="features" id="features">
-    <div class="wrap">
-      <div class="features-head">
-        <h2>One product for how your business actually works</h2>
-        <p>Business operations, project management, customer experience management, and product management are built into Worklynq — one workspace, sharing the same people, data, and context.</p>
-      </div>
-
-      <div class="frows">
-        <article class="frow">
-          <div class="frow-media">
-            <img class="frow-photo" src="https://images.unsplash.com/photo-1556742393-d75f468bfcb0?auto=format&fit=crop&w=900&h=520&q=70" alt="Barista using a tablet at the counter of a bright café" loading="lazy" width="900" height="520" />
-          </div>
-          <div class="frow-copy">
-            <div class="frow-title"><span class="frow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l1.5-5h13L20 10"/><path d="M4 10h16v10H4z"/><path d="M10 20v-5h4v5"/></svg></span><h3>Business operations</h3></div>
-            <p>Day-to-day operations sized for franchise restaurants, independent shops, and other brick-and-mortar businesses — without enterprise cost or complexity.</p>
-          </div>
-        </article>
-        <article class="frow">
-          <div class="frow-media">
-            <img class="frow-photo" src="https://images.unsplash.com/photo-1586936893354-362ad6ae47ba?auto=format&fit=crop&w=900&h=520&q=70" alt="Team mapping out a project plan with sticky notes on a table" loading="lazy" width="900" height="520" />
-          </div>
-          <div class="frow-copy">
-            <div class="frow-title"><span class="frow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h5M8 16h8"/></svg></span><h3>Project management</h3></div>
-            <p>Customers, engagements, projects, people, work, time, knowledge, and financials in one place — connected instead of scattered across separate tools.</p>
-          </div>
-        </article>
-        <article class="frow">
-          <div class="frow-media">
-            <img class="frow-photo" src="https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=900&h=520&q=70" alt="Staff member greeting a customer at a front desk" loading="lazy" width="900" height="520" />
-          </div>
-          <div class="frow-copy">
-            <div class="frow-title"><span class="frow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><path d="M15.5 5.2a3 3 0 010 5.6M17.5 14.6c1.6.6 2.7 2.2 3 4.4"/></svg></span><h3>Customer experience management</h3></div>
-            <p>Every customer, conversation, and follow-up in one place — from the regular at your counter to your biggest account — with AI that remembers the details for you.</p>
-          </div>
-        </article>
-        <article class="frow">
-          <div class="frow-media">
-            <img class="frow-photo" src="https://images.unsplash.com/photo-1532622785990-d2c36a76f5a6?auto=format&fit=crop&w=900&h=520&q=70" alt="Two people mapping a product flow on a whiteboard" loading="lazy" width="900" height="520" />
-          </div>
-          <div class="frow-copy">
-            <div class="frow-title"><span class="frow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><h3>Product management</h3></div>
-            <p>Connects knowledge to execution, so product teams keep the reasoning behind every ticket, roadmap, and decision.</p>
-          </div>
-        </article>
-      </div>
-
-      <div class="features-foot">
-        <span>One workspace</span>
-        <span>One set of people and permissions</span>
-        <span>One intelligence foundation</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="inside" id="inside">
+  <section class="inside" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
       <div class="inside-head">
         <p class="inside-kicker">A look inside</p>
-        <h2>Sign up in minutes. Start where the work is.</h2>
-        <p>Create your workspace, set it up for your industry, and every morning your team opens Home: what needs them, what's overdue, and how each project or location is doing.</p>
+        <h2 id="inside-title">Sign up in minutes. Then run the day.</h2>
       </div>
-      <div class="inside-main">
-        <figure class="shot">
-          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>acme.worklynq.net</span></div>
-          <img src="assets/screens/home.webp" alt="Worklynq Home: counts of open, overdue and due-this-week tickets, a Needs you list of RFIs, submittals and punch items with due dates, and each job site's open and overdue tickets" loading="lazy" width="1600" height="1000">
-          <figcaption><strong>Home</strong>Everyone starts here: their own open work, soonest due first, and the busiest projects or locations.</figcaption>
-        </figure>
-        <figure class="shot inside-phone">
-          <img src="assets/screens/phone-home.webp" alt="Worklynq Home on a phone" loading="lazy" width="780" height="1688">
-          <figcaption><strong>On your phone</strong>The same workspace in your pocket, on site or on the floor.</figcaption>
-        </figure>
+      <div class="look">
+        <div class="look-bar">
+          <div class="wq-tabs" role="tablist" aria-label="A look inside"><button class="wq-tab" type="button" role="tab" id="look-tab-day" aria-controls="look-day" aria-selected="true">Run the day</button><button class="wq-tab" type="button" role="tab" id="look-tab-start" aria-controls="look-start" aria-selected="false" tabindex="-1">Get started</button></div>
+          <span class="look-nav"><button type="button" class="look-prev" aria-label="Previous screens">‹</button><button type="button" class="look-next" aria-label="More screens">›</button></span>
+        </div>
+        <div class="look-panel" id="look-day" role="tabpanel" aria-labelledby="look-tab-day">
+          <ul class="look-row" tabindex="0" aria-label="Run the day, scroll sideways for more">
+            <li><a class="look-card" href="/docs/home/"><span class="look-pic"><img src="/assets/screens/home.webp" alt="Worklynq Home: counts of open, overdue and due-this-week tickets, a Needs you list of RFIs, submittals and punch items with due dates, and each job site's open and overdue tickets" loading="lazy" width="1600" height="1000"></span><span class="look-text"><strong>Home</strong>Everyone starts here: their own open work, soonest due first, and the busiest projects or locations.</span></a></li>
+            <li><a class="look-card" href="/docs/order-tracking/"><span class="look-pic"><img src="/assets/screens/order-tracking-board.webp" alt="Order Tracking for the Downtown café: orders from New to On the way, Square orders alongside, one running late, and who is on duty" loading="lazy" width="1600" height="1250"></span><span class="look-text"><strong>Every order, one board</strong>Your orders and your Square orders together, with late ones flagged.</span></a></li>
+            <li><a class="look-card" href="/modules/#operations"><span class="look-pic"><img src="/assets/screens/operations-day-locations.webp" alt="The Operations calendar with both cafés side by side and the day’s tasks by the hour" loading="lazy" width="1600" height="1350"></span><span class="look-text"><strong>Today at every store</strong>Checklists, repairs and deliveries by the hour, for each location.</span></a></li>
+            <li><a class="look-card" href="/docs/tv-screens/"><span class="look-pic"><img src="/assets/screens/tv-order-tracking.webp" alt="A TV showing open orders in New, In progress and Ready for pickup, with late orders in red" loading="lazy" width="1920" height="1080"></span><span class="look-text"><strong>On the counter TV</strong>Put orders, today’s tasks or who’s on duty on any TV in the store.</span></a></li>
+            <li><a class="look-card" href="/assist/"><span class="look-pic"><img src="/assets/screens/assist-panel.webp" alt="Worklynq Assist answering what is still waiting at the Downtown café" loading="lazy" width="1600" height="1000"></span><span class="look-text"><strong>Just ask Assist</strong>“What’s still waiting at Downtown?” It checks orders and tickets for you.</span></a></li>
+            <li><a class="look-card" href="/docs/dashboards/"><span class="look-pic"><img src="/assets/screens/dashboard.webp" alt="A dashboard with Square sales, overdue work, open tickets and loyalty members by tier" loading="lazy" width="1600" height="1250"></span><span class="look-text"><strong>Your numbers, together</strong>Sales, open work and your own apps’ data on one dashboard.</span></a></li>
+            <li><a class="look-card" href="/docs/tickets/"><span class="look-pic"><img src="/assets/screens/tickets-ask-ai.webp" alt="The tickets list filtered with an Ask AI search" loading="lazy" width="1600" height="1000"></span><span class="look-text"><strong>Find anything</strong>Type what you’re looking for in plain words and save it as a filter.</span></a></li>
+            <li><a class="look-card look-card--phone" href="/docs/home/"><span class="look-pic"><img src="/assets/screens/phone-home.webp" alt="Worklynq Home on a phone" loading="lazy" width="780" height="1688"></span><span class="look-text"><strong>On your phone</strong>The same workspace in your pocket, on site or on the floor.</span></a></li>
+          </ul>
+        </div>
+        <div class="look-panel" id="look-start" role="tabpanel" aria-labelledby="look-tab-start">
+          <ul class="look-row" tabindex="0" aria-label="Get started, scroll sideways for more">
+            <li><a class="look-card" href="/docs/getting-started/"><span class="look-pic"><img src="/assets/screens/signup-3-address.webp" alt="Choosing your own Worklynq address during sign-up" loading="lazy" width="1600" height="1000"></span><span class="look-text"><strong>Sign up</strong>Your own address, your company, your plan. Pay on Stripe's secure checkout.</span></a></li>
+            <li><a class="look-card" href="/docs/getting-started/"><span class="look-pic"><img src="/assets/screens/setup-4-ticket-types.webp" alt="First-time setup: construction ticket types like RFI, Submittal and Change Order, each with its stages" loading="lazy" width="1600" height="1000"></span><span class="look-text"><strong>Set up for your industry</strong>Modules, ticket types and stages made for how you work, ready to edit.</span></a></li>
+            <li><a class="look-card" href="/docs/getting-started/"><span class="look-pic"><img src="/assets/screens/setup-6-invite.webp" alt="Inviting the team as Members or Admins at the end of setup" loading="lazy" width="1600" height="1000"></span><span class="look-text"><strong>Bring your team in</strong>Invite people by email as Members or Admins when you're ready.</span></a></li>
+          </ul>
+        </div>
       </div>
-      <div class="inside-grid">
-        <figure class="shot">
-          <img src="assets/screens/signup-3-address.webp" alt="Choosing your own Worklynq address during sign-up" loading="lazy" width="1600" height="1000">
-          <figcaption><strong>Sign up</strong>Your own address, your company, your plan. Pay on Stripe's secure checkout.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/setup-4-ticket-types.webp" alt="First-time setup: construction ticket types like RFI, Submittal and Change Order, each with its stages" loading="lazy" width="1600" height="1000">
-          <figcaption><strong>Set up for your industry</strong>Modules, ticket types and stages made for how you work, ready to edit.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/setup-6-invite.webp" alt="Inviting the team as Members or Admins at the end of setup" loading="lazy" width="1600" height="1000">
-          <figcaption><strong>Bring your team in</strong>Invite people by email as Members or Admins when you're ready.</figcaption>
-        </figure>
-      </div>
-      <div class="inside-sub">
-        <h3>Then run the day</h3>
-        <p>Orders, schedules, the counter TV, and AI that knows your work — here’s a café group’s Tuesday morning.</p>
-      </div>
-      <div class="inside-grid">
-        <figure class="shot">
-          <img src="assets/screens/order-tracking-board.webp" alt="Order Tracking for the Downtown café: orders from New to On the way, Square orders alongside, one running late, and who is on duty" loading="lazy" width="1600" height="1250">
-          <figcaption><strong>Every order, one board</strong>Your orders and your Square orders together, with late ones flagged.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/operations-day-locations.webp" alt="The Operations calendar with both cafés side by side and the day’s tasks by the hour" loading="lazy" width="1600" height="1350">
-          <figcaption><strong>Today at every store</strong>Checklists, repairs and deliveries by the hour, for each location.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/tv-order-tracking.webp" alt="A TV showing open orders in New, In progress and Ready for pickup, with late orders in red" loading="lazy" width="1920" height="1080">
-          <figcaption><strong>On the counter TV</strong>Put orders, today’s tasks or who’s on duty on any TV in the store.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/assist-panel.webp" alt="Worklynq Assist answering what is still waiting at the Downtown café" loading="lazy" width="1600" height="1000">
-          <figcaption><strong>Just ask Assist</strong>“What’s still waiting at Downtown?” It checks orders and tickets for you.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/dashboard.webp" alt="A dashboard with Square sales, overdue work, open tickets and loyalty members by tier" loading="lazy" width="1600" height="1250">
-          <figcaption><strong>Your numbers, together</strong>Sales, open work and your own apps’ data on one dashboard.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screens/tickets-ask-ai.webp" alt="The tickets list filtered with an Ask AI search" loading="lazy" width="1600" height="1000">
-          <figcaption><strong>Find anything</strong>Type what you’re looking for in plain words and save it as a filter.</figcaption>
-        </figure>
-      </div>
-      <p class="inside-foot">Step-by-step with every screen: <a href="/docs/getting-started/">Getting started</a> · See more in the <a href="/docs/">docs</a></p>
+      <p class="inside-foot">Pick a screen to read more, or see every step in <a href="/docs/getting-started/">Getting started</a>.</p>
     </div>
   </section>
 
@@ -456,8 +341,8 @@
         </article>
       </div>
       <div class="plans-bands">
-        <div>
-        <p class="plans-bands-title">Lower prices for bigger teams, per person a month</p>
+        <details class="plans-fold" open>
+        <summary class="plans-bands-title">Lower prices for bigger teams, per person a month</summary>
         <table>
           <thead><tr><th scope="col">People</th><th scope="col">Pro</th><th scope="col">Max</th></tr></thead>
           <tbody>
@@ -468,7 +353,8 @@
             <tr><th scope="row">101 and up</th><td>$19</td><td>$19</td></tr>
           </tbody>
         </table>
-        </div>
+        </details>
+        <script>if (window.matchMedia('(max-width:760px)').matches) document.querySelector('.plans-fold').open = false;</script>
         <p class="plans-note">Yearly is ten times monthly, so two months are free. Heavy AI users can add credit packs on either plan. Prices are in US dollars and exclude tax. Have a trial code? Enter it at sign-up for a free trial. <a href="/docs/plans-and-billing/">Full plan details</a></p>
       </div>
     </div>
@@ -989,27 +875,12 @@
     requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('is-in'); }); });
   })();
 
-  // Tour: the big play button starts the video (captions stay off unless turned on).
-  (function () {
-    var frame = document.querySelector('.tour-frame');
-    if (!frame) return;
-    var video = frame.querySelector('video'), btn = frame.querySelector('.tour-play');
-    // Hide the browser's own play overlay until the video starts, so only one play button shows.
-    video.removeAttribute('controls');
-    function start() {
-      frame.classList.add('is-playing');
-      video.setAttribute('controls', '');
-      var p = video.play(); if (p && p.catch) p.catch(function () {});
-    }
-    btn.addEventListener('click', function () { start(); video.focus(); });
-    video.addEventListener('play', function () { frame.classList.add('is-playing'); video.setAttribute('controls', ''); });
-  })();
-
   // Hero "Watch a day on Worklynq". Phones: slide the play knob across to open a pop-up player
   // and start the café walk-through. Built on touch events so a sideways slide never fights the
   // page scroll, finishes at 60% of the way, and starts playback at the end of the slide itself
   // (which iPhones accept, with sound). A plain tap nudges the knob to show it slides.
-  // Laptops: a normal link to the tour. Keyboard / screen readers: Enter opens the player.
+  // Laptops: a normal link to the section where you pick your kind of business. Each business
+  // type's tutorial opens in the same player. Keyboard / screen readers: Enter opens the player.
   (function () {
     var btn = document.querySelector('.hero-watch');
     var dlg = document.getElementById('tour-film'), vid = dlg && dlg.querySelector('video');
@@ -1028,10 +899,24 @@
       label.textContent = on ? 'Slide to watch' : 'Watch a day on Worklynq';
       setKnob(0);
     }
-    function open() {
+    function open(film, title) {
+      film = film || 'industry-01-cafe';
+      if (dlg.getAttribute('data-film') !== film) {             // swap the video, poster and captions
+        dlg.setAttribute('data-film', film);
+        var base = '/assets/videos/' + film;
+        vid.poster = base + '.webp';
+        vid.querySelector('track').src = base + '.vtt';
+        vid.querySelector('source').src = base + '.mp4';
+        vid.load();
+      }
+      dlg.setAttribute('aria-label', title || 'A day at a café');
       if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
       var p = vid.play(); if (p && p.catch) p.catch(function () {});   // if refused, the player is open with its play button
     }
+    document.querySelectorAll('[data-film]').forEach(function (b) {
+      if (b === dlg) return;
+      b.addEventListener('click', function () { open(b.getAttribute('data-film'), b.getAttribute('data-title')); });
+    });
     function nudge() { btn.classList.remove('is-nudge'); void btn.offsetWidth; btn.classList.add('is-nudge'); }
     setSlider(phone.matches);
     if (phone.addEventListener) phone.addEventListener('change', function (e) { setSlider(e.matches); });
@@ -1084,78 +969,51 @@
     dlg.addEventListener('close', function () { vid.pause(); });
   })();
 
-  // Who we build for: content rises in, business types pop in, the photo fades in,
-  // the three points rise with their icons drawing in. Once, on scroll.
-  (function () {
-    var sec = document.getElementById('who');
-    if (!sec || !('IntersectionObserver' in window)) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var parts = sec.querySelectorAll('.who-copy > .who-kicker, .who-copy > h2, .who-copy > p');
-    [].forEach.call(parts, function (el, i) { el.style.setProperty('--d', (i * 0.12) + 's'); });
-    [].forEach.call(sec.querySelectorAll('.who-types li'), function (li, i) { li.style.setProperty('--i', i); });
-    [].forEach.call(sec.querySelectorAll('.who-point'), function (el, i) { el.style.setProperty('--d', (i * 0.15) + 's'); });
-    sec.classList.add('who-fx');
-    function watch(el, threshold) {
-      var io = new IntersectionObserver(function (es) {
-        if (!es[0].isIntersecting) return;
-        el.classList.add('is-in'); io.disconnect();
-      }, { threshold: threshold });
-      io.observe(el);
-    }
-    watch(sec.querySelector('.who-grid'), 0.25);
-    watch(sec.querySelector('.who-points'), 0.25);
-  })();
 </script>
 <script>
-  // "One product for how your business actually works" and "A look inside": gentle reveals as
-  // you scroll. Each piece plays once. Skipped for reduce-motion and without JavaScript.
+  // A look inside: two tabs, each a row of screens that scrolls sideways (swipe, or the arrows on
+  // laptops). Without JavaScript both rows are shown.
   (function () {
-    if (!('IntersectionObserver' in window)) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var secs = [document.getElementById('features'), document.getElementById('inside')].filter(Boolean);
-    if (!secs.length) return;
-    var watch = [];
-    function mark(list, step, base) {
-      [].forEach.call(list, function (el, i) {
-        el.classList.add('sx'); el.style.setProperty('--d', ((base || 0) + i * (step || 0)) + 's'); watch.push(el);
-      });
+    var look = document.querySelector('.look');
+    if (!look) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var tabs = [].slice.call(look.querySelectorAll('.wq-tab'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+    var prev = look.querySelector('.look-prev'), next = look.querySelector('.look-next'), cur = 0;
+    function row() { return panels[cur].querySelector('.look-row'); }
+    function update() {
+      var r = row();
+      prev.disabled = r.scrollLeft < 4; next.disabled = r.scrollLeft + r.clientWidth > r.scrollWidth - 4;
     }
-    var f = document.getElementById('features');
-    if (f) {
-      mark(f.querySelectorAll('.features-head > *'), 0.12);
-      [].forEach.call(f.querySelectorAll('.frow'), function (r) { watch.push(r); });
-      var foot = f.querySelector('.features-foot');
-      if (foot) { [].forEach.call(foot.children, function (s, i) { s.style.setProperty('--i', i); }); watch.push(foot); }
-    }
-    var ins = document.getElementById('inside');
-    if (ins) {
-      mark(ins.querySelectorAll('.inside-head > *'), 0.1);
-      mark(ins.querySelectorAll('.inside-main > .shot'), 0.18);
-      [].forEach.call(ins.querySelectorAll('.inside-grid'), function (g) {
-        var cols = window.matchMedia('(max-width:860px)').matches ? 1 : 3;
-        [].forEach.call(g.children, function (fig, i) {
-          fig.classList.add('sx'); fig.style.setProperty('--d', ((i % cols) * 0.12) + 's'); watch.push(fig);
-        });
+    function move(d) { var r = row(); r.scrollBy({ left: d * (r.firstElementChild.offsetWidth + 16), behavior: reduce ? 'auto' : 'smooth' }); }
+    function select(i, focus) {
+      cur = i;
+      tabs.forEach(function (t, j) {
+        t.setAttribute('aria-selected', j === i ? 'true' : 'false'); t.tabIndex = j === i ? 0 : -1;
+        panels[j].hidden = j !== i;
       });
-      mark(ins.querySelectorAll('.inside-sub > *'), 0.1);
-      mark(ins.querySelectorAll('.inside-foot'), 0);
+      if (focus) tabs[i].focus();
+      update();
     }
-    secs.forEach(function (s) { s.classList.add('sx-on'); });
-    void document.body.offsetHeight;
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('is-in'); io.unobserve(e.target);
+    look.classList.add('is-live');
+    prev.addEventListener('click', function () { move(-1); });
+    next.addEventListener('click', function () { move(1); });
+    panels.forEach(function (p) { p.querySelector('.look-row').addEventListener('scroll', update, { passive: true }); });
+    window.addEventListener('resize', update);
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(i, false); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); select(1 - i, true); }
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
-    watch.forEach(function (el) { io.observe(el); });
+    });
+    select(0, false);
   })();
 </script>
 <script>
   // Explore Worklynq tiles: pop in one after another when they scroll into view; on laptops a soft
   // spotlight follows the cursor across each tile. Skipped for reduce-motion and without JavaScript.
   (function () {
-    var grid = document.querySelector('.explore-grid');
+    document.querySelectorAll('.explore-grid').forEach(function (grid) {
     if (!grid || !('IntersectionObserver' in window)) return;
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var cards = grid.querySelectorAll('.explore-card');
@@ -1174,6 +1032,7 @@
         c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
         c.style.setProperty('--my', (e.clientY - r.top) + 'px');
       });
+    });
     });
   })();
 </script>
