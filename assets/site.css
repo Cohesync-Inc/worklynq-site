@@ -2113,10 +2113,9 @@ footer{
 /* ---------- Shorter home page (Dec 25, 2026) ----------
    One tab per business type with its tutorial, "Who we build for" as four tiles, and
    "A look inside" as two rows of screens that scroll sideways. */
-.what h2.wq-ind-title{margin:0 0 22px; text-align:left; font-size:clamp(26px, 3vw, 36px); font-weight:560; letter-spacing:normal; text-transform:none; color:var(--paper);}
-.wq-ind .wq-tabs{margin-left:0;}
-.wq-ind{scroll-margin-top:24px;}
-.wq-panel{align-items:start;}
+.what h2.wq-ind-title{margin:0 0 22px; text-align:center; font-size:clamp(26px, 3vw, 36px); font-weight:560; letter-spacing:normal; text-transform:none; color:var(--paper);}
+.wq-ind{scroll-margin-top:24px; text-align:center;}
+.wq-panel{align-items:start; text-align:left;}
 .what.wq-js .wq-panel .wq-feed-list{height:270px;}
 .wq-watch{display:block; width:100%; margin:0 0 18px; padding:0; border:0; background:none; font:inherit; color:inherit; text-align:left; cursor:pointer;}
 .wq-watch-pic{position:relative; display:block; border-radius:14px; overflow:hidden; border:1px solid var(--line); box-shadow:0 14px 30px -16px rgba(11,59,54,.45);}
@@ -2181,9 +2180,8 @@ summary.plans-bands-title{cursor:pointer;}
   .what-lead{font-size:15.5px; line-height:1.55;}
   .wq-orbit.is-live{height:340px;}
   .wq-recs-sec{margin:40px 0;}
-  .wq-ind{text-align:center;}
-  .what h2.wq-ind-title{text-align:center; font-size:26px; margin-bottom:16px;}
-  .wq-panel{text-align:left; gap:14px;}
+  .what h2.wq-ind-title{font-size:26px; margin-bottom:16px;}
+  .wq-panel{gap:14px;}
   .wq-panel-watch .wq-chips{display:none;}
   .wq-watch{margin-bottom:12px;}
   .wq-watch-play{width:54px; height:54px; margin:-27px 0 0 -27px;}
