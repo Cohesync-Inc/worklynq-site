@@ -86,6 +86,7 @@
           <li><a href="#mailchimp" class="ijump-brand ijump-brand--wordmark"><img class="brand-wordmark" src="/assets/logos/mailchimp-logo.webp" alt="Mailchimp" width="75" height="20"></a></li>
           <li><a href="#coding-agents" class="ijump-brand"><img class="brand-symbol brand-symbol--github" src="/assets/logos/github-mark.svg" alt="" width="24" height="24">GitHub</a></li>
           <li><a href="#coding-agents"><span class="int-logo" data-logo="claude" aria-hidden="true">C</span>Claude</a></li>
+          <li><a href="#coding-agents"><span class="int-logo" data-logo="chatgpt" aria-hidden="true">O</span>OpenAI Codex</a></li>
           <li><a href="#coding-agents" class="ijump-brand"><img class="brand-symbol brand-symbol--cursor" src="/assets/logos/cursor-cube.svg" alt="" width="22" height="25">Cursor</a></li>
           <li><a href="#your-ai"><span class="int-logo" data-logo="chatgpt" aria-hidden="true">AI</span>ChatGPT</a></li>
           <li><a href="#square"><span class="int-logo" data-logo="square" aria-hidden="true">S</span>Square</a></li>
@@ -179,7 +180,7 @@
       <article class="irow" id="stripe" aria-labelledby="stripe-name">
         <div class="irow-media">
           <figure class="shot"><div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>harborandpine.worklynq.net</span></div><button type="button" class="shot-zoom" data-full="/assets/screens/stripe-connected.webp" aria-label="Enlarge: Stripe customers, subscriptions and payments, kept up to date"><img src="/assets/screens/stripe-connected.webp" alt="The Stripe window once connected: the Harbor &amp; Pine account, 412 customers, 38 subscriptions and 1964 payments brought in, last checked 4 minutes ago, with Sync now and Use a new key" loading="lazy" width="1120" height="528"></button><figcaption>Stripe customers, subscriptions and payments, kept up to date</figcaption></figure>
-          <div class="irow-thumbs"><figure class="shot"><button type="button" class="shot-zoom" data-full="/assets/screens/stripe-connect.webp" aria-label="Enlarge: Connect with a read-only key"><img src="/assets/screens/stripe-connect.webp" alt="Connecting Stripe: what comes into Customers, how to make a read-only restricted key in Stripe, and a box to paste it" loading="lazy" width="1120" height="748"></button><figcaption>Connect with a read-only key</figcaption></figure></div>
+          <div class="irow-thumbs"><figure class="shot"><button type="button" class="shot-zoom" data-full="/assets/screens/stripe-connect.webp?v=20261225" aria-label="Enlarge: Connect with a read-only key"><img src="/assets/screens/stripe-connect.webp?v=20261225" alt="Connecting Stripe: what comes into Customers, how to make a read-only restricted key in Stripe, and a box to paste it" loading="lazy" width="1120" height="748"></button><figcaption>Connect with a read-only key</figcaption></figure></div>
         </div>
         <div class="irow-copy">
           <div class="irow-name irow-name--brand"><h3 id="stripe-name"><img class="brand-logo brand-logo--stripe" src="/assets/logos/stripe-wordmark.svg" alt="Stripe" width="67" height="28"></h3><span class="ibadge">Available now</span></div>
@@ -192,7 +193,7 @@
             <li><strong>No double entry.</strong> A subscription you typed in by hand is taken over the first time Stripe sends it.</li>
           </ul>
           <p class="ifacts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span><strong>Read-only.</strong> Worklynq uses a restricted key that can only read, and never charges, refunds or changes anything in Stripe. Delete the key in Stripe to cut it off at any time.</span></p>
-          <div class="irow-links"><a class="iwatch" href="/docs/videos/#int-16-stripe" data-video="int-16-stripe" data-title="Stripe"><span class="iwatch-play" aria-hidden="true"></span>Watch: Stripe <span class="iwatch-time">1:05</span></a><a class="isetup" href="/docs/integrations/stripe/">Set up Stripe &rarr;</a></div>
+          <div class="irow-links"><a class="iwatch" href="/docs/videos/#int-16-stripe" data-video="int-16-stripe" data-title="Stripe"><span class="iwatch-play" aria-hidden="true"></span>Watch: Stripe <span class="iwatch-time">1:11</span></a><a class="isetup" href="/docs/integrations/stripe/">Set up Stripe &rarr;</a></div>
         </div>
       </article>
       <article class="irow" id="housecallpro" aria-labelledby="housecallpro-name">
@@ -363,10 +364,11 @@
         <div class="irow-copy">
           <div class="irow-name irow-name--brand"><h3 id="coding-agents-name" class="brand-multi"><img class="brand-logo brand-logo--github" src="/assets/logos/github-lockup.svg" alt="GitHub" width="123" height="28"><span class="brand-sep" aria-hidden="true">,</span><span class="brand-text">Claude</span><span class="brand-sep">&amp;</span><img class="brand-logo brand-logo--cursor" src="/assets/logos/cursor-lockup.svg" alt="Cursor" width="109" height="26"></h3><span class="ibadge">Available now</span></div>
           <p class="irow-pitch">Hand the ticket to an AI agent. Get a pull request back.</p>
-          <p>Connect GitHub, then Claude, Cursor or both. Agents pick up bugs, stories and small features from your tickets, work in the right repository, and your team reviews what comes back.</p>
-          <div class="itrio">
+          <p>Connect GitHub, then Claude, OpenAI Codex, Cursor or any of them. Agents pick up bugs, stories and small features from your tickets, work in the right repository, and your team reviews what comes back.</p>
+          <div class="itrio" style="grid-template-columns:repeat(2,minmax(0,1fr))">
             <div><p class="itrio-name"><span class="int-logo" data-logo="github" aria-hidden="true">G</span>GitHub</p><p>Gives Worklynq the repositories you choose, and only those, and opens the pull request when an agent is done.</p><a href="/docs/integrations/github/">Set up GitHub &rarr;</a></div>
             <div><p class="itrio-name"><span class="int-logo" data-logo="claude" aria-hidden="true">C</span>Claude</p><p>Works on its own branch and reports its summary, changed files and usage right on the ticket.</p><a href="/docs/integrations/claude/">Set up Claude &rarr;</a></div>
+            <div><p class="itrio-name"><span class="int-logo" data-logo="chatgpt" aria-hidden="true">O</span>OpenAI Codex <span class="ibadge">Beta</span></p><p>Works on a copy of the repository in an OpenAI sandbox; Worklynq commits its changes and opens the pull request.</p><a href="/docs/integrations/codex/">Set up OpenAI Codex &rarr;</a></div>
             <div><p class="itrio-name"><span class="int-logo" data-logo="cursor" aria-hidden="true">C</span>Cursor</p><p>Starts a Cursor cloud agent from a workflow stage. The pull request link lands on the ticket.</p><a href="/docs/integrations/cursor/">Set up Cursor &rarr;</a></div>
           </div>
           <ul class="ibenefits">
@@ -376,7 +378,7 @@
             <li><strong>Code health on your dashboards.</strong> How much code is written with AI tools, what was merged without review or tests, and a list of what to fix, each with Create ticket.</li>
             <li><strong>Your team merges.</strong> Agents never merge their own work. Every change comes back as a pull request.</li>
           </ul>
-          <p class="ifacts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span><strong>Your accounts, your bill.</strong> Agent usage is billed to your own Anthropic or Cursor account, and Worklynq only reaches the repositories you grant.</span></p>
+          <p class="ifacts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span><strong>Your accounts, your bill.</strong> Agent usage is billed to your own Anthropic, OpenAI or Cursor account, and Worklynq only reaches the repositories you grant.</span></p>
           <div class="irow-links"><a class="iwatch" href="/docs/videos/#int-07-github" data-video="int-07-github" data-title="GitHub"><span class="iwatch-play" aria-hidden="true"></span>Watch: GitHub <span class="iwatch-time">1:32</span></a><a class="iwatch" href="/docs/videos/#int-08-claude" data-video="int-08-claude" data-title="Claude"><span class="iwatch-play" aria-hidden="true"></span>Watch: Claude <span class="iwatch-time">1:50</span></a><a class="iwatch" href="/docs/videos/#int-09-cursor" data-video="int-09-cursor" data-title="Cursor"><span class="iwatch-play" aria-hidden="true"></span>Watch: Cursor <span class="iwatch-time">1:30</span></a></div>
         </div>
       </article>
