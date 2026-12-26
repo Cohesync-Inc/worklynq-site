@@ -208,56 +208,6 @@ header.nav{
   box-shadow:0 24px 60px -20px rgba(11,59,54,0.35);
 }
 
-/* hero: watch link */
-.hero-watch{
-  display:inline-flex; align-items:center; gap:12px; margin-top:32px;
-  text-decoration:none; color:var(--teal-deep); font-weight:500; font-size:15.5px;
-}
-.hero-watch-play{
-  position:relative; width:42px; height:42px; border-radius:50%; flex-shrink:0;
-  background:var(--teal-deep); transition:background .2s ease, transform .2s ease;
-}
-.hero-watch-play::before{
-  content:""; position:absolute; left:16px; top:13px;
-  border-style:solid; border-width:8px 0 8px 12px; border-color:transparent transparent transparent var(--paper);
-}
-.hero-watch-time{font-size:13px; color:var(--ink-soft); font-weight:400; padding:3px 9px; border:1px solid var(--line); border-radius:100px;}
-.hero-watch:hover .hero-watch-play{background:var(--teal); transform:scale(1.06);}
-.hero-watch-fill{display:none;}
-/* phones: slide the play knob across to watch */
-@media (max-width:640px){
-  .hero-watch{
-    position:relative; overflow:hidden; display:flex; width:min(340px, 100%); height:60px; margin:32px auto 0;
-    padding:0 16px 0 66px; gap:10px; justify-content:center; border-radius:999px;
-    background:var(--teal-deep); color:var(--paper); box-shadow:0 10px 24px -12px rgba(11,59,54,.55);
-    touch-action:pan-y; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; -webkit-tap-highlight-color:transparent;
-  }
-  .hero-watch .hero-watch-play{
-    position:absolute; left:8px; top:8px; z-index:2; width:44px; height:44px; background:var(--paper);
-    transform:translateX(var(--kx, 0px)); transition:transform .3s cubic-bezier(.2,.9,.3,1.2), background .2s ease;
-    box-shadow:0 2px 8px rgba(0,0,0,.25);
-  }
-  .hero-watch .hero-watch-play::before{left:17px; top:14px; border-color:transparent transparent transparent var(--teal-deep);}
-  .hero-watch:hover .hero-watch-play{background:var(--paper);}
-  .hero-watch .hero-watch-fill{
-    display:block; position:absolute; left:0; top:0; bottom:0; z-index:0; border-radius:999px;
-    width:calc(var(--kx, 0px) + 60px); background:rgba(47,174,142,.55); transition:width .3s cubic-bezier(.2,.9,.3,1.2);
-  }
-  .hero-watch.is-dragging .hero-watch-play, .hero-watch.is-dragging .hero-watch-fill{transition:none;}
-  .hero-watch .hero-watch-label, .hero-watch .hero-watch-time{position:relative; z-index:1; opacity:calc(1 - var(--kp, 0) * 1.4);}
-  .hero-watch .hero-watch-label{
-    white-space:nowrap; font-size:15.5px;
-    background:linear-gradient(100deg, rgba(245,243,236,.6) 30%, #fff 50%, rgba(245,243,236,.6) 70%);
-    background-size:250% 100%; -webkit-background-clip:text; background-clip:text; color:transparent;
-    animation:heroSlideShine 2.4s linear infinite;
-  }
-  .hero-watch .hero-watch-time{font-size:12px; padding:2px 8px; flex-shrink:0; color:rgba(245,243,236,.85); border-color:rgba(245,243,236,.3);}
-  .hero-watch.is-slider.is-nudge .hero-watch-play{animation:heroNudge .9s ease;}
-  .hero-fx.is-in .hero-watch-play{animation:heroWatchPulseLight 2.4s ease-out 2.2s 3;}
-}
-@keyframes heroSlideShine{from{background-position:100% 0;} to{background-position:-150% 0;}}
-@keyframes heroNudge{0%,100%{translate:0 0;} 30%{translate:56px 0;} 55%{translate:0 0;} 75%{translate:18px 0;}}
-@keyframes heroWatchPulseLight{0%{box-shadow:0 0 0 0 rgba(245,243,236,.55);} 70%,100%{box-shadow:0 0 0 12px rgba(245,243,236,0);}}
 /* pop-up player */
 .tour-film{padding:0; border:0; border-radius:14px; background:#000; width:min(1100px, 94vw); overflow:visible;}
 .tour-film::backdrop{background:rgba(6,20,18,.85);}
@@ -271,15 +221,12 @@ header.nav{
 .tag svg circle{transform-origin:center; transform-box:fill-box;}
 .tag{position:relative;}
 .hero-fx .hero-copy > .tag,
-.hero-fx .hero-copy > .lede,
-.hero-fx .hero-copy > .hero-watch{opacity:0; transform:translateY(12px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); transition-delay:var(--d,0s);}
+.hero-fx .hero-copy > .lede{opacity:0; transform:translateY(12px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); transition-delay:var(--d,0s);}
 .hero-fx h1 .w{display:inline-block; opacity:0; transform:translateY(.35em); transition:opacity .6s ease, transform .6s cubic-bezier(.2,.8,.2,1); transition-delay:calc(.15s + var(--i) * 55ms);}
 .hero-fx .hero-visual{opacity:0; transform:scale(.97); transition:opacity 1s ease .2s, transform 1.2s cubic-bezier(.2,.8,.2,1) .2s;}
 .hero-fx.is-in .hero-copy > *, .hero-fx.is-in h1 .w{opacity:1; transform:none;}
 .hero-fx.is-in .hero-visual{opacity:1; transform:none;}
-.hero-fx.is-in .hero-watch-play{animation:heroWatchPulse 2.4s ease-out 2.2s 2;}
 .hero-fx.is-in .tag svg circle{animation:heroDot 2.6s ease-in-out infinite;}
-@keyframes heroWatchPulse{0%{box-shadow:0 0 0 0 rgba(47,174,142,.5);} 100%{box-shadow:0 0 0 16px rgba(47,174,142,0);}}
 @keyframes heroDot{0%,100%{transform:scale(1); opacity:1;} 50%{transform:scale(.7); opacity:.6;}}
 
 /* ---------- TOUR (watch it in action) ---------- */
@@ -941,7 +888,7 @@ header.nav{
 .who-fx .who-point-icon svg *{stroke-dasharray:70; stroke-dashoffset:70; transition:stroke-dashoffset 1.2s ease; transition-delay:calc(var(--d,0s) + .35s);}
 .who-fx .who-points.is-in .who-point-icon svg *{stroke-dashoffset:0;}
 @media (prefers-reduced-motion: reduce){
-  .who *, .hero-watch *{animation:none !important;}
+  .who *{animation:none !important;}
 }
 @media (max-width:900px){
   .who-grid{grid-template-columns:minmax(0, 1fr); gap:36px;}
@@ -2226,7 +2173,6 @@ summary.plans-bands-title{cursor:pointer;}
   .hero .tag{margin-bottom:18px;}
   .hero p.lede{margin-top:16px; font-size:16.5px; line-height:1.55;}
   .hero p.lede + p.lede{margin-top:12px;}
-  .hero-watch{margin-top:24px;}
 
   .what{padding:48px 0;  margin-bottom:48px;}
   .what-head{margin-bottom:20px;}
