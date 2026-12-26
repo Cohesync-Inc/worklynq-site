@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<title>OpenAI Codex — Worklynq Docs</title>
+<meta name="description" content="Hand Worklynq tickets to OpenAI Codex. It works on a copy of your repository in an OpenAI sandbox, and Worklynq opens the pull request and shows the results on the ticket.">
+<link rel="canonical" href="https://worklynq.com/docs/integrations/codex/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Worklynq">
+<meta property="og:title" content="OpenAI Codex — Worklynq Docs">
+<meta property="og:description" content="Hand Worklynq tickets to OpenAI Codex. It works on a copy of your repository in an OpenAI sandbox, and Worklynq opens the pull request and shows the results on the ticket.">
+<meta property="og:url" content="https://worklynq.com/docs/integrations/codex/">
+<meta property="og:image" content="https://worklynq.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Worklynq: one intelligent platform to run your business">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/docs/docs.css?v=20261219a">
+<script src="/assets/analytics.js"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/"><img src="/assets/worklynq-logo.png" alt="Worklynq" width="237" height="68"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#plans">Plans</a>
+      <a href="/docs/" aria-current="page">Docs</a>
+      <a href="/integrations/">Integrations</a>
+      <a class="nav-cta" href="https://login.worklynq.net/signup">Try Worklynq</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap docs-layout">
+    <aside class="docs-side"><details class="side-details" id="docs-nav"><summary>Docs menu</summary><nav aria-label="Documentation"><p class="side-title">Get started</p><ul class="side-pages"><li><a href="/docs/">Overview</a></li><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/videos/">Video tutorials</a></li><li><a href="/docs/signing-in/">Signing in</a></li><li><a href="/docs/roles/">Roles &amp; permissions</a></li><li><a href="/docs/people/">People &amp; org chart</a></li><li><a href="/docs/appearance/">Appearance</a></li><li><a href="/docs/plans-and-billing/">Plans &amp; billing</a></li><li><a href="/docs/ai-credits/">AI credits</a></li><li><a href="/docs/whats-new/">What’s new</a></li></ul><p class="side-title">Features</p><ul class="side-pages"><li><a href="/docs/home/">Home</a></li><li><a href="/docs/tickets/">Tickets</a></li><li><a href="/docs/projects/">Projects</a></li><li><a href="/docs/product-releases/">Product Releases</a></li><li><a href="/docs/dashboards/">Dashboards</a></li><li><a href="/docs/reports/">Reports</a></li><li><a href="/docs/approvals/">Approvals</a></li><li><a href="/docs/order-tracking/">Order Tracking</a></li><li><a href="/docs/inventory/">Inventory</a></li><li><a href="/docs/food-safety/">Food safety</a></li><li><a href="/docs/training/">Training</a></li><li><a href="/docs/daily-brief/">Daily brief</a></li><li><a href="/docs/marketing/">Marketing &amp; Social</a></li><li><a href="/docs/agents/">Agents</a></li><li><a href="/docs/connect-your-ai/">Connect your AI</a></li><li><a href="/docs/assist/">Assist</a></li><li><a href="/docs/voice/">Voice</a></li><li><a href="/docs/chat/">Chat</a></li><li><a href="/docs/shifts/">Shifts</a></li><li><a href="/docs/tv-screens/">TV screens</a></li></ul><p class="side-title">Reference</p><ul class="side-pages"><li><a href="/docs/modules/">Modules</a></li><li><a href="/docs/integrations/">Integrations</a></li><li class="sub"><a href="/docs/integrations/github/">GitHub</a></li><li class="sub"><a href="/docs/integrations/claude/">Claude</a></li><li class="sub"><a href="/docs/integrations/cursor/">Cursor</a></li><li class="sub"><a href="/docs/integrations/codex/" aria-current="page">OpenAI Codex</a><ul class="side-sections"><li><a href="#what">What it does</a></li><li><a href="#before">Before you start</a></li><li><a href="#connect">Connect OpenAI Codex</a></li><li><a href="#hand-off">Hand a ticket to Codex</a></li><li><a href="#on-the-ticket">What you see on the ticket</a></li><li><a href="#control">Limits and control</a></li><li><a href="#limits">What it can’t do yet</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul></li><li class="sub"><a href="/docs/integrations/square/">Square</a></li><li class="sub"><a href="/docs/integrations/quickbooks/">QuickBooks</a></li><li class="sub"><a href="/docs/integrations/stripe/">Stripe</a></li><li class="sub"><a href="/docs/integrations/housecall-pro/">Housecall Pro</a></li><li class="sub"><a href="/docs/integrations/outlook/">Outlook</a></li><li class="sub"><a href="/docs/integrations/calendars/">Google &amp; Microsoft Calendar</a></li><li class="sub"><a href="/docs/integrations/custom-apps/">Custom apps</a></li></ul><p class="side-title">Industry guides</p><ul class="side-pages"><li><a href="/docs/guides/restaurants/">Restaurants &amp; cafés</a></li><li><a href="/docs/guides/construction/">Construction &amp; trades</a></li><li><a href="/docs/guides/software/">Software teams</a></li><li><a href="/docs/guides/it-services/">IT services &amp; agencies</a></li></ul><p class="side-title">Help</p><ul class="side-pages"><li><a href="/docs/faq/">FAQ</a></li><li><a href="/docs/security/">Security &amp; data</a></li></ul></nav></details></aside><script>(function(){var d=document.getElementById("docs-nav");if(d&&window.matchMedia("(min-width: 981px)").matches)d.open=true;})();</script>
+    <article class="doc">
+      <p class="eyebrow">Integrations</p>
+      <h1>OpenAI Codex <span class="badge badge--soon">Beta</span></h1>
+      <p class="intro">If your team uses ChatGPT or OpenAI, hand a ticket to <strong>OpenAI Codex</strong> — the same hand-off as <a href="/docs/integrations/claude/">Claude</a>. Codex works on a copy of the right repository in a sandbox OpenAI runs, Worklynq turns what it changed into a branch and a pull request, and everything Codex did shows on the ticket. Your team reviews and merges.</p>
+      <p class="tip">Codex runs on OpenAI’s Agents API, which OpenAI still calls a beta. Try it on a test product first.</p>
+      <section class="sec" id="what"><h2>What it does</h2>
+        <ul>
+          <li>Hand a ticket to Codex from the ticket, from the create screen, or automatically when the ticket reaches a stage.</li>
+          <li><strong>Codex never gets access to GitHub.</strong> Worklynq gives it a copy of the base branch, and when it’s done, Worklynq checks the files it changed and commits them to a <code>codex/…</code> branch, then opens the pull request.</li>
+          <li>Codex can install packages from the public package registries, and from any other hosts your System Admin adds. It can’t reach anything else.</li>
+          <li>Runs are paid to OpenAI from your company’s own OpenAI account.</li>
+        </ul>
+      </section>
+      <section class="sec" id="before"><h2>Before you start</h2>
+        <ul>
+          <li><a href="/docs/integrations/github/">GitHub</a> is connected, with <strong>Contents: write</strong> and <strong>Pull requests: write</strong> on the repositories Codex should change.</li>
+          <li>An <strong>OpenAI API key</strong> from <strong>OpenAI Platform → API keys</strong>. A restricted key needs Agents (read and write), Responses (write), Files (write) and Models (read).</li>
+          <li>You’re a <strong>System Admin</strong> in Worklynq. OpenAI Codex counts as one of your plan’s integrations — see <a href="/docs/integrations/#plan-limit">How many you can connect</a>.</li>
+        </ul>
+      </section>
+      <section class="sec" id="connect"><h2>Connect OpenAI Codex</h2>
+        <ol class="howto">
+          <li>Open <strong>Admin console → Integrations</strong>. OpenAI Codex is under <strong>Developer tools</strong>, next to Claude and Cursor. Click <strong>Configure</strong>.</li>
+          <li>Paste the OpenAI API key. Worklynq checks it with OpenAI and lists the models it can use.</li>
+          <li>Pick the <strong>model</strong>, the <strong>reasoning effort</strong> and the <strong>sandbox size</strong>.</li>
+          <li>Under <strong>Product → repository</strong>, map each product to its repository and base branch.</li>
+          <li>Click <strong>Save</strong>.</li>
+        </ol>
+        <p><strong>Turn Codex on for each ticket type.</strong> Connecting Codex doesn’t add it to any tickets yet: your System Admin turns the <em>Codex</em> section on for the ticket types that should have it, under <strong>Admin console → Work Configuration → Ticket Types → Sections</strong>.</p>
+      </section>
+      <section class="sec" id="hand-off"><h2>Hand a ticket to Codex</h2>
+        <ul>
+          <li><strong>From a ticket:</strong> choose <em>Hand this ticket to Codex</em> and add any instructions.</li>
+          <li><strong>When you create a ticket:</strong> tick <em>Hand this ticket to Codex after it’s created</em>.</li>
+          <li><strong>From a workflow stage:</strong> add the action <em>Hand ticket to Codex</em>, so every ticket that reaches the stage goes to Codex. The instructions can use the ticket’s title and description.</li>
+        </ul>
+      </section>
+      <section class="sec" id="on-the-ticket"><h2>What you see on the ticket</h2>
+        <ul>
+          <li>The <strong>Codex</strong> section shows its status — running, pull request open, no changes, needs your input, stopped or failed — with Codex’s report, what it did, the files it changed and what the run cost.</li>
+          <li>The ticket’s GitHub section shows the branch and the pull request, marked Codex.</li>
+          <li>Codex appears in <strong>Agents → Coding agents</strong> with its recent runs, and in the <strong>Coding agents</strong> dashboard source.</li>
+        </ul>
+      </section>
+      <section class="sec" id="control"><h2>Limits and control</h2>
+        <ul>
+          <li>Set a <strong>maximum run time</strong>, <strong>stop if idle</strong>, and a <strong>maximum cost per run</strong>. OpenAI’s cost readings can lag, so a run may go slightly over.</li>
+          <li><strong>Stop</strong> on the ticket ends a run at once.</li>
+          <li><strong>Pause</strong> keeps the key but starts no new runs.</li>
+          <li>Codex never merges its own work.</li>
+        </ul>
+      </section>
+      <section class="sec" id="limits"><h2>What it can’t do yet</h2>
+        <ul>
+          <li>Repositories over 200 MB (compressed) aren’t supported.</li>
+          <li>Git submodules and Git LFS files aren’t included in Codex’s copy.</li>
+          <li>Up to 300 changed files, 5 MB each and 25 MB in all, make it into the pull request; anything over is listed on the ticket and in the pull request as not included.</li>
+          <li>Codex in ChatGPT (chatgpt.com/codex) has no way for other apps to start it, so Worklynq uses OpenAI’s Agents API instead. To use ChatGPT itself with Worklynq, see <a href="/docs/connect-your-ai/">Connect your AI</a>.</li>
+        </ul>
+      </section>
+      <section class="sec" id="troubleshooting"><h2>Troubleshooting</h2>
+        <dl class="ts">
+          <dt>The key is refused</dt><dd>Check it’s an OpenAI API key with access to Agents, Responses, Files and Models.</dd>
+          <dt>The run says no changes</dt><dd>Codex finished without changing any files. Read its report on the ticket, add instructions, and hand the ticket over again.</dd>
+          <dt>The run failed before it started</dt><dd>OpenAI couldn’t start the sandbox. The ticket shows OpenAI’s message; try again, or pick a smaller sandbox.</dd>
+          <dt>No pull request opened</dt><dd>Check that GitHub is connected with write access to that repository, and that the product is mapped to it.</dd>
+        </dl>
+      </section>
+      <p class="doc-foot">Last updated: December 25, 2026. Questions? <a href="mailto:support@cohesync.com">support@cohesync.com</a></p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-mark">
+        <img src="/assets/cohesync-logo.png" alt="Cohesync" width="190" height="48">
+        Where Humans and AI Thrive Together
+      </div>
+      <div class="footer-links">
+        <a href="https://cohesync.com" target="_blank" rel="noopener">cohesync.com</a>
+        <a href="/#features">Features</a>
+        <a href="/docs/">Docs</a>
+        <a href="https://login.worklynq.net/signup">Try Worklynq</a>
+        <a href="/#demo">Request a demo</a>
+        <a href="/terms/">Terms of Use</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/dpa/">Data Processing Agreement</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
